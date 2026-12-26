@@ -1,0 +1,13 @@
+.block { margin: 0 0 var(--space-4); border: 1px solid var(--color-line); border-radius: var(--radius); background: var(--color-surface); max-width: 100%; min-width: 0; }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); padding: var(--space-1) var(--space-2) var(--space-1) var(--space-3); border-bottom: 1px solid var(--color-line); min-height: 36px; }
+.caption { font-size: var(--text-xs); color: var(--color-muted); overflow-wrap: anywhere; }
+.copy {
+  flex: none; min-height: 32px; padding: 0 var(--space-3); font: inherit; font-size: var(--text-sm); font-weight: var(--weight-strong);
+  color: var(--color-fg); background: var(--color-bg); border: 1px solid var(--color-line); border-radius: var(--radius); cursor: pointer;
+}
+.copy:hover { border-color: var(--color-control-hover-border); background: var(--color-card-hover); }
+.copy:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+@media (pointer: coarse) { .copy { min-height: var(--tap-min); } }
+.block pre { margin: 0; padding: var(--space-3) var(--space-4); overflow-x: auto; font-size: var(--text-sm); line-height: var(--leading-body); }
+.block pre code { background: none; padding: 0; border-radius: 0; font-size: inherit; }
+.block pre.wrap { white-space: pre-wrap; overflow-wrap: anywhere; }

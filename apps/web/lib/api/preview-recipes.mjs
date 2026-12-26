@@ -34,7 +34,7 @@ export function curatedDesignRefs() {
   const concepts = catalogRows('concepts', ['id', 'label', 'templates', 'looks']);
   const refs = [];
   for (const t of templates) {
-    refs.push({ref: {template: t.id}, concept: null, curationLabel: null});
+    refs.push({ref: {template: t.id}, concept: null, conceptId: null, curationLabel: null});
     const mine = concepts.filter(c => c.templates.includes(t.id));
     const taken = new Set([`${t.theme}|`]);
     let added = 0;
@@ -48,14 +48,38 @@ export function curatedDesignRefs() {
         const key = `${look.theme}|${look.themeVariant ?? ''}`;
         if (taken.has(key) || added >= THEMED_PER_TEMPLATE) continue;
         taken.add(key); added++;
-        refs.push({ref: {template: t.id, theme: look.theme, ...(look.themeVariant ? {variant: look.themeVariant} : {})}, concept: c.label, curationLabel: null});
+        refs.push({ref: {template: t.id, theme: look.theme, ...(look.themeVariant ? {variant: look.themeVariant} : {})}, concept: c.label, conceptId: c.id, curationLabel: null});
       }
       if (!progressed) break;
     }
     if (t.id === 'saas-landing') {
       // 전체 조합을 전개하지 않는다. Studio 왕복에서 지원 슬롯·다른 팔레트·모드가 함께 보이는 한 건만 고정한다.
-      refs.push({ref: {template: 'saas-landing', palette: 'pearl', mode: 'dark', layout: {hero: 'product'}}, concept: null, curationLabel: '복합 대표 디자인'});
+      refs.push({ref: {template: 'saas-landing', palette: 'pearl', mode: 'dark', layout: {hero: 'product'}}, concept: null, conceptId: null, curationLabel: '복합 대표 디자인'});
     }
+  }
+  return refs;
+}
+
+/**
+ * 대표 256개에 한 번도 나오지 않는 테마를 보여 주기 위한 추가 디자인. curatedDesignRefs 는 고정 집합이라 건드리지 않고 따로 둔다.
+ * 테마마다 서로 다른 페이지 유형의 템플릿 둘을 고른다. 고른 템플릿이 카탈로그에 없으면 그 항목은 건너뛴다(시험이 개수를 확인한다).
+ * 미리보기는 사전 생성 SVG 가 없으므로 /explore/<id>/preview.svg 가 요청 시점에 컴파일한다.
+ */
+export const EXTENDED_THEME_TEMPLATES = Object.freeze({
+  precision: ['sales-dashboard', 'api-reference'],
+  brutalist: ['devtool-landing', 'portfolio-grid'],
+  retro: ['music-player', 'event-landing'],
+  botanical: ['garden-shop', 'recipe-detail'],
+});
+
+/** @returns {{ref: {template: string, theme: string}, concept: null, conceptId: null, curationLabel: null, extended: true}[]} */
+export function extendedDesignRefs() {
+  const templates = new Set(catalogRows('templates', ['id']).map(t => t.id));
+  const themes = new Map(catalogRows('themes', ['id', 'name']).map(t => [t.id, t.name]));
+  const refs = [];
+  for (const [theme, ids] of Object.entries(EXTENDED_THEME_TEMPLATES)) {
+    if (!themes.has(theme)) continue;
+    for (const template of ids) if (templates.has(template)) refs.push({ref: {template, theme}, concept: null, conceptId: null, curationLabel: null, extended: true});
   }
   return refs;
 }

@@ -4,3 +4,5 @@ export {Checkbox, Input, Textarea} from './Input';
 export {Chip, ChipGroup, Segmented, type SegmentedOption} from './Chip';
 export {Select, type SelectOption} from './Select';
 export {cx} from './cx';
+export {CodeBlock} from './CodeBlock';
+export {CopyButton} from './CopyButton';

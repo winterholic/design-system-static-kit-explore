@@ -57,7 +57,7 @@ export function SiteHeader({ownerTargets}: {ownerTargets: Record<string,string|n
   return (
     <header className={styles.header}>
       <div className={styles.bar}>
-        <div className={styles.brandGroup}><Link href="/" prefetch={false} className={styles.brand}>{SITE_NAME}</Link>{currentSection ? <span className={styles.mobileLocation} aria-hidden="true">{currentSection.label}</span> : null}</div>
+        <div className={styles.brandGroup}><Link href="/" prefetch={false} className={styles.brand}>{SITE_NAME}</Link>{/* 404 는 서버가 경로를 모르는 채로 그려서 currentSection 이 클라이언트와 달라진다. 요소 자체는 항상 두어 하이드레이션 불일치(React #418)를 막는다. */}<span className={styles.mobileLocation} aria-hidden="true" suppressHydrationWarning>{currentSection?.label}</span></div>
         <button
           ref={toggleRef}
           type="button"

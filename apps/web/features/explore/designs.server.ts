@@ -2,7 +2,7 @@ import 'server-only';
 import {catalogSnapshot, compileBlueprint} from '@winterholic/design-system-static-kit/service';
 import {formatDesignId, resetArgs, type DesignRef} from './id';
 import {recordCompile} from '@/features/perf/counter.server';
-import {buildDesignDocument, catalogRows, curatedDesignRefs} from '@/lib/api/preview-recipes.mjs';
+import {buildDesignDocument, catalogRows, curatedDesignRefs, extendedDesignRefs} from '@/lib/api/preview-recipes.mjs';
 
 // Explore 가 보여 주는 "대표 디자인" 목록과 그 Blueprint·HTML 을 만드는 서버 전용 모듈.
 // Blueprint 는 직접 만들지 않고 ./edit 의 resetDocument·setAppearance 로만 만든다(Studio 와 같은 경로).
@@ -24,6 +24,10 @@ export type Design = DesignRef & {
   resolvedMode: string;
   /** 이 조합을 고른 이유(컨셉 이름). 템플릿 기본이면 null */
   concept: string | null;
+  /** 컨셉 id. 템플릿 기본이면 null */
+  conceptId: string | null;
+  /** 대표 256개에 없던 테마를 보여 주려고 따로 더한 사례(curatedDesignRefs 밖) */
+  extended: boolean;
   /** 한 건의 슬롯·팔레트·모드 왕복 예시를 목록에서 알아볼 이름 */
   curationLabel: string | null;
 };
@@ -45,7 +49,7 @@ export function renderDesign(ref: DesignRef) {
 let cache: Design[] | null = null;
 
 /**
- * 대표 디자인 목록(카탈로그 선언 순서). 템플릿 기본 + 컨셉(제품·SaaS, 카페 등)이 그 템플릿에 권하는 look 의 테마 조합.
+ * 대표 디자인 목록(카탈로그 선언 순서, 뒤에 extended 사례). 템플릿 기본 + 컨셉(제품·SaaS, 카페 등)이 그 템플릿에 권하는 look 의 테마 조합.
  * 같은 템플릿에서 같은 (테마, 변형)은 한 번만 쓰고, 템플릿 기본과 같은 조합은 넣지 않는다.
  * 서체는 Studio 쿼리에 없으므로 look 의 서체는 쓰지 않는다(테마 변형까지만 따른다).
  */
@@ -58,10 +62,12 @@ export function curatedDesigns(): Design[] {
   const palettes = Object.fromEntries(rows('palettes', ['id', 'name', 'colors', 'brand']).map(p => [p.id, p]));
   const concepts = rows('concepts', ['id', 'label', 'templates', 'looks']);
 
-  const refs = curatedDesignRefs() as {ref: DesignRef; concept: string | null; curationLabel: string | null}[];
+  type RefRow = {ref: DesignRef; concept: string | null; conceptId: string | null; curationLabel: string | null; extended?: boolean};
+  // 대표 집합(256)은 그대로 두고, 한 번도 나오지 않는 테마의 사례를 뒤에 덧붙인다. 보이는 순서는 list-query 의 추천 정렬이 정한다.
+  const refs: RefRow[] = [...(curatedDesignRefs() as RefRow[]), ...(extendedDesignRefs() as RefRow[])];
 
   const byTemplate = Object.fromEntries(templates.map(t => [t.id, t]));
-  cache = refs.map(({ref, concept, curationLabel}) => {
+  cache = refs.map(({ref, concept, conceptId, curationLabel, extended}) => {
     const built = buildDocument(ref);
     if (!built.ok) throw new Error(`대표 디자인을 만들지 못했습니다: ${formatDesignId(ref)} ${built.errors[0]?.message}`);
     const doc = built.doc as {theme: string; palette: string; mode: string};
@@ -83,6 +89,8 @@ export function curatedDesigns(): Design[] {
       paletteColors: (palette.colors as string[]).slice(0, 9),
       resolvedMode: doc.mode,
       concept,
+      conceptId,
+      extended: extended === true,
       curationLabel,
     };
   });

@@ -3,7 +3,9 @@ import {OwnerButtonLink} from '@/lib/owner-links.server';
 import {Suspense} from 'react';
 import {notFound} from 'next/navigation';
 import {PageShell} from '@/shell/PageShell';
-import {CopyJson} from '@/features/explore/CopyJson';
+import {UseDesignPanel} from '@/features/explore/UseDesignPanel';
+import {ownerHref} from '@/lib/owner-route.mjs';
+import {ownerOrigins} from '@/lib/owner-links.server';
 import {PreviewFrame} from '@/features/explore/PreviewFrame';
 import {curatedDesigns, findDesign} from '@/features/explore/designs.server';
 import {studioHref} from '@/features/explore/id';
@@ -29,6 +31,9 @@ export default async function DesignPage({params}: Props) {
   if (!design) notFound();
 
   const render = `/explore/${design.id}/render`;
+  // MCP·REST 는 Developer 앱이 서비스한다. 연결 설정이 없으면 운영 주소를 쓴다.
+  const configured = ownerHref(ownerOrigins.developer, '/docs');
+  const developerOrigin = configured ? new URL(configured).origin : 'https://design-system-static-kit-developer.vercel.app';
   const siblings = curatedDesigns().filter(d => d.template === design.template && d.id !== design.id);
   const layout = Object.entries(design.layout ?? {});
 
@@ -74,7 +79,7 @@ export default async function DesignPage({params}: Props) {
         <Link href={'/explore?'+new URLSearchParams({style:design.styleId})} prefetch={false}>같은 스타일</Link>
         <Link href={'/explore?'+new URLSearchParams({theme:design.themeId})} prefetch={false}>같은 테마</Link>
       </nav>
-      <CopyJson src={`/explore/${design.id}/blueprint.json`} label="Blueprint JSON" />
+      <UseDesignPanel design={{id: design.id, label: design.label, template: design.template, themeId: design.themeId, themeName: design.themeName, variant: design.variant, paletteId: design.paletteId, paletteName: design.paletteName, mode: design.resolvedMode, developerOrigin}} />
 
       {siblings.length ? (
         <div className={styles.related}>

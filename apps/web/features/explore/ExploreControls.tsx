@@ -11,6 +11,9 @@ export type Options = {
   types: {id: string; label: string}[];
   styles: {id: string; label: string}[];
   themes: {id: string; name: string; styleId: string}[];
+  modes: {id: string; label: string}[];
+  palettes: {id: string; label: string}[];
+  concepts: {id: string; label: string}[];
 };
 
 /*
@@ -21,7 +24,7 @@ export type Options = {
 export function ExploreControls({options, total}: {options: Options; total: number}) {
   const router = useRouter();
   const params = useSearchParams();
-  const allowed = {types: options.types.map(t => t.id), styles: options.styles.map(s => s.id), themes: options.themes.map(t => t.id)};
+  const allowed = {types: options.types.map(t => t.id), styles: options.styles.map(s => s.id), themes: options.themes.map(t => t.id), modes: options.modes.map(m => m.id), palettes: options.palettes.map(x => x.id), concepts: options.concepts.map(x => x.id)};
   const query = readQuery(params, allowed);
 
   const [text, setText] = useState(query.q);
@@ -64,11 +67,14 @@ export function ExploreControls({options, total}: {options: Options; total: numb
     timer.current = setTimeout(() => change({q: draft.current}), 250);
   };
   const themes = options.themes.filter(t => !query.style || t.styleId === query.style);
-  const active = query.q || query.type || query.style || query.theme || query.sort !== EMPTY_QUERY.sort;
+  const active = query.q || query.type || query.style || query.theme || query.mode || query.palette || query.concept || query.sort !== EMPTY_QUERY.sort;
 
   const typeOptions = [{value: '', label: '전체'}, ...options.types.map(t => ({value: t.id, label: t.label}))];
   const styleOptions = [{value: '', label: '전체'}, ...options.styles.map(x => ({value: x.id, label: x.label}))];
   const themeOptions = [{value: '', label: '전체'}, ...themes.map(t => ({value: t.id, label: t.name}))];
+  const modeOptions = [{value: '', label: '전체'}, ...options.modes.map(m => ({value: m.id, label: m.label}))];
+  const paletteOptions = [{value: '', label: '전체'}, ...options.palettes.map(x => ({value: x.id, label: x.label}))];
+  const conceptOptions = [{value: '', label: '전체'}, ...options.concepts.map(x => ({value: x.id, label: x.label}))];
   const sortOptions = SORTS.map(x => ({value: x.id, label: x.label}));
 
   return (
@@ -77,6 +83,9 @@ export function ExploreControls({options, total}: {options: Options; total: numb
       <Select label="페이지 유형" value={query.type} options={typeOptions} onChange={value => change({type: value})} />
       <Select label="스타일" value={query.style} options={styleOptions} onChange={value => change({style: value, theme: !value || options.themes.find(t => t.id === latest.current.theme)?.styleId === value ? latest.current.theme : ''})} />
       <Select label="테마" value={query.theme} options={themeOptions} onChange={value => change({theme: value})} />
+      <Select label="모드" value={query.mode} options={modeOptions} onChange={value => change({mode: value})} />
+      <Select label="팔레트" value={query.palette} options={paletteOptions} onChange={value => change({palette: value})} />
+      <Select label="컨셉" value={query.concept} options={conceptOptions} onChange={value => change({concept: value})} />
       <Select label="정렬" value={query.sort} options={sortOptions} onChange={value => change({sort: value as ExploreQuery['sort']})} />
       <Button onClick={() => { clearTimeout(timer.current); sent.current = ''; draft.current = ''; setText(''); go(EMPTY_QUERY); }} disabled={!active && !text}>초기화</Button>
       <p className={styles.count} role="status" aria-live="polite">{total}개</p>

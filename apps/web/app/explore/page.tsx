@@ -9,7 +9,7 @@ import {Thumb} from '@/features/explore/Thumb';
 import {ExhibitionThumb} from '@/features/explore/ExhibitionThumb';
 import {exhibitionHref, exhibitionId, exhibitionStudioHref, isResponsiveChat, responsiveChatPalette} from '@/features/explore/responsive-chat.server';
 import {curatedDesigns, type Design} from '@/features/explore/designs.server';
-import {filterRows, paginate, readQuery, writeQuery} from '@/features/explore/list-query';
+import {EMPTY_QUERY, filterRows, paginate, readQuery, writeQuery} from '@/features/explore/list-query';
 import styles from '@/features/explore/list.module.css';
 import {ButtonLink} from '@/ui';
 import {PLATFORM_CASES} from '@/features/platform/cases';
@@ -19,6 +19,8 @@ import {readState, requestOf, writeState, type AssembleState} from '@/features/p
 import {purposeOf, shortId} from '@/features/platform/labels';
 
 export const metadata = {title: 'Exhibition'};
+
+const modeLabel = (mode: string) => (mode === 'dark' ? '다크' : mode === 'light' ? '라이트' : '자동');
 
 /** 맨 위 "같은 페이지, 다른 재료" 사례에 쓰는 템플릿. 같은 템플릿의 조합이 여러 개 있는 것을 고른다. */
 const FEATURED_TEMPLATE = 'saas-landing';
@@ -43,11 +45,11 @@ async function ExhibitionCard({d,modeLabel,comparison=false}:{d:Design;modeLabel
       <h3 className={styles.title}>{comparison?d.themeName+(d.variantLabel?` · ${d.variantLabel}`:''):d.label}</h3>
       <p className={styles.meta}>{d.pageTypeLabel} · {d.styleLabel}</p>
       <Recipe d={d} modeLabel={modeLabel}/>
-      {d.curationLabel?<p className={styles.badge}>여러 재료를 함께 바꾼 사례</p>:null}
+      {d.curationLabel?<p className={styles.badge}>여러 재료를 함께 바꾼 사례</p>:d.extended?<p className={styles.badge}>새로 더한 테마 사례</p>:null}
     </Link>
     <div className={styles.cardActions}>
       <OwnerLink href={await exhibitionStudioHref(d)} prefetch={false} data-testid="design-studio-link" aria-label={`${d.label} · ${d.themeName} Studio 편집`}>Studio 편집</OwnerLink>
-      <Link href={exploreViewHref('gallery',writeQuery({q:'',type:d.pageType,style:d.styleId,theme:'',sort:'recommended',page:1}))} prefetch={false} aria-label={`비슷한 화면: ${d.label}와 같은 유형·스타일 보기`}>비슷한 화면</Link>
+      <Link href={exploreViewHref('gallery',writeQuery({...EMPTY_QUERY,type:d.pageType,style:d.styleId}))} prefetch={false} aria-label={`비슷한 화면: ${d.label}와 같은 유형·스타일 보기`}>비슷한 화면</Link>
     </div>
   </li>;
 }
@@ -64,8 +66,11 @@ export default async function ExplorePage({searchParams}: Props) {
     types: [...new Map(designs.map(d => [d.pageType, d.pageTypeLabel])).entries()].map(([id, label]) => ({id, label})),
     styles: [...new Map(designs.map(d => [d.styleId, d.styleLabel])).entries()].map(([id, label]) => ({id, label})),
     themes: [...new Map(designs.map(d => [d.themeId, {id: d.themeId, name: d.themeName, styleId: d.styleId}])).values()].sort((a, b) => a.name.localeCompare(b.name, 'ko')),
+    modes: [...new Set(designs.map(d => d.resolvedMode))].map(id => ({id, label: modeLabel(id)})),
+    palettes: [...new Map(designs.map(d => [d.paletteId, d.paletteName])).entries()].map(([id, label]) => ({id, label})).sort((a, b) => a.label.localeCompare(b.label, 'ko')),
+    concepts: [...new Map(designs.filter(d => d.conceptId).map(d => [d.conceptId!, d.concept!])).entries()].map(([id, label]) => ({id, label})).sort((a, b) => a.label.localeCompare(b.label, 'ko')),
   };
-  const query = readQuery({get: name => first(sp[name])}, {types: options.types.map(t => t.id), styles: options.styles.map(s => s.id), themes: options.themes.map(t => t.id)});
+  const query = readQuery({get: name => first(sp[name])}, {types: options.types.map(t => t.id), styles: options.styles.map(s => s.id), themes: options.themes.map(t => t.id), modes: options.modes.map(m => m.id), palettes: options.palettes.map(p => p.id), concepts: options.concepts.map(c => c.id)});
   const found = filterRows(designs, query);
   const view = paginate(found, query.page);
   const workspace = readExploreView(first(sp.view));
@@ -75,8 +80,6 @@ export default async function ExplorePage({searchParams}: Props) {
   const gallery = workspace !== 'cases' && !groupOverview;
 
   const featured = workspace === 'cases' ? designs.filter(d => d.template === FEATURED_TEMPLATE).slice(0, 4) : [];
-  const modeLabel = (mode: string) => (mode === 'dark' ? '다크' : mode === 'light' ? '라이트' : '자동');
-
   return (
     <PageShell eyebrow="Exhibition" title="디자인 탐색" lead={`페이지 구조를 찾거나 스타일을 비교하고, Core가 컴파일한 완성 화면 ${designs.length}개에서 Studio 편집으로 이어갈 수 있습니다.`}>
       <ExploreNav active={workspace} availableCases={platformReady()} />

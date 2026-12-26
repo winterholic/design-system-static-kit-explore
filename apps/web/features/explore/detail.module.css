@@ -24,3 +24,7 @@
 
 .relatedScopes { display:flex; flex-wrap:wrap; gap:var(--space-2); margin-block:var(--space-3); }
 .relatedScopes a { display:inline-flex; align-items:center; min-height:var(--tap-min); border:1px solid var(--color-line); border-radius:var(--radius); padding-inline:var(--space-3); font-size:var(--text-sm); }
+
+.usePanel { margin-top: var(--space-7); max-width: 720px; }
+.usePanel .json { margin-top: var(--space-4); }
+.useLead { margin: 0 0 var(--space-4); color: var(--color-muted); max-width: var(--measure); }

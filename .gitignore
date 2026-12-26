@@ -6,3 +6,4 @@ vendor/core.tgz
 docs/evidence/
 playwright-report/
 test-results/
+*.tsbuildinfo
