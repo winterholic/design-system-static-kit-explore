@@ -1,0 +1,50 @@
+{
+  "state": "SCOPED_INPUTS_VERIFIED_BUILD_PENDING",
+  "app": "explore",
+  "source": {
+    "repo": "winterholic/design-system-static-kit",
+    "commit": "58032727dd61ec5ef0f7a96d7652f72eb85fe1a1",
+    "tree": "41c9f0df2365553f86ab5422cd950ad889e050c5",
+    "engineVersion": "0.9.0/1.3.0",
+    "catalogVersion": "2.4.0",
+    "verifiedCandidateCommit": "e6222c69140b2d1a0631d011d43d2947d6fa9282",
+    "verifiedCandidateRuns": [
+      51607471671,
+      51607471930
+    ]
+  },
+  "coreSha256": "9fd00bc04d201ac2e43cc332e42485892c188f7069203add1941376aaaa65dbb",
+  "acceptance": [
+    "All 256 curated design IDs and responsive detail routes, SVG/HTML/Blueprint parity, gallery compat, axis comparison + palette verdict cache from same Core, link same request to Studio; /explore/combos redirects to QA preserving query"
+  ],
+  "gates": [
+    "Node22 actual standalone npm ci + typecheck + Next build pending sequential slot",
+    "Full HTTP/browser route and gallery/owner query smoke pending",
+    "Native/physical visual approval separate",
+    "QA origin protected; no remote creation/publish/hosting"
+  ],
+  "legacyBrowserSpecs": [
+    "apps/web/e2e/explore-components-home.spec.mjs",
+    "apps/web/e2e/explore-fidelity.spec.mjs",
+    "apps/web/e2e/explore-studio-roundtrip.spec.mjs",
+    "apps/web/e2e/explore-workspaces.spec.mjs",
+    "apps/web/e2e/helpers/select.mjs",
+    "apps/web/e2e/material-explorer-studio.spec.mjs",
+    "apps/web/e2e/previews-parity.spec.mjs"
+  ],
+  "verifiedSourceFiles": 465,
+  "sourceAdaptations": [
+    "apps/web/app/explore/[designId]/page.tsx",
+    "apps/web/app/explore/[designId]/responsive/page.tsx",
+    "apps/web/app/explore/combos/page.tsx",
+    "apps/web/app/explore/materials/page.tsx",
+    "apps/web/app/explore/page.tsx",
+    "apps/web/app/layout.tsx",
+    "apps/web/features/explore/previews.server.ts",
+    "apps/web/package.json",
+    "apps/web/shell/SiteFooter.tsx",
+    "apps/web/shell/SiteHeader.tsx",
+    "apps/web/app/combos/page.tsx",
+    "site/previews/previews-data.json"
+  ]
+}

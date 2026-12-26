@@ -1,0 +1,14 @@
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import assert from 'node:assert/strict';
+const read=name=>JSON.parse(readFileSync(new URL('../'+name,import.meta.url)));
+const lock=read('package-lock.json'),root=read('package.json'),app=read('apps/web/package.json'),pins=read('scripts/accepted-registry-pins.json');
+const p=lock.packages;
+assert.equal(p[''].name,root.name);assert.deepEqual(p[''].workspaces,root.workspaces);
+assert.equal(p['apps/web'].name,app.name);assert.deepEqual(p['apps/web'].dependencies,app.dependencies);assert.deepEqual(p['apps/web'].devDependencies,app.devDependencies);
+const actual=Object.fromEntries(Object.entries(p).filter(([,v])=>v.resolved?.startsWith('https://registry.npmjs.org/')).map(([k,v])=>[k,{version:v.version,resolved:v.resolved,integrity:v.integrity}]));
+assert.deepEqual(actual,pins);
+const core=p['node_modules/@winterholic/design-system-static-kit'];
+assert.equal(core.resolved,'file:vendor/core.tgz');
+assert.equal(core.integrity,'sha512-'+createHash('sha512').update(readFileSync(new URL('../vendor/core.tgz',import.meta.url))).digest('base64'));
+console.log('Exact accepted registry version/resolved/integrity entries: '+Object.keys(actual).length+'; local Core SRI verified; standalone package identities match.');
