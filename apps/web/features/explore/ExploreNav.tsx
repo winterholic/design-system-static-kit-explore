@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import {EXPLORE_VIEWS, exploreViewHref} from './explore-workspace.mjs';
+import {showcaseRows} from './showcase.server';
 import styles from './list.module.css';
 
 export function ExploreNav({active, availableCases = true}: {active:string; availableCases?:boolean}) {
@@ -7,5 +8,6 @@ export function ExploreNav({active, availableCases = true}: {active:string; avai
     {EXPLORE_VIEWS.filter(item => availableCases || !['cases','compare'].includes(item.id)).map(item =>
       <Link key={item.id} href={exploreViewHref(item.id)} prefetch={false} aria-current={item.id===active?'page':undefined}>{item.label}</Link>
     )}
+    {showcaseRows().length>0?<Link href="/explore/showcase" prefetch={false} aria-current={active==='showcase'?'page':undefined}>아트 디렉션 쇼케이스</Link>:null}
   </nav>;
 }
