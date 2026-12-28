@@ -75,3 +75,6 @@ HTTP와 브라우저 스모크는 `scripts/explore-http-smoke.mjs`, `scripts/exp
 ## 라이선스
 
 [MIT License](LICENSE)입니다.
+
+## Exhibition V2 (설계 정본)
+[Exhibition V2 — 실제 사용 가치의 증거](docs/EXHIBITION-V2.md) · [Composition System V2](https://github.com/winterholic/design-system-static-kit-core/blob/main/docs/COMPOSITION-SYSTEM-V2.md). Technical fixture / Design study / Flagship을 분리하고 실제 전체 화면, 과업, provenance, export/replay, 독립 시각 검수를 기준으로 큐레이션한다. 위 기존 수량은 README에 명시된 기존 Core 기준이며 신규 전시 승인 수가 아니다. 현재 설계만 반영, 운영 변경 없음.
