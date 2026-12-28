@@ -39,3 +39,12 @@ export function renderShowcase(id:string) {
   if(typeof value.html!=='string') throw new Error('Showcase HTML missing');
   return value.html;
 }
+
+/** Studio's existing v1 JSON-fragment protocol. The receiving Studio validates
+ * again and keeps its normal unsaved-work confirmation. Never force upgrade. */
+export function showcaseStudioPath(id:string) {
+  const doc=showcaseDocument(id);
+  if(!doc) return null;
+  const token='j.'+Buffer.from(JSON.stringify({v:1,doc,origin:null,picked:{},modified:true}),'utf8').toString('base64url');
+  return token.length<=60000?'/studio#d='+token:null;
+}
