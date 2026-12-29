@@ -82,3 +82,6 @@ EV2-00 실제 운영 URL/배포 digest/main/build inputs 비교, 전체 전시 i
 
 ## 11. Design Intelligence V2 연계 (2026-12-29)
 [Design Intelligence V2](https://github.com/winterholic/design-system-static-kit-core/blob/main/docs/DESIGN-INTELLIGENCE-V2.md)의 실제 guide/harmony/recipe/preset 적용 사례를 exact provenance로 연결한다. Preset의 지원 입력 범위와 실제 산출물의 Flagship G3+ 승인은 별개다. 프리셋 기술 성공을 외부 경쟁력이나 임의 입력 미감 보증으로 승격하지 않는다. 약한 대조 사례는 study/QA fixture에만 배치. 원본 실제 출력과 독립 review가 있는 경우에만 승인 예시로 노출한다.
+
+## Performance V2 연계 (2026-12-29, 설계)
+[Performance Architecture V2](https://github.com/winterholic/design-system-static-kit-core/blob/main/docs/PERFORMANCE-ARCHITECTURE-V2.md) · [Artifact & Distribution](https://github.com/winterholic/design-system-static-kit-core/blob/main/docs/performance-v2/ARTIFACT-DISTRIBUTION.md). PF2-04/09/12: actual approved previews served as pinned artifacts, no routine request-time compile per gallery card; retain true interactive detail, compare quality/behavior and existing deep links, actual deployment parity. 기존 기능과 실제 품질 유지, static-first/local-first, 별도 backend/DB 기본 도입 금지. 제품 구현 및 성능 검증/배포 미완료.
