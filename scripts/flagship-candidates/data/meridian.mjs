@@ -67,7 +67,7 @@ const row = (p, total) => ({
 });
 
 /** opts.kpis: KPI 줄을 넣는가 / opts.rowDetails: 행 상세 / opts.list: 오른쪽 위험 목록 */
-export function meridianContent({kpis = true, rowDetails = false, list = false, fold = true} = {}) {
+export function meridianContent({kpis = true, rowDetails = false, list = false, fold = true, risk = false, axisFit = true} = {}) {
   const s = summary(), top = s.ccyRows[0], total = s.value;
   const sorted = [...s.ps].sort((a, b) => a.plPct - b.plPct);
   const content = {
@@ -95,6 +95,18 @@ export function meridianContent({kpis = true, rowDetails = false, list = false, 
     {label: '손실 종목', value: `${s.losers.length}/${s.ps.length}`, caption: `−8% 이하 ${s.deep.length}개`, deltaSentiment: 'bad'},
   ];
   if (list) content.list = {title: '손실이 큰 종목', items: sorted.slice(0, 5).map(p => ({title: `${p.name} (${p.symbol}) ${pct(p.plPct)}`, description: `보유 ${num(p.qty, 0)}주 · 평균단가 ${money(p.ccy, p.avg)} · 현재가 ${money(p.ccy, p.price)}`, meta: `${AS_OF} ${p.time} · ${p.ccy}`}))};
+  // r4(ADR v2-0017): 위험 시각화. 값은 위 원자료에서 계산한다(손으로 쓴 값 없음). dashboard-grid 전용(erp-workspace는 charts를 받지 않는다).
+  if (risk) {
+    const share = s.ccyRows.map(([k, v]) => [k, Math.round(v / total * 1000) / 10]), pls = s.ps.map(p => Math.round(p.plPct * 100) / 100);
+    const fit = (hi, step) => Math.ceil(hi / step) * step;
+    content.charts = [
+      {kind: 'bars-h', title: '통화별 노출', caption: '평가금액 기준 비중(가정 환율)', unit: '%', labels: 'values', categories: share.map(x => x[0]), series: [{name: '비중', values: share.map(x => x[1])}], ...(axisFit ? {axis: {min: 0, max: fit(Math.max(...share.map(x => x[1])), 10)}} : {})},
+      {kind: 'histogram', title: '손익률 분포', caption: `${s.ps.length}종목의 손익률(%) 분포, 손실 ${s.losers.length}개`, unit: '%', xLabel: '손익률(%)', yLabel: '종목 수', bins: 8, series: [{name: '종목', samples: pls}]},
+    ];
+    content.list = {title: '손실 상위 5종목', items: sorted.slice(0, 5).map(p => ({title: p.name, description: `${p.symbol} · ${p.ccy} · 손익 ${pct(p.plPct)}`}))};
+    content.actions = [{label: '보고서 내보내기', variant: 'primary'}];
+    content.description += ' 위험은 통화 노출과 손익 분포 두 그림으로 봅니다.';
+  }
   if (rowDetails) content.table.rowDetails = s.ps.map(p => ({title: `${p.name} (${p.symbol})`, body: `평균단가 ${money(p.ccy, p.avg)} 대비 현재가 ${money(p.ccy, p.price)}로 ${pct(p.plPct)}, 평가손익 ${p.plKrw < 0 ? minus : '+'}${krw(Math.abs(p.plKrw))}입니다.`}));
   return content;
 }

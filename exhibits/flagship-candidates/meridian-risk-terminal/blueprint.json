@@ -2,20 +2,20 @@
   "version": "2.0",
   "catalogVersion": "2.7.0",
   "name": "Meridian",
-  "theme": "ledger",
-  "palette": "dark-slate-whisper",
+  "theme": "insight",
+  "palette": "deep-blue-sea",
   "mode": "dark",
-  "pageType": "listing",
-  "shell": "sidebar",
+  "pageType": "dashboard",
+  "shell": "rail",
   "typography": "sans",
   "density": "compact",
-  "radius": "subtle",
+  "radius": "soft",
   "control": "match",
-  "elevation": "outline",
-  "motion": "none",
-  "icon": "line-square",
+  "elevation": "soft",
+  "motion": "subtle",
+  "icon": "line",
   "ornament": "none",
-  "backdrop": "plain",
+  "backdrop": "tint",
   "width": "full",
   "scale": "tight",
   "weight": "medium",
@@ -67,31 +67,14 @@
       {
         "type": "page-header",
         "title": "포지션 위험 터미널",
-        "description": "보유 30종목, 평가금액 6.8억원(가정 환율). 손실 종목 12개이며 Solaire Grid가 −13.86%로 가장 큽니다. ★는 관심목록입니다.",
+        "description": "보유 30종목, 평가금액 6.8억원(가정 환율). 손실 종목 12개이며 Solaire Grid가 −13.86%로 가장 큽니다. ★는 관심목록입니다. 위험은 통화 노출과 손익 분포 두 그림으로 봅니다.",
         "actions": [
           {
-            "label": "주문 추가",
             "href": "#main",
-            "variant": "primary"
-          },
-          {
-            "label": "내보내기",
-            "href": "#main",
-            "variant": "secondary"
+            "variant": "primary",
+            "label": "보고서 내보내기"
           }
         ]
-      },
-      {
-        "type": "filter-bar",
-        "placeholder": "종목 포지션 검색",
-        "filters": [
-          "전체",
-          "USD",
-          "KRW",
-          "GBP",
-          "EUR"
-        ],
-        "selected": 0
       },
       {
         "type": "grid",
@@ -120,6 +103,139 @@
         ]
       },
       {
+        "type": "aside",
+        "side": "end",
+        "label": "손실 상위 5종목",
+        "size": "narrow",
+        "children": [
+          {
+            "type": "grid",
+            "columns": "two",
+            "children": [
+              {
+                "type": "chart",
+                "kind": "bars-h",
+                "title": "통화별 노출",
+                "caption": "평가금액 기준 비중(가정 환율)",
+                "unit": "%",
+                "categories": [
+                  "KRW",
+                  "USD",
+                  "GBP",
+                  "JPY",
+                  "EUR",
+                  "HKD"
+                ],
+                "series": [
+                  {
+                    "name": "비중",
+                    "values": [
+                      25.1,
+                      23.9,
+                      17.8,
+                      16.4,
+                      12.9,
+                      4
+                    ]
+                  }
+                ],
+                "axis": {
+                  "min": 0,
+                  "max": 30
+                },
+                "labels": "values"
+              },
+              {
+                "type": "chart",
+                "kind": "histogram",
+                "title": "손익률 분포",
+                "caption": "30종목의 손익률(%) 분포, 손실 12개",
+                "unit": "%",
+                "series": [
+                  {
+                    "name": "종목",
+                    "samples": [
+                      5.78,
+                      -12.5,
+                      16.26,
+                      -3.63,
+                      12.68,
+                      13.73,
+                      -8.24,
+                      -13.08,
+                      22.4,
+                      1.48,
+                      -7.73,
+                      8.84,
+                      -7.44,
+                      7.44,
+                      4.99,
+                      11.57,
+                      -5.45,
+                      6.26,
+                      -13.86,
+                      8.9,
+                      5.82,
+                      -13.14,
+                      -10.57,
+                      12.24,
+                      -6.65,
+                      6.35,
+                      18.35,
+                      -9.26,
+                      9.01,
+                      6.89
+                    ]
+                  }
+                ],
+                "xLabel": "손익률(%)",
+                "yLabel": "종목 수",
+                "bins": 8
+              }
+            ]
+          },
+          {
+            "type": "list",
+            "title": "손실 상위 5종목",
+            "items": [
+              {
+                "title": "Solaire Grid",
+                "description": "SOL · EUR · 손익 −13.86%"
+              },
+              {
+                "title": "Torquay Mining",
+                "description": "TRQ · GBP · 손익 −13.14%"
+              },
+              {
+                "title": "Harven Biologics",
+                "description": "HVN · USD · 손익 −13.08%"
+              },
+              {
+                "title": "동해에너지",
+                "description": "DHE · KRW · 손익 −12.50%"
+              },
+              {
+                "title": "Helixon Pharma",
+                "description": "HLX · GBP · 손익 −10.57%"
+              }
+            ],
+            "variant": "card"
+          }
+        ]
+      },
+      {
+        "type": "filter-bar",
+        "placeholder": "종목 포지션 검색",
+        "filters": [
+          "전체",
+          "USD",
+          "KRW",
+          "GBP",
+          "EUR"
+        ],
+        "selected": 0
+      },
+      {
         "type": "metric",
         "label": "platform-purpose-4",
         "value": "0"
@@ -129,16 +245,16 @@
   "materials": {
     "palette": "palette:blueprint-tech",
     "subtokenSet": "subtoken-set:data-dense",
-    "typeSystem": "type-system:work-insight",
-    "styleContext": "style-context:ledger",
+    "typeSystem": "type-system:work-finance-numeric",
+    "styleContext": "style-context:insight",
     "families": {
-      "base-component:card-surface": "family:dense-enterprise",
-      "base-component:data-table": "family:dense-enterprise"
+      "base-component:card-surface": "family:corporate-formal",
+      "base-component:data-table": "family:corporate-formal"
     },
     "purposes": [
       {
         "id": "purpose:card.kpi",
-        "visual": "family:dense-enterprise",
+        "visual": "family:corporate-formal",
         "content": {
           "label": "평가금액",
           "value": "6.8억",
@@ -148,7 +264,7 @@
       },
       {
         "id": "purpose:card.kpi",
-        "visual": "family:dense-enterprise",
+        "visual": "family:corporate-formal",
         "content": {
           "label": "평가손익",
           "value": "+0.77%",
@@ -160,7 +276,7 @@
       },
       {
         "id": "purpose:card.kpi",
-        "visual": "family:dense-enterprise",
+        "visual": "family:corporate-formal",
         "content": {
           "label": "KRW 노출",
           "value": "25.1%",
@@ -169,7 +285,7 @@
       },
       {
         "id": "purpose:card.kpi",
-        "visual": "family:dense-enterprise",
+        "visual": "family:corporate-formal",
         "content": {
           "label": "손실 종목",
           "value": "12/30",
@@ -541,7 +657,8 @@
     ],
     "surface": "surface:hairline-panel",
     "motion": "motion:snappy",
-    "background": "background:plain-canvas",
-    "media": "media:square-tech"
+    "background": "background:blueprint-grid-lines",
+    "media": "media:square-tech",
+    "renderRevision": "responsive-10"
   }
 }

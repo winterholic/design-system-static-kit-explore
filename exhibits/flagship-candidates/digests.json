@@ -1,19 +1,19 @@
 {
   "core": {
     "version": "2.1.0",
-    "sourceCommit": null
+    "sourceCommit": "a198bfa"
   },
   "candidates": [
     {
       "id": "meridian-risk-terminal",
-      "outputDigest": "c42729b77c83ddc9c4617ab0f57b3f69a9ed14645a1d21a3e0bdaeb2792b4478",
+      "outputDigest": "e9f8c1f9e8e2b49b9a935c70969116a04720c760207b3cee526adbc0bfcb8c56",
       "verdict": "pass",
       "quality": "pass 100",
       "picks": [
         {
-          "id": "style-context:ledger",
+          "id": "style-context:insight",
           "revision": "0.1.0",
-          "digest": "sha256:7e6c0307481d53b51aa717571c2cba55c77b56cc52f1e13538362a50c1a78654"
+          "digest": "sha256:78363b2fe7860a3c4d176a026f8ea36b813e9ef16ac30075a7c06c6939f71dcd"
         },
         {
           "id": "palette:blueprint-tech",
@@ -21,9 +21,9 @@
           "digest": "sha256:36e2a5085b00a7b9b7939587108680e9cdc05ddb54d073160f13e022dd39ae4c"
         },
         {
-          "id": "type-system:work-insight",
+          "id": "type-system:work-finance-numeric",
           "revision": "0.1.0",
-          "digest": "sha256:ab31f4de162708c8deb2a936d56657e550817e71b539c2685ca5b00d11dacce0"
+          "digest": "sha256:e1ff6e1f7c369df5336d3817e98152837efbe8c53b8f812f2b5ec31145334b1b"
         },
         {
           "id": "surface:hairline-panel",
@@ -31,9 +31,9 @@
           "digest": "sha256:2bb759bd1137023cd72c2366de162050bfd4ca94c2272ad51d9530d15fd03067"
         },
         {
-          "id": "background:plain-canvas",
+          "id": "background:blueprint-grid-lines",
           "revision": "0.1.0",
-          "digest": "sha256:404aa39674fcb5f3011157c761db7b57daeff6cf8af20ba3b9ca4c5b99a3b172"
+          "digest": "sha256:4717a500474ce1c78fddd1506d627057cd1a7aba8405fa91c39135a65baf0abb"
         },
         {
           "id": "motion:snappy",
@@ -54,7 +54,7 @@
     },
     {
       "id": "northline-architecture",
-      "outputDigest": "44ebf7fc27c3f2ef0586cd320336b4ddba1fc5493fac2a3b67729a737ade9917",
+      "outputDigest": "70687c5d33327be2ac9b28acc82255a37e7d200bf7d9c9581dad0fc3ab6f62de",
       "verdict": "pass",
       "quality": "pass 100",
       "picks": [

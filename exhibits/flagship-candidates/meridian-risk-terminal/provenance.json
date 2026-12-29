@@ -9,7 +9,7 @@
         "name": "Meridian",
         "dateline": false,
         "title": "포지션 위험 터미널",
-        "description": "보유 30종목, 평가금액 6.8억원(가정 환율). 손실 종목 12개이며 Solaire Grid가 −13.86%로 가장 큽니다. ★는 관심목록입니다.",
+        "description": "보유 30종목, 평가금액 6.8억원(가정 환율). 손실 종목 12개이며 Solaire Grid가 −13.86%로 가장 큽니다. ★는 관심목록입니다. 위험은 통화 노출과 손익 분포 두 그림으로 봅니다.",
         "nav": [
           {
             "label": "포지션",
@@ -411,23 +411,135 @@
             "caption": "−8% 이하 7개",
             "deltaSentiment": "bad"
           }
+        ],
+        "charts": [
+          {
+            "kind": "bars-h",
+            "title": "통화별 노출",
+            "caption": "평가금액 기준 비중(가정 환율)",
+            "unit": "%",
+            "labels": "values",
+            "categories": [
+              "KRW",
+              "USD",
+              "GBP",
+              "JPY",
+              "EUR",
+              "HKD"
+            ],
+            "series": [
+              {
+                "name": "비중",
+                "values": [
+                  25.1,
+                  23.9,
+                  17.8,
+                  16.4,
+                  12.9,
+                  4
+                ]
+              }
+            ],
+            "axis": {
+              "min": 0,
+              "max": 30
+            }
+          },
+          {
+            "kind": "histogram",
+            "title": "손익률 분포",
+            "caption": "30종목의 손익률(%) 분포, 손실 12개",
+            "unit": "%",
+            "xLabel": "손익률(%)",
+            "yLabel": "종목 수",
+            "bins": 8,
+            "series": [
+              {
+                "name": "종목",
+                "samples": [
+                  5.78,
+                  -12.5,
+                  16.26,
+                  -3.63,
+                  12.68,
+                  13.73,
+                  -8.24,
+                  -13.08,
+                  22.4,
+                  1.48,
+                  -7.73,
+                  8.84,
+                  -7.44,
+                  7.44,
+                  4.99,
+                  11.57,
+                  -5.45,
+                  6.26,
+                  -13.86,
+                  8.9,
+                  5.82,
+                  -13.14,
+                  -10.57,
+                  12.24,
+                  -6.65,
+                  6.35,
+                  18.35,
+                  -9.26,
+                  9.01,
+                  6.89
+                ]
+              }
+            ]
+          }
+        ],
+        "list": {
+          "title": "손실 상위 5종목",
+          "items": [
+            {
+              "title": "Solaire Grid",
+              "description": "SOL · EUR · 손익 −13.86%"
+            },
+            {
+              "title": "Torquay Mining",
+              "description": "TRQ · GBP · 손익 −13.14%"
+            },
+            {
+              "title": "Harven Biologics",
+              "description": "HVN · USD · 손익 −13.08%"
+            },
+            {
+              "title": "동해에너지",
+              "description": "DHE · KRW · 손익 −12.50%"
+            },
+            {
+              "title": "Helixon Pharma",
+              "description": "HLX · GBP · 손익 −10.57%"
+            }
+          ]
+        },
+        "actions": [
+          {
+            "label": "보고서 내보내기",
+            "variant": "primary"
+          }
         ]
       },
-      "pattern": "erp-workspace"
+      "pattern": "dashboard-grid",
+      "renderRevision": "responsive-10"
     }
   },
   "index": {
-    "catalogDigest": "0ffe3b681af46768322b214b01875e1632ef780ebd0e37cd2a69f5518169f61f",
-    "indexDigest": "4f1d44b113174610014946e380a8fdb67c4cc812294968ad6dc64efe1d6a77b4",
+    "catalogDigest": "acb9572439c6485c94b944f76fedf5267866a7c70afa6cd13b9f774dcb747f5d",
+    "indexDigest": "d481174bf43c35767719baafb73f7e76f815beaf992151558f2cc4448ac40132",
     "dictionaryRevision": "ko-en-5"
   },
   "picks": [
     {
       "kind": "style-context",
       "ref": {
-        "id": "style-context:ledger",
+        "id": "style-context:insight",
         "revision": "0.1.0",
-        "digest": "sha256:7e6c0307481d53b51aa717571c2cba55c77b56cc52f1e13538362a50c1a78654"
+        "digest": "sha256:78363b2fe7860a3c4d176a026f8ea36b813e9ef16ac30075a7c06c6939f71dcd"
       },
       "how": "harmony:direction",
       "reasons": [
@@ -455,19 +567,16 @@
     {
       "kind": "type-system",
       "ref": {
-        "id": "type-system:work-insight",
+        "id": "type-system:work-finance-numeric",
         "revision": "0.1.0",
-        "digest": "sha256:ab31f4de162708c8deb2a936d56657e550817e71b539c2685ca5b00d11dacce0"
+        "digest": "sha256:e1ff6e1f7c369df5336d3817e98152837efbe8c53b8f812f2b5ec31145334b1b"
       },
       "how": "harmony",
       "reasons": [
-        "질의 분위기 calm·technical 일치",
+        "질의 분위기 technical 일치",
         "방향 재료와 분위기 공유",
         "work-dashboard 과업 성향에 맞는 분위기",
-        "discover 상위",
-        "관계 점수 35",
-        "서체 짝(geometric)이 테마 서체(sans)와 같은 산세리프 계열이다",
-        "work 맥락은 시스템 용도로 work를 가장 먼저 기대한다"
+        "질의 낱말이 라벨·id·본문에 직접 일치"
       ]
     },
     {
@@ -483,26 +592,24 @@
         "방향 재료와 분위기 공유",
         "work-dashboard 과업 성향에 맞는 분위기",
         "discover 상위",
-        "관계 점수 60",
-        "레저는 radius=subtle를 1순위로 선호한다",
-        "레저는 elevation=outline를 1순위로 선호한다"
+        "관계 점수 40",
+        "인사이트는 radius=subtle를 2순위로 선호한다",
+        "인사이트는 elevation=outline를 2순위로 선호한다"
       ]
     },
     {
       "kind": "background",
       "ref": {
-        "id": "background:plain-canvas",
+        "id": "background:blueprint-grid-lines",
         "revision": "0.1.0",
-        "digest": "sha256:404aa39674fcb5f3011157c761db7b57daeff6cf8af20ba3b9ca4c5b99a3b172"
+        "digest": "sha256:4717a500474ce1c78fddd1506d627057cd1a7aba8405fa91c39135a65baf0abb"
       },
       "how": "harmony",
       "reasons": [
-        "질의 분위기 calm 일치",
+        "질의 분위기 technical 일치",
         "방향 재료와 분위기 공유",
         "work-dashboard 과업 성향에 맞는 분위기",
-        "관계 점수 30",
-        "레저는 backdrop=plain를 1순위로 선호한다",
-        "레저는 ornament=none를 1순위로 선호한다"
+        "discover 상위"
       ]
     },
     {
@@ -518,8 +625,8 @@
         "방향 재료와 분위기 공유",
         "work-dashboard 과업 성향에 맞는 분위기",
         "질의 낱말이 라벨·id·본문에 직접 일치",
-        "관계 점수 10",
-        "레저는 motion=subtle를 2순위로 선호한다"
+        "관계 점수 30",
+        "인사이트는 motion=subtle를 1순위로 선호한다"
       ]
     },
     {
@@ -534,9 +641,7 @@
         "질의 분위기 technical 일치",
         "방향 재료와 분위기 공유",
         "work-dashboard 과업 성향에 맞는 분위기",
-        "discover 상위",
-        "관계 점수 10",
-        "레저는 icon=line-square를 1순위로 선호한다"
+        "discover 상위"
       ]
     },
     {
@@ -554,14 +659,14 @@
   ],
   "discoverGaps": [],
   "plan": {
-    "planDigest": "dcb6ca547b2d20fbb5c6a082a4a0f7f1443cd444c68ace19a286e828a37912c2",
+    "planDigest": "b904a08b6faf86ea5e56def8cdb406abcfa4494f6c84faf3d87f0c1824737599",
     "applied": [
       {
-        "ref": "style-context:ledger",
+        "ref": "style-context:insight",
         "kind": "style-context",
         "via": "assembleDesign",
         "slot": "styleContext",
-        "value": "style-context:ledger"
+        "value": "style-context:insight"
       },
       {
         "ref": "palette:blueprint-tech",
@@ -571,11 +676,11 @@
         "value": "palette:blueprint-tech"
       },
       {
-        "ref": "type-system:work-insight",
+        "ref": "type-system:work-finance-numeric",
         "kind": "type-system",
         "via": "assembleDesign",
         "slot": "typeSystem",
-        "value": "type-system:work-insight"
+        "value": "type-system:work-finance-numeric"
       },
       {
         "ref": "surface:hairline-panel",
@@ -585,11 +690,11 @@
         "value": "surface:hairline-panel"
       },
       {
-        "ref": "background:plain-canvas",
+        "ref": "background:blueprint-grid-lines",
         "kind": "background",
         "via": "assembleDesign",
         "slot": "background",
-        "value": "background:plain-canvas"
+        "value": "background:blueprint-grid-lines"
       },
       {
         "ref": "motion:snappy",
@@ -616,11 +721,11 @@
     "unapplied": [],
     "editSteps": [],
     "assembleRequest": {
-      "styleContext": "style-context:ledger",
+      "styleContext": "style-context:insight",
       "palette": "palette:blueprint-tech",
-      "typeSystem": "type-system:work-insight",
+      "typeSystem": "type-system:work-finance-numeric",
       "surface": "surface:hairline-panel",
-      "background": "background:plain-canvas",
+      "background": "background:blueprint-grid-lines",
       "motion": "motion:snappy",
       "media": "media:square-tech",
       "mode": "dark",
@@ -630,7 +735,7 @@
         "name": "Meridian",
         "dateline": false,
         "title": "포지션 위험 터미널",
-        "description": "보유 30종목, 평가금액 6.8억원(가정 환율). 손실 종목 12개이며 Solaire Grid가 −13.86%로 가장 큽니다. ★는 관심목록입니다.",
+        "description": "보유 30종목, 평가금액 6.8억원(가정 환율). 손실 종목 12개이며 Solaire Grid가 −13.86%로 가장 큽니다. ★는 관심목록입니다. 위험은 통화 노출과 손익 분포 두 그림으로 봅니다.",
         "nav": [
           {
             "label": "포지션",
@@ -1032,49 +1137,149 @@
             "caption": "−8% 이하 7개",
             "deltaSentiment": "bad"
           }
+        ],
+        "charts": [
+          {
+            "kind": "bars-h",
+            "title": "통화별 노출",
+            "caption": "평가금액 기준 비중(가정 환율)",
+            "unit": "%",
+            "labels": "values",
+            "categories": [
+              "KRW",
+              "USD",
+              "GBP",
+              "JPY",
+              "EUR",
+              "HKD"
+            ],
+            "series": [
+              {
+                "name": "비중",
+                "values": [
+                  25.1,
+                  23.9,
+                  17.8,
+                  16.4,
+                  12.9,
+                  4
+                ]
+              }
+            ],
+            "axis": {
+              "min": 0,
+              "max": 30
+            }
+          },
+          {
+            "kind": "histogram",
+            "title": "손익률 분포",
+            "caption": "30종목의 손익률(%) 분포, 손실 12개",
+            "unit": "%",
+            "xLabel": "손익률(%)",
+            "yLabel": "종목 수",
+            "bins": 8,
+            "series": [
+              {
+                "name": "종목",
+                "samples": [
+                  5.78,
+                  -12.5,
+                  16.26,
+                  -3.63,
+                  12.68,
+                  13.73,
+                  -8.24,
+                  -13.08,
+                  22.4,
+                  1.48,
+                  -7.73,
+                  8.84,
+                  -7.44,
+                  7.44,
+                  4.99,
+                  11.57,
+                  -5.45,
+                  6.26,
+                  -13.86,
+                  8.9,
+                  5.82,
+                  -13.14,
+                  -10.57,
+                  12.24,
+                  -6.65,
+                  6.35,
+                  18.35,
+                  -9.26,
+                  9.01,
+                  6.89
+                ]
+              }
+            ]
+          }
+        ],
+        "list": {
+          "title": "손실 상위 5종목",
+          "items": [
+            {
+              "title": "Solaire Grid",
+              "description": "SOL · EUR · 손익 −13.86%"
+            },
+            {
+              "title": "Torquay Mining",
+              "description": "TRQ · GBP · 손익 −13.14%"
+            },
+            {
+              "title": "Harven Biologics",
+              "description": "HVN · USD · 손익 −13.08%"
+            },
+            {
+              "title": "동해에너지",
+              "description": "DHE · KRW · 손익 −12.50%"
+            },
+            {
+              "title": "Helixon Pharma",
+              "description": "HLX · GBP · 손익 −10.57%"
+            }
+          ]
+        },
+        "actions": [
+          {
+            "label": "보고서 내보내기",
+            "variant": "primary"
+          }
         ]
       },
-      "pattern": "erp-workspace"
+      "pattern": "dashboard-grid",
+      "renderRevision": "responsive-10"
     },
     "compatibility": {
       "ok": true,
       "checkedIds": [
-        "style-context:ledger",
+        "style-context:insight",
         "palette:blueprint-tech",
-        "type-system:work-insight",
+        "type-system:work-finance-numeric",
         "surface:hairline-panel",
-        "background:plain-canvas",
+        "background:blueprint-grid-lines",
         "motion:snappy",
         "media:square-tech"
       ],
       "relations": [
         {
-          "from": "style-context:ledger",
+          "from": "style-context:insight",
           "type": "prefers",
           "to": "palette:blueprint-tech",
           "reason": "테마가 특정 색감을 요구하지 않아 범용 팔레트(블루프린트 테크)가 기본 후보다"
-        },
-        {
-          "from": "style-context:ledger",
-          "type": "prefers",
-          "to": "type-system:work-insight",
-          "reason": "서체 짝(geometric)이 테마 서체(sans)와 같은 산세리프 계열이다"
-        },
-        {
-          "from": "style-context:ledger",
-          "type": "prefers",
-          "to": "type-system:work-insight",
-          "reason": "work 맥락은 시스템 용도로 work를 가장 먼저 기대한다"
         }
       ]
     }
   },
   "verification": [
     {
-      "ref": "style-context:ledger",
+      "ref": "style-context:insight",
       "slot": "styleContext",
-      "expected": "style-context:ledger",
-      "actual": "style-context:ledger",
+      "expected": "style-context:insight",
+      "actual": "style-context:insight",
       "ok": true
     },
     {
@@ -1085,10 +1290,10 @@
       "ok": true
     },
     {
-      "ref": "type-system:work-insight",
+      "ref": "type-system:work-finance-numeric",
       "slot": "typeSystem",
-      "expected": "type-system:work-insight",
-      "actual": "type-system:work-insight",
+      "expected": "type-system:work-finance-numeric",
+      "actual": "type-system:work-finance-numeric",
       "ok": true
     },
     {
@@ -1099,10 +1304,10 @@
       "ok": true
     },
     {
-      "ref": "background:plain-canvas",
+      "ref": "background:blueprint-grid-lines",
       "slot": "background",
-      "expected": "background:plain-canvas",
-      "actual": "background:plain-canvas",
+      "expected": "background:blueprint-grid-lines",
+      "actual": "background:blueprint-grid-lines",
       "ok": true
     },
     {
@@ -1143,15 +1348,14 @@
     "contractWarnings": []
   },
   "composed": {
-    "renderRevision": null,
-    "renderRevisionNote": "Blueprint에 renderRevision이 기록되지 않았다(요청이 없었다): revision 비교가 모두 거짓이 되므로 responsive-6 이상 규칙은 적용되지 않는다. responsive-9로 간주하지 말 것",
+    "renderRevision": "responsive-10",
     "refs": [
       {
-        "id": "background:plain-canvas",
+        "id": "background:blueprint-grid-lines",
         "ref": {
-          "id": "background:plain-canvas",
+          "id": "background:blueprint-grid-lines",
           "revision": "0.1.0",
-          "digest": "sha256:404aa39674fcb5f3011157c761db7b57daeff6cf8af20ba3b9ca4c5b99a3b172"
+          "digest": "sha256:4717a500474ce1c78fddd1506d627057cd1a7aba8405fa91c39135a65baf0abb"
         }
       },
       {
@@ -1171,11 +1375,11 @@
         }
       },
       {
-        "id": "family:dense-enterprise",
+        "id": "family:corporate-formal",
         "ref": {
-          "id": "family:dense-enterprise",
+          "id": "family:corporate-formal",
           "revision": "0.1.0",
-          "digest": "sha256:46ceed44a4d1bc16e92dc50162b2dbe29bfb75b7529a90c82ff64ccc96616a3d"
+          "digest": "sha256:2166e94aa653e7452065d980bb80d5aeea3d86d1ffc8f734dfad79c0f27d53cd"
         }
       },
       {
@@ -1227,11 +1431,11 @@
         }
       },
       {
-        "id": "style-context:ledger",
+        "id": "style-context:insight",
         "ref": {
-          "id": "style-context:ledger",
+          "id": "style-context:insight",
           "revision": "0.1.0",
-          "digest": "sha256:7e6c0307481d53b51aa717571c2cba55c77b56cc52f1e13538362a50c1a78654"
+          "digest": "sha256:78363b2fe7860a3c4d176a026f8ea36b813e9ef16ac30075a7c06c6939f71dcd"
         }
       },
       {
@@ -1251,11 +1455,11 @@
         }
       },
       {
-        "id": "type-system:work-insight",
+        "id": "type-system:work-finance-numeric",
         "ref": {
-          "id": "type-system:work-insight",
+          "id": "type-system:work-finance-numeric",
           "revision": "0.1.0",
-          "digest": "sha256:ab31f4de162708c8deb2a936d56657e550817e71b539c2685ca5b00d11dacce0"
+          "digest": "sha256:e1ff6e1f7c369df5336d3817e98152837efbe8c53b8f812f2b5ec31145334b1b"
         }
       }
     ]
@@ -1265,8 +1469,8 @@
     "intent": {
       "query": "차분하고 정밀한 금융 업무 터미널 다크",
       "purpose": "work-dashboard",
-      "pattern": "erp-workspace",
-      "pageContext": "listing",
+      "pattern": "dashboard-grid",
+      "pageContext": "dashboard",
       "moods": [
         "calm",
         "technical"
@@ -1275,23 +1479,23 @@
     },
     "direction": {
       "ref": {
-        "id": "style-context:ledger",
+        "id": "style-context:insight",
         "revision": "0.1.0",
-        "digest": "sha256:7e6c0307481d53b51aa717571c2cba55c77b56cc52f1e13538362a50c1a78654"
+        "digest": "sha256:78363b2fe7860a3c4d176a026f8ea36b813e9ef16ac30075a7c06c6939f71dcd"
       },
-      "id": "style-context:ledger",
-      "label": "레저",
+      "id": "style-context:insight",
+      "label": "인사이트",
       "moods": [
-        "technical",
-        "minimal"
+        "warm",
+        "technical"
       ],
-      "score": 80,
+      "score": 77,
       "parts": {
         "mood": 40,
         "cohesion": 0,
         "profile": 10,
         "avoid": 0,
-        "discover": 30,
+        "discover": 27,
         "lexical": 0,
         "mode": 0
       },
@@ -1300,16 +1504,16 @@
         "work-dashboard 과업 성향에 맞는 분위기",
         "discover 상위"
       ],
-      "basis": "moods technical·minimal"
+      "basis": "moods warm·technical"
     },
     "compatibility": {
       "ok": true,
       "checkedIds": [
-        "style-context:ledger",
+        "style-context:insight",
         "palette:blueprint-tech",
-        "type-system:work-insight",
+        "type-system:work-finance-numeric",
         "surface:hairline-panel",
-        "background:plain-canvas",
+        "background:blueprint-grid-lines",
         "motion:snappy",
         "media:square-tech"
       ],
@@ -1317,28 +1521,28 @@
     },
     "alternatives": [
       {
+        "direction": "style-context:insight",
+        "moods": [
+          "warm",
+          "technical"
+        ],
+        "difference": "콘솔와 다른 분위기 방향(warm·technical)이고 질의 일치 점수는 77 대 94다."
+      },
+      {
         "direction": "style-context:ledger",
         "moods": [
           "technical",
           "minimal"
         ],
-        "difference": "인사이트와 다른 분위기 방향(technical·minimal)이고 질의 일치 점수는 80 대 83다."
+        "difference": "콘솔와 다른 분위기 방향(technical·minimal)이고 질의 일치 점수는 74 대 94다."
       },
       {
-        "direction": "style-context:wine",
+        "direction": "style-context:bank",
         "moods": [
           "calm",
-          "premium"
+          "trust"
         ],
-        "difference": "인사이트와 다른 분위기 방향(calm·premium)이고 질의 일치 점수는 57 대 83다."
-      },
-      {
-        "direction": "style-context:cafe",
-        "moods": [
-          "calm",
-          "warm"
-        ],
-        "difference": "인사이트와 다른 분위기 방향(calm·warm)이고 질의 일치 점수는 50 대 83다."
+        "difference": "콘솔와 다른 분위기 방향(calm·trust)이고 질의 일치 점수는 50 대 94다."
       }
     ],
     "notes": []
@@ -1346,11 +1550,11 @@
   "contractVersion": "1.3.0",
   "catalogVersion": "2.7.0",
   "fileDigests": {
-    "index.html": "044a382eb74f106c1329a8b2a12849ec75acb328431287ea19378df5e6588969",
-    "tokens.css": "1b60273337a3031f5b74a59d5211c70aad400c20863239f3de43d10fe51f7eda",
-    "tokens.json": "f02553303ea569249729ed9f4b18c1838ce2c351f33de862120b141de32440fd",
-    "blueprint.json": "34fdb1d5e039e6b2e81d5c13d72b43c1260963b82a8f4b2bb6d7c28e637c7cc8",
-    "compile-manifest.json": "bce4f090985e4de49002f964975184d8f3f144a1fbeda0075218052ea8608454"
+    "index.html": "6f5a0eeb7f7236f26e74aa527a3794f0ab9937f206f53d729b342712e9704726",
+    "tokens.css": "be177af0c967a6615ec7ccc38cfbfd804ab8a2484d20f6049764f4e797ae277d",
+    "tokens.json": "01e1e1629a189d73dff2e5b97f9f4e023cdc8fb4f383e044b03796e577f1eb0c",
+    "blueprint.json": "be29e63bac726de6352ee8315e94502e0803595157b7455a52d17664a013b1f0",
+    "compile-manifest.json": "97e750ffc50f4d9684c892ea231f936e4a73e9d8f7a3777977fbe51572b581fb"
   },
-  "outputDigest": "c42729b77c83ddc9c4617ab0f57b3f69a9ed14645a1d21a3e0bdaeb2792b4478"
+  "outputDigest": "e9f8c1f9e8e2b49b9a935c70969116a04720c760207b3cee526adbc0bfcb8c56"
 }

@@ -115,7 +115,7 @@
       "media:fine-editorial",
       "axis-value:mode.light"
     ],
-    "outputDigest": "4455803acd925b511f236535414c6902127ef3912554bf0998f4a405fe50386a",
+    "outputDigest": "982a0ebb6362f1424b56682fc0b1e1bd36f6e1027a26569970fab5e5ee714187",
     "quality": "pass 100"
   },
   {
@@ -132,7 +132,7 @@
       "media:fine-editorial",
       "axis-value:mode.light"
     ],
-    "outputDigest": "02b91ba68a840dd4e461c809379c912f4383f5e542fdf3bda744b417ad0b9fff",
+    "outputDigest": "1cf9b1ca2bbffb2c6d768d49dd32b4449189589038c5d202ceabdb2edec3fc3d",
     "quality": "pass 100"
   },
   {
@@ -149,7 +149,7 @@
       "media:fine-editorial",
       "axis-value:mode.light"
     ],
-    "outputDigest": "6aef67a5c97628f5296cc2977f24b01f8f8cae0aea2b3024483df87ec182fff1",
+    "outputDigest": "bc8f96278e4ec194bce79e96bc9b5d78cb2ef3e7102c8b03f6197ee09b30b0e5",
     "quality": "pass 100"
   },
   {
@@ -167,6 +167,57 @@
       "axis-value:mode.dark"
     ],
     "outputDigest": "3f8788f0bb989f6ed363046c9f5e8a9170e8a8c2dd01e6aaa7d8e04b290b0299",
+    "quality": "pass 100"
+  },
+  {
+    "id": "t02-r3-erp-fold",
+    "of": "T02",
+    "note": "r3 최종: erp-workspace + KPI + 표(접기), 위험 시각화 없음, 템플릿 기본 행동(주문 추가·내보내기) 노출. 1440 1741 / 768 3054 / 390 3726px",
+    "picks": [
+      "style-context:ledger",
+      "palette:blueprint-tech",
+      "type-system:work-insight",
+      "surface:hairline-panel",
+      "background:plain-canvas",
+      "motion:snappy",
+      "media:square-tech",
+      "axis-value:mode.dark"
+    ],
+    "outputDigest": "c42729b77c83ddc9c4617ab0f57b3f69a9ed14645a1d21a3e0bdaeb2792b4478",
+    "quality": "pass 100"
+  },
+  {
+    "id": "t02-r4-dg-nofold",
+    "of": "T02",
+    "note": "dashboard-grid + 위험 시각화 + 접기 없음(390에서 숨긴 열 6개(이름·현재가·수량·평가금액·시각·통화)가 display:none이고 닿을 길이 없음을 확인). 390 6090px",
+    "picks": [
+      "style-context:insight",
+      "palette:blueprint-tech",
+      "type-system:work-finance-numeric",
+      "surface:hairline-panel",
+      "background:blueprint-grid-lines",
+      "motion:snappy",
+      "media:square-tech",
+      "axis-value:mode.dark"
+    ],
+    "outputDigest": "591941f14df0d8a617c30c66ab4cb3256b6eb875f739bdb360f4bb7796d8a13c",
+    "quality": "pass 100"
+  },
+  {
+    "id": "t02-r4-dg-autoaxis",
+    "of": "T02",
+    "note": "최종과 같고 막대 축을 자동(axis 입력 없음)에 맡긴 것: 막대 최대 25.1에 축이 50까지라 막대가 절반만 쓴다",
+    "picks": [
+      "style-context:insight",
+      "palette:blueprint-tech",
+      "type-system:work-finance-numeric",
+      "surface:hairline-panel",
+      "background:blueprint-grid-lines",
+      "motion:snappy",
+      "media:square-tech",
+      "axis-value:mode.dark"
+    ],
+    "outputDigest": "580d03ff20822743b8e1c76a44ea62f8c658464a9200d7353a66112ef29c0c25",
     "quality": "pass 100"
   }
 ]

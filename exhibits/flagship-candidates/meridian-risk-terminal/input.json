@@ -10,7 +10,7 @@
       "name": "Meridian",
       "dateline": false,
       "title": "포지션 위험 터미널",
-      "description": "보유 30종목, 평가금액 6.8억원(가정 환율). 손실 종목 12개이며 Solaire Grid가 −13.86%로 가장 큽니다. ★는 관심목록입니다.",
+      "description": "보유 30종목, 평가금액 6.8억원(가정 환율). 손실 종목 12개이며 Solaire Grid가 −13.86%로 가장 큽니다. ★는 관심목록입니다. 위험은 통화 노출과 손익 분포 두 그림으로 봅니다.",
       "nav": [
         {
           "label": "포지션",
@@ -412,10 +412,122 @@
           "caption": "−8% 이하 7개",
           "deltaSentiment": "bad"
         }
+      ],
+      "charts": [
+        {
+          "kind": "bars-h",
+          "title": "통화별 노출",
+          "caption": "평가금액 기준 비중(가정 환율)",
+          "unit": "%",
+          "labels": "values",
+          "categories": [
+            "KRW",
+            "USD",
+            "GBP",
+            "JPY",
+            "EUR",
+            "HKD"
+          ],
+          "series": [
+            {
+              "name": "비중",
+              "values": [
+                25.1,
+                23.9,
+                17.8,
+                16.4,
+                12.9,
+                4
+              ]
+            }
+          ],
+          "axis": {
+            "min": 0,
+            "max": 30
+          }
+        },
+        {
+          "kind": "histogram",
+          "title": "손익률 분포",
+          "caption": "30종목의 손익률(%) 분포, 손실 12개",
+          "unit": "%",
+          "xLabel": "손익률(%)",
+          "yLabel": "종목 수",
+          "bins": 8,
+          "series": [
+            {
+              "name": "종목",
+              "samples": [
+                5.78,
+                -12.5,
+                16.26,
+                -3.63,
+                12.68,
+                13.73,
+                -8.24,
+                -13.08,
+                22.4,
+                1.48,
+                -7.73,
+                8.84,
+                -7.44,
+                7.44,
+                4.99,
+                11.57,
+                -5.45,
+                6.26,
+                -13.86,
+                8.9,
+                5.82,
+                -13.14,
+                -10.57,
+                12.24,
+                -6.65,
+                6.35,
+                18.35,
+                -9.26,
+                9.01,
+                6.89
+              ]
+            }
+          ]
+        }
+      ],
+      "list": {
+        "title": "손실 상위 5종목",
+        "items": [
+          {
+            "title": "Solaire Grid",
+            "description": "SOL · EUR · 손익 −13.86%"
+          },
+          {
+            "title": "Torquay Mining",
+            "description": "TRQ · GBP · 손익 −13.14%"
+          },
+          {
+            "title": "Harven Biologics",
+            "description": "HVN · USD · 손익 −13.08%"
+          },
+          {
+            "title": "동해에너지",
+            "description": "DHE · KRW · 손익 −12.50%"
+          },
+          {
+            "title": "Helixon Pharma",
+            "description": "HLX · GBP · 손익 −10.57%"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "label": "보고서 내보내기",
+          "variant": "primary"
+        }
       ]
     },
     "structure": {
-      "pattern": "erp-workspace"
+      "pattern": "dashboard-grid",
+      "renderRevision": "responsive-10"
     }
   },
   "core": {

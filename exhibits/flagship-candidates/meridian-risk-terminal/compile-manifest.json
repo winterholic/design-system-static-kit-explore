@@ -1,20 +1,20 @@
 {
   "blueprintVersion": "2.0",
   "catalogVersion": "2.7.0",
-  "theme": "ledger",
+  "theme": "insight",
   "mode": "dark",
-  "pageType": "listing",
+  "pageType": "dashboard",
   "axes": {
-    "shell": "sidebar",
+    "shell": "rail",
     "typography": "sans",
     "density": "compact",
-    "radius": "subtle",
+    "radius": "soft",
     "control": "match",
-    "elevation": "outline",
-    "motion": "none",
-    "icon": "line-square",
+    "elevation": "soft",
+    "motion": "subtle",
+    "icon": "line",
     "ornament": "none",
-    "backdrop": "plain",
+    "backdrop": "tint",
     "width": "full",
     "scale": "tight",
     "weight": "medium",
@@ -24,175 +24,445 @@
     {
       "mode": "dark",
       "name": "text/canvas",
-      "ratio": 14.3594,
+      "ratio": 15.8795,
       "minimum": 7
     },
     {
       "mode": "dark",
       "name": "text/surface",
-      "ratio": 14.3594,
+      "ratio": 14.8284,
       "minimum": 7
     },
     {
       "mode": "dark",
       "name": "text/soft",
-      "ratio": 13.1217,
+      "ratio": 13.1257,
       "minimum": 7
     },
     {
       "mode": "dark",
       "name": "text/cardHover",
-      "ratio": 13.1217,
+      "ratio": 13.6236,
       "minimum": 7
     },
     {
       "mode": "dark",
       "name": "text/cardActive",
-      "ratio": 10.6033,
+      "ratio": 12.3115,
+      "minimum": 7
+    },
+    {
+      "mode": "dark",
+      "name": "text/raised",
+      "ratio": 13.4658,
+      "minimum": 7
+    },
+    {
+      "mode": "dark",
+      "name": "text/head",
+      "ratio": 16.3794,
+      "minimum": 7
+    },
+    {
+      "mode": "dark",
+      "name": "text/stripe",
+      "ratio": 15.3865,
+      "minimum": 7
+    },
+    {
+      "mode": "dark",
+      "name": "text/hover",
+      "ratio": 13.9214,
+      "minimum": 7
+    },
+    {
+      "mode": "dark",
+      "name": "text/soft",
+      "ratio": 13.1257,
       "minimum": 7
     },
     {
       "mode": "dark",
       "name": "muted/canvas",
-      "ratio": 6.4367,
+      "ratio": 7.1954,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "muted/surface",
-      "ratio": 6.4367,
+      "ratio": 6.7191,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "muted/soft",
-      "ratio": 5.8819,
+      "ratio": 5.9476,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "muted/cardHover",
-      "ratio": 5.8819,
+      "ratio": 6.1732,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "muted/cardActive",
-      "ratio": 4.753,
+      "ratio": 5.5786,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "muted/raised",
+      "ratio": 6.1017,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "muted/head",
+      "ratio": 7.4219,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "muted/stripe",
+      "ratio": 6.972,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "muted/hover",
+      "ratio": 6.3081,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "muted/soft",
+      "ratio": 5.9476,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "rule/surface",
-      "ratio": 4.3359,
+      "ratio": 4.5709,
+      "minimum": 3
+    },
+    {
+      "mode": "dark",
+      "name": "rule/raised",
+      "ratio": 4.1508,
+      "minimum": 3
+    },
+    {
+      "mode": "dark",
+      "name": "rule/head",
+      "ratio": 5.049,
+      "minimum": 3
+    },
+    {
+      "mode": "dark",
+      "name": "rule/stripe",
+      "ratio": 4.7429,
+      "minimum": 3
+    },
+    {
+      "mode": "dark",
+      "name": "rule/hover",
+      "ratio": 4.2913,
+      "minimum": 3
+    },
+    {
+      "mode": "dark",
+      "name": "rule/soft",
+      "ratio": 4.046,
       "minimum": 3
     },
     {
       "mode": "dark",
       "name": "action/canvas",
-      "ratio": 4.96,
+      "ratio": 5.4633,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "action/surface",
-      "ratio": 4.96,
+      "ratio": 5.1017,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "action/raised",
+      "ratio": 4.6329,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "action/head",
+      "ratio": 5.6353,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "action/stripe",
+      "ratio": 5.2937,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "action/hover",
+      "ratio": 4.7896,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "action/soft",
+      "ratio": 4.5159,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "onAction/action",
-      "ratio": 4.96,
+      "ratio": 5.887,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "link/canvas",
-      "ratio": 7.0421,
+      "ratio": 7.7568,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "link/surface",
-      "ratio": 7.0421,
+      "ratio": 7.2434,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "link/soft",
-      "ratio": 6.4351,
+      "ratio": 6.4117,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "link/cardHover",
-      "ratio": 6.4351,
+      "ratio": 6.6549,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "link/cardActive",
-      "ratio": 5.2001,
+      "ratio": 6.0139,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "link/raised",
+      "ratio": 6.5778,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "link/head",
+      "ratio": 8.001,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "link/stripe",
+      "ratio": 7.516,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "link/hover",
+      "ratio": 6.8003,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "link/soft",
+      "ratio": 6.4117,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "focus/canvas",
-      "ratio": 7.0421,
+      "ratio": 7.7568,
       "minimum": 3
     },
     {
       "mode": "dark",
       "name": "focus/surface",
-      "ratio": 7.0421,
+      "ratio": 7.2434,
+      "minimum": 3
+    },
+    {
+      "mode": "dark",
+      "name": "focus/raised",
+      "ratio": 6.5778,
+      "minimum": 3
+    },
+    {
+      "mode": "dark",
+      "name": "focus/head",
+      "ratio": 8.001,
+      "minimum": 3
+    },
+    {
+      "mode": "dark",
+      "name": "focus/stripe",
+      "ratio": 7.516,
+      "minimum": 3
+    },
+    {
+      "mode": "dark",
+      "name": "focus/hover",
+      "ratio": 6.8003,
+      "minimum": 3
+    },
+    {
+      "mode": "dark",
+      "name": "focus/soft",
+      "ratio": 6.4117,
       "minimum": 3
     },
     {
       "mode": "dark",
       "name": "accent/surface",
-      "ratio": 6.816,
+      "ratio": 7.0108,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "accent/soft",
-      "ratio": 6.2285,
+      "ratio": 6.2058,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "accent/raised",
+      "ratio": 6.3666,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "accent/head",
+      "ratio": 7.7441,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "accent/stripe",
+      "ratio": 7.2747,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "accent/hover",
+      "ratio": 6.582,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "accent/soft",
+      "ratio": 6.2058,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "onAccent/accent",
-      "ratio": 6.816,
+      "ratio": 8.09,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "success/surface",
-      "ratio": 9.4812,
+      "ratio": 9.7522,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "success/soft",
-      "ratio": 8.6639,
+      "ratio": 8.6323,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "success/raised",
+      "ratio": 8.856,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "success/head",
+      "ratio": 10.7722,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "success/stripe",
+      "ratio": 10.1192,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "success/hover",
+      "ratio": 9.1556,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "success/soft",
+      "ratio": 8.6323,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "warning/surface",
-      "ratio": 9.7434,
+      "ratio": 10.0219,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "warning/soft",
-      "ratio": 8.9036,
+      "ratio": 8.8711,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "warning/raised",
+      "ratio": 9.1009,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "warning/head",
+      "ratio": 11.0702,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "warning/stripe",
+      "ratio": 10.3991,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "warning/hover",
+      "ratio": 9.4089,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "warning/soft",
+      "ratio": 8.8711,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "danger/surface",
-      "ratio": 8.515,
+      "ratio": 8.7583,
       "minimum": 4.5
     },
     {
@@ -203,134 +473,194 @@
     },
     {
       "mode": "dark",
+      "name": "danger/raised",
+      "ratio": 7.9535,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "danger/head",
+      "ratio": 9.6744,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "danger/stripe",
+      "ratio": 9.088,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "danger/hover",
+      "ratio": 8.2226,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "danger/soft",
+      "ratio": 7.7526,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
       "name": "info/surface",
-      "ratio": 9.2501,
+      "ratio": 9.5145,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "info/soft",
-      "ratio": 8.4528,
+      "ratio": 8.4219,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "info/raised",
+      "ratio": 8.6401,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "info/head",
+      "ratio": 10.5097,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "info/stripe",
+      "ratio": 9.8726,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "info/hover",
+      "ratio": 8.9325,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "info/soft",
+      "ratio": 8.4219,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "disabledFg/disabledBg",
-      "ratio": 3.9622,
+      "ratio": 4.0075,
       "minimum": 3
     },
     {
       "mode": "dark",
       "name": "onActionHover/actionHover",
-      "ratio": 5.6172,
+      "ratio": 6.6671,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "onActionActive/actionActive",
-      "ratio": 6.118,
+      "ratio": 7.2616,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "onAccentHover/accentHover",
-      "ratio": 7.4282,
+      "ratio": 8.8166,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "onAccentActive/accentActive",
-      "ratio": 7.8956,
+      "ratio": 9.3713,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "text/tableHead",
-      "ratio": 14.3594,
+      "ratio": 16.3794,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "text/tableHover",
-      "ratio": 13.1217,
+      "ratio": 13.9214,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "text/tableSelected",
-      "ratio": 10.6033,
+      "ratio": 13.1257,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "accentInk/accentSoft",
-      "ratio": 6.2285,
+      "ratio": 6.2058,
       "minimum": 4.5
     },
     {
       "mode": "dark",
       "name": "controlBorder/surface",
-      "ratio": 4.3359,
+      "ratio": 4.5709,
       "minimum": 3
     },
     {
       "mode": "dark",
       "name": "controlHoverBorder/surface",
-      "ratio": 4.96,
+      "ratio": 5.1017,
       "minimum": 3
     },
     {
       "mode": "dark",
       "name": "focus/tableHead",
-      "ratio": 7.0421,
+      "ratio": 8.001,
       "minimum": 3
     },
     {
       "mode": "dark",
       "name": "focus/tableHover",
-      "ratio": 6.4351,
+      "ratio": 6.8003,
       "minimum": 3
     },
     {
       "mode": "dark",
       "name": "focus/tableSelected",
-      "ratio": 5.2001,
+      "ratio": 6.4117,
       "minimum": 3
     },
     {
       "mode": "dark",
       "name": "chart1/surface",
-      "ratio": 4.96,
+      "ratio": 5.1017,
       "minimum": 3
     },
     {
       "mode": "dark",
       "name": "chart2/surface",
-      "ratio": 9.444,
+      "ratio": 9.7139,
       "minimum": 3
     },
     {
       "mode": "dark",
       "name": "chart3/surface",
-      "ratio": 4.7664,
+      "ratio": 4.9027,
       "minimum": 3
     },
     {
       "mode": "dark",
       "name": "chart4/surface",
-      "ratio": 5.0711,
+      "ratio": 5.216,
       "minimum": 3
     },
     {
       "mode": "dark",
       "name": "chart5/surface",
-      "ratio": 9.9716,
+      "ratio": 10.2566,
       "minimum": 3
     },
     {
       "mode": "dark",
       "name": "chart6/surface",
-      "ratio": 3.1061,
+      "ratio": 3.1949,
       "minimum": 3
     },
     {
@@ -342,7 +672,7 @@
     {
       "mode": "dark",
       "name": "chart-sequential-high/surface",
-      "ratio": 9.669,
+      "ratio": 9.9453,
       "minimum": 3
     },
     {
@@ -360,19 +690,19 @@
     {
       "mode": "dark",
       "name": "chart-diverging-end/surface",
-      "ratio": 5.828,
+      "ratio": 5.9945,
       "minimum": 3
     },
     {
       "mode": "dark",
       "name": "chart-diverging-end/surface",
-      "ratio": 6.6189,
+      "ratio": 6.8081,
       "minimum": 3
     },
     {
       "mode": "dark",
       "name": "chart-diverging-mid/surface ΔE76",
-      "ratio": 11.4734,
+      "ratio": 14.0366,
       "minimum": 6
     },
     {
@@ -387,16 +717,16 @@
     "materials": {
       "palette": "palette:blueprint-tech",
       "subtokenSet": "subtoken-set:data-dense",
-      "typeSystem": "type-system:work-insight",
-      "styleContext": "style-context:ledger",
+      "typeSystem": "type-system:work-finance-numeric",
+      "styleContext": "style-context:insight",
       "families": {
-        "base-component:card-surface": "family:dense-enterprise",
-        "base-component:data-table": "family:dense-enterprise"
+        "base-component:card-surface": "family:corporate-formal",
+        "base-component:data-table": "family:corporate-formal"
       },
       "purposes": [
         {
           "id": "purpose:card.kpi",
-          "visual": "family:dense-enterprise",
+          "visual": "family:corporate-formal",
           "content": {
             "label": "평가금액",
             "value": "6.8억",
@@ -406,7 +736,7 @@
         },
         {
           "id": "purpose:card.kpi",
-          "visual": "family:dense-enterprise",
+          "visual": "family:corporate-formal",
           "content": {
             "label": "평가손익",
             "value": "+0.77%",
@@ -418,7 +748,7 @@
         },
         {
           "id": "purpose:card.kpi",
-          "visual": "family:dense-enterprise",
+          "visual": "family:corporate-formal",
           "content": {
             "label": "KRW 노출",
             "value": "25.1%",
@@ -427,7 +757,7 @@
         },
         {
           "id": "purpose:card.kpi",
-          "visual": "family:dense-enterprise",
+          "visual": "family:corporate-formal",
           "content": {
             "label": "손실 종목",
             "value": "12/30",
@@ -799,25 +1129,26 @@
       ],
       "surface": "surface:hairline-panel",
       "motion": "motion:snappy",
-      "background": "background:plain-canvas",
-      "media": "media:square-tech"
+      "background": "background:blueprint-grid-lines",
+      "media": "media:square-tech",
+      "renderRevision": "responsive-10"
     },
     "selection": {
-      "styleContext": "style-context:ledger",
+      "styleContext": "style-context:insight",
       "palette": "palette:blueprint-tech",
       "subtokenSet": "subtoken-set:data-dense",
-      "typeSystem": "type-system:work-insight",
+      "typeSystem": "type-system:work-finance-numeric",
       "families": {
-        "base-component:card-surface": "family:dense-enterprise",
-        "base-component:data-table": "family:dense-enterprise",
-        "purpose:card.kpi": "family:dense-enterprise",
+        "base-component:card-surface": "family:corporate-formal",
+        "base-component:data-table": "family:corporate-formal",
+        "purpose:card.kpi": "family:corporate-formal",
         "purpose:table.business": "family:quiet"
       }
     },
     "styleMaterials": {
       "surface": "surface:hairline-panel",
       "motion": "motion:snappy",
-      "background": "background:plain-canvas",
+      "background": "background:blueprint-grid-lines",
       "media": "media:square-tech",
       "spacing": "spacing:compact",
       "states": []
@@ -826,14 +1157,14 @@
       "components": [
         {
           "base": "purpose:card.kpi",
-          "family": "family:dense-enterprise",
+          "family": "family:corporate-formal",
           "pairs": [
             {
               "fg": "--kit-muted",
               "bg": "--kit-surface",
               "minimum": 4.5,
               "use": "KPI label",
-              "ratio": 6.4367,
+              "ratio": 6.7191,
               "ok": true
             },
             {
@@ -841,7 +1172,7 @@
               "bg": "--kit-card-hover",
               "minimum": 4.5,
               "use": "KPI label on filled",
-              "ratio": 5.8819,
+              "ratio": 6.1732,
               "ok": true
             },
             {
@@ -849,7 +1180,7 @@
               "bg": "--kit-surface",
               "minimum": 7,
               "use": "KPI value",
-              "ratio": 14.3594,
+              "ratio": 14.8284,
               "ok": true
             },
             {
@@ -857,7 +1188,7 @@
               "bg": "--kit-card-hover",
               "minimum": 7,
               "use": "KPI value on filled",
-              "ratio": 13.1217,
+              "ratio": 13.6236,
               "ok": true
             },
             {
@@ -865,21 +1196,21 @@
               "bg": "--kit-surface",
               "minimum": 4.5,
               "use": "KPI sparkline",
-              "ratio": 7.0421,
+              "ratio": 7.2434,
               "ok": true
             }
           ]
         },
         {
           "base": "purpose:card.kpi",
-          "family": "family:dense-enterprise",
+          "family": "family:corporate-formal",
           "pairs": [
             {
               "fg": "--kit-muted",
               "bg": "--kit-surface",
               "minimum": 4.5,
               "use": "KPI label",
-              "ratio": 6.4367,
+              "ratio": 6.7191,
               "ok": true
             },
             {
@@ -887,7 +1218,7 @@
               "bg": "--kit-card-hover",
               "minimum": 4.5,
               "use": "KPI label on filled",
-              "ratio": 5.8819,
+              "ratio": 6.1732,
               "ok": true
             },
             {
@@ -895,7 +1226,7 @@
               "bg": "--kit-surface",
               "minimum": 7,
               "use": "KPI value",
-              "ratio": 14.3594,
+              "ratio": 14.8284,
               "ok": true
             },
             {
@@ -903,7 +1234,7 @@
               "bg": "--kit-card-hover",
               "minimum": 7,
               "use": "KPI value on filled",
-              "ratio": 13.1217,
+              "ratio": 13.6236,
               "ok": true
             },
             {
@@ -911,21 +1242,21 @@
               "bg": "--kit-surface",
               "minimum": 4.5,
               "use": "KPI sparkline",
-              "ratio": 7.0421,
+              "ratio": 7.2434,
               "ok": true
             }
           ]
         },
         {
           "base": "purpose:card.kpi",
-          "family": "family:dense-enterprise",
+          "family": "family:corporate-formal",
           "pairs": [
             {
               "fg": "--kit-muted",
               "bg": "--kit-surface",
               "minimum": 4.5,
               "use": "KPI label",
-              "ratio": 6.4367,
+              "ratio": 6.7191,
               "ok": true
             },
             {
@@ -933,7 +1264,7 @@
               "bg": "--kit-card-hover",
               "minimum": 4.5,
               "use": "KPI label on filled",
-              "ratio": 5.8819,
+              "ratio": 6.1732,
               "ok": true
             },
             {
@@ -941,7 +1272,7 @@
               "bg": "--kit-surface",
               "minimum": 7,
               "use": "KPI value",
-              "ratio": 14.3594,
+              "ratio": 14.8284,
               "ok": true
             },
             {
@@ -949,7 +1280,7 @@
               "bg": "--kit-card-hover",
               "minimum": 7,
               "use": "KPI value on filled",
-              "ratio": 13.1217,
+              "ratio": 13.6236,
               "ok": true
             },
             {
@@ -957,21 +1288,21 @@
               "bg": "--kit-surface",
               "minimum": 4.5,
               "use": "KPI sparkline",
-              "ratio": 7.0421,
+              "ratio": 7.2434,
               "ok": true
             }
           ]
         },
         {
           "base": "purpose:card.kpi",
-          "family": "family:dense-enterprise",
+          "family": "family:corporate-formal",
           "pairs": [
             {
               "fg": "--kit-muted",
               "bg": "--kit-surface",
               "minimum": 4.5,
               "use": "KPI label",
-              "ratio": 6.4367,
+              "ratio": 6.7191,
               "ok": true
             },
             {
@@ -979,7 +1310,7 @@
               "bg": "--kit-card-hover",
               "minimum": 4.5,
               "use": "KPI label on filled",
-              "ratio": 5.8819,
+              "ratio": 6.1732,
               "ok": true
             },
             {
@@ -987,7 +1318,7 @@
               "bg": "--kit-surface",
               "minimum": 7,
               "use": "KPI value",
-              "ratio": 14.3594,
+              "ratio": 14.8284,
               "ok": true
             },
             {
@@ -995,7 +1326,7 @@
               "bg": "--kit-card-hover",
               "minimum": 7,
               "use": "KPI value on filled",
-              "ratio": 13.1217,
+              "ratio": 13.6236,
               "ok": true
             },
             {
@@ -1003,7 +1334,7 @@
               "bg": "--kit-surface",
               "minimum": 4.5,
               "use": "KPI sparkline",
-              "ratio": 7.0421,
+              "ratio": 7.2434,
               "ok": true
             }
           ]
@@ -1017,7 +1348,7 @@
               "bg": "--kit-surface",
               "minimum": 7,
               "use": "table title",
-              "ratio": 14.3594,
+              "ratio": 14.8284,
               "ok": true
             },
             {
@@ -1025,7 +1356,7 @@
               "bg": "--kit-card-hover",
               "minimum": 7,
               "use": "table title on filled",
-              "ratio": 13.1217,
+              "ratio": 13.6236,
               "ok": true
             },
             {
@@ -1033,7 +1364,7 @@
               "bg": "--kit-canvas",
               "minimum": 7,
               "use": "table title on canvas",
-              "ratio": 14.3594,
+              "ratio": 15.8795,
               "ok": true
             },
             {
@@ -1041,7 +1372,7 @@
               "bg": "--kit-surface",
               "minimum": 4.5,
               "use": "header·note",
-              "ratio": 6.4367,
+              "ratio": 6.7191,
               "ok": true
             },
             {
@@ -1049,7 +1380,7 @@
               "bg": "--kit-card-hover",
               "minimum": 4.5,
               "use": "header·note on filled",
-              "ratio": 5.8819,
+              "ratio": 6.1732,
               "ok": true
             },
             {
@@ -1057,7 +1388,7 @@
               "bg": "--kit-canvas",
               "minimum": 4.5,
               "use": "header·note on canvas",
-              "ratio": 6.4367,
+              "ratio": 7.1954,
               "ok": true
             },
             {
@@ -1065,7 +1396,7 @@
               "bg": "--kit-canvas",
               "minimum": 4.5,
               "use": "error state on canvas",
-              "ratio": 8.515,
+              "ratio": 9.3792,
               "ok": true
             },
             {
@@ -1073,7 +1404,7 @@
               "bg": "--kit-surface",
               "minimum": 3,
               "use": "status icon success",
-              "ratio": 9.4812,
+              "ratio": 9.7522,
               "ok": true
             },
             {
@@ -1081,7 +1412,7 @@
               "bg": "--kit-surface",
               "minimum": 3,
               "use": "status icon warning",
-              "ratio": 9.7434,
+              "ratio": 10.0219,
               "ok": true
             },
             {
@@ -1089,7 +1420,7 @@
               "bg": "--kit-surface",
               "minimum": 3,
               "use": "status icon danger",
-              "ratio": 8.515,
+              "ratio": 8.7583,
               "ok": true
             },
             {
@@ -1097,7 +1428,7 @@
               "bg": "--kit-surface",
               "minimum": 3,
               "use": "status icon info",
-              "ratio": 9.2501,
+              "ratio": 9.5145,
               "ok": true
             },
             {
@@ -1105,7 +1436,7 @@
               "bg": "--kit-surface",
               "minimum": 3,
               "use": "status icon neutral",
-              "ratio": 6.4367,
+              "ratio": 6.7191,
               "ok": true
             },
             {
@@ -1113,7 +1444,7 @@
               "bg": "--kit-surface",
               "minimum": 7,
               "use": "status chip text",
-              "ratio": 14.3594,
+              "ratio": 14.8284,
               "ok": true
             },
             {
@@ -1121,7 +1452,7 @@
               "bg": "--kit-soft",
               "minimum": 4.5,
               "use": "selected row",
-              "ratio": 13.1217,
+              "ratio": 13.1257,
               "ok": true
             }
           ]
@@ -1135,7 +1466,7 @@
               "bg": "--kit-surface",
               "minimum": 7,
               "use": "title",
-              "ratio": 14.3594,
+              "ratio": 14.8284,
               "ok": true
             },
             {
@@ -1143,7 +1474,7 @@
               "bg": "--kit-surface",
               "minimum": 4.5,
               "use": "body",
-              "ratio": 6.4367,
+              "ratio": 6.7191,
               "ok": true
             },
             {
@@ -1151,7 +1482,7 @@
               "bg": "--kit-card-hover",
               "minimum": 4.5,
               "use": "body hover",
-              "ratio": 5.8819,
+              "ratio": 6.1732,
               "ok": true
             },
             {
@@ -1159,7 +1490,7 @@
               "bg": "--kit-card-active",
               "minimum": 4.5,
               "use": "body active/filled",
-              "ratio": 4.753,
+              "ratio": 5.5786,
               "ok": true
             },
             {
@@ -1175,7 +1506,7 @@
               "bg": "--kit-surface",
               "minimum": 4.5,
               "use": "link title",
-              "ratio": 7.0421,
+              "ratio": 7.2434,
               "ok": true
             },
             {
@@ -1183,7 +1514,7 @@
               "bg": "--kit-surface",
               "minimum": 3,
               "use": "selected ring",
-              "ratio": 4.96,
+              "ratio": 5.1017,
               "ok": true
             },
             {
@@ -1191,7 +1522,7 @@
               "bg": "--kit-surface",
               "minimum": 3,
               "use": "focus ring",
-              "ratio": 7.0421,
+              "ratio": 7.2434,
               "ok": true
             },
             {
@@ -1199,7 +1530,7 @@
               "bg": "--kit-control-disabled-bg",
               "minimum": 3,
               "use": "disabled",
-              "ratio": 3.9622,
+              "ratio": 4.0075,
               "ok": true
             }
           ]
@@ -1213,7 +1544,7 @@
               "bg": "--kit-surface",
               "minimum": 4.5,
               "use": "cell text",
-              "ratio": 14.3594,
+              "ratio": 14.8284,
               "ok": true
             },
             {
@@ -1221,7 +1552,7 @@
               "bg": "--kit-surface",
               "minimum": 4.5,
               "use": "header",
-              "ratio": 6.4367,
+              "ratio": 6.7191,
               "ok": true
             },
             {
@@ -1229,7 +1560,7 @@
               "bg": "--kit-soft",
               "minimum": 4.5,
               "use": "row hover·selected",
-              "ratio": 13.1217,
+              "ratio": 13.1257,
               "ok": true
             },
             {
@@ -1237,7 +1568,7 @@
               "bg": "--kit-soft",
               "minimum": 4.5,
               "use": "header on hover",
-              "ratio": 5.8819,
+              "ratio": 5.9476,
               "ok": true
             },
             {
@@ -1245,7 +1576,7 @@
               "bg": "--kit-surface",
               "minimum": 4.5,
               "use": "error state",
-              "ratio": 8.515,
+              "ratio": 8.7583,
               "ok": true
             },
             {
@@ -1253,7 +1584,7 @@
               "bg": "--kit-surface",
               "minimum": 3,
               "use": "focus ring",
-              "ratio": 7.0421,
+              "ratio": 7.2434,
               "ok": true
             }
           ]
@@ -1264,42 +1595,42 @@
           "fg": "accentInk",
           "bg": "accentSoft",
           "minimum": 4.5,
-          "ratio": 6.2285,
+          "ratio": 6.2058,
           "ok": true
         },
         {
           "fg": "onActionHover",
           "bg": "actionHover",
           "minimum": 4.5,
-          "ratio": 5.6172,
+          "ratio": 6.6671,
           "ok": true
         },
         {
           "fg": "text",
           "bg": "table-head",
           "minimum": 7,
-          "ratio": 14.3594,
+          "ratio": 16.3794,
           "ok": true
         },
         {
           "fg": "text",
           "bg": "table-hover",
           "minimum": 7,
-          "ratio": 13.1217,
+          "ratio": 13.9214,
           "ok": true
         },
         {
           "fg": "text",
           "bg": "table-selected",
           "minimum": 7,
-          "ratio": 10.6033,
+          "ratio": 13.1257,
           "ok": true
         },
         {
           "fg": "control-fg",
           "bg": "control-bg",
           "minimum": 7,
-          "ratio": 14.3594,
+          "ratio": 14.8284,
           "ok": true
         }
       ],
@@ -1309,7 +1640,7 @@
           "fg": "text",
           "bg": "surface",
           "minimum": 4.5,
-          "ratio": 14.3594,
+          "ratio": 14.8284,
           "ok": true
         },
         {
@@ -1317,23 +1648,23 @@
           "fg": "muted",
           "bg": "surface",
           "minimum": 4.5,
-          "ratio": 6.4367,
+          "ratio": 6.7191,
           "ok": true
         },
         {
-          "material": "background:plain-canvas",
+          "material": "background:blueprint-grid-lines",
           "fg": "text",
           "bg": "canvas",
           "minimum": 7,
-          "ratio": 14.3594,
+          "ratio": 15.8795,
           "ok": true
         },
         {
-          "material": "background:plain-canvas",
+          "material": "background:blueprint-grid-lines",
           "fg": "muted",
           "bg": "canvas",
           "minimum": 4.5,
-          "ratio": 6.4367,
+          "ratio": 7.1954,
           "ok": true
         },
         {
@@ -1341,7 +1672,7 @@
           "fg": "link",
           "bg": "soft",
           "minimum": 3,
-          "ratio": 6.4351,
+          "ratio": 6.4117,
           "ok": true
         },
         {
@@ -1349,7 +1680,7 @@
           "fg": "text",
           "bg": "canvas",
           "minimum": 7,
-          "ratio": 14.3594,
+          "ratio": 15.8795,
           "ok": true
         }
       ]
@@ -1368,27 +1699,27 @@
       "base-component:data-table",
       "component:card-surface",
       "component:data-table",
-      "theme:ledger"
+      "theme:insight"
     ]
   },
   "blueprint": {
     "version": "2.0",
     "catalogVersion": "2.7.0",
     "name": "Meridian",
-    "theme": "ledger",
-    "palette": "dark-slate-whisper",
+    "theme": "insight",
+    "palette": "deep-blue-sea",
     "mode": "dark",
-    "pageType": "listing",
-    "shell": "sidebar",
+    "pageType": "dashboard",
+    "shell": "rail",
     "typography": "sans",
     "density": "compact",
-    "radius": "subtle",
+    "radius": "soft",
     "control": "match",
-    "elevation": "outline",
-    "motion": "none",
-    "icon": "line-square",
+    "elevation": "soft",
+    "motion": "subtle",
+    "icon": "line",
     "ornament": "none",
-    "backdrop": "plain",
+    "backdrop": "tint",
     "width": "full",
     "scale": "tight",
     "weight": "medium",
@@ -1440,31 +1771,14 @@
         {
           "type": "page-header",
           "title": "포지션 위험 터미널",
-          "description": "보유 30종목, 평가금액 6.8억원(가정 환율). 손실 종목 12개이며 Solaire Grid가 −13.86%로 가장 큽니다. ★는 관심목록입니다.",
+          "description": "보유 30종목, 평가금액 6.8억원(가정 환율). 손실 종목 12개이며 Solaire Grid가 −13.86%로 가장 큽니다. ★는 관심목록입니다. 위험은 통화 노출과 손익 분포 두 그림으로 봅니다.",
           "actions": [
             {
-              "label": "주문 추가",
               "href": "#main",
-              "variant": "primary"
-            },
-            {
-              "label": "내보내기",
-              "href": "#main",
-              "variant": "secondary"
+              "variant": "primary",
+              "label": "보고서 내보내기"
             }
           ]
-        },
-        {
-          "type": "filter-bar",
-          "placeholder": "종목 포지션 검색",
-          "filters": [
-            "전체",
-            "USD",
-            "KRW",
-            "GBP",
-            "EUR"
-          ],
-          "selected": 0
         },
         {
           "type": "grid",
@@ -1493,6 +1807,139 @@
           ]
         },
         {
+          "type": "aside",
+          "side": "end",
+          "label": "손실 상위 5종목",
+          "size": "narrow",
+          "children": [
+            {
+              "type": "grid",
+              "columns": "two",
+              "children": [
+                {
+                  "type": "chart",
+                  "kind": "bars-h",
+                  "title": "통화별 노출",
+                  "caption": "평가금액 기준 비중(가정 환율)",
+                  "unit": "%",
+                  "categories": [
+                    "KRW",
+                    "USD",
+                    "GBP",
+                    "JPY",
+                    "EUR",
+                    "HKD"
+                  ],
+                  "series": [
+                    {
+                      "name": "비중",
+                      "values": [
+                        25.1,
+                        23.9,
+                        17.8,
+                        16.4,
+                        12.9,
+                        4
+                      ]
+                    }
+                  ],
+                  "axis": {
+                    "min": 0,
+                    "max": 30
+                  },
+                  "labels": "values"
+                },
+                {
+                  "type": "chart",
+                  "kind": "histogram",
+                  "title": "손익률 분포",
+                  "caption": "30종목의 손익률(%) 분포, 손실 12개",
+                  "unit": "%",
+                  "series": [
+                    {
+                      "name": "종목",
+                      "samples": [
+                        5.78,
+                        -12.5,
+                        16.26,
+                        -3.63,
+                        12.68,
+                        13.73,
+                        -8.24,
+                        -13.08,
+                        22.4,
+                        1.48,
+                        -7.73,
+                        8.84,
+                        -7.44,
+                        7.44,
+                        4.99,
+                        11.57,
+                        -5.45,
+                        6.26,
+                        -13.86,
+                        8.9,
+                        5.82,
+                        -13.14,
+                        -10.57,
+                        12.24,
+                        -6.65,
+                        6.35,
+                        18.35,
+                        -9.26,
+                        9.01,
+                        6.89
+                      ]
+                    }
+                  ],
+                  "xLabel": "손익률(%)",
+                  "yLabel": "종목 수",
+                  "bins": 8
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "title": "손실 상위 5종목",
+              "items": [
+                {
+                  "title": "Solaire Grid",
+                  "description": "SOL · EUR · 손익 −13.86%"
+                },
+                {
+                  "title": "Torquay Mining",
+                  "description": "TRQ · GBP · 손익 −13.14%"
+                },
+                {
+                  "title": "Harven Biologics",
+                  "description": "HVN · USD · 손익 −13.08%"
+                },
+                {
+                  "title": "동해에너지",
+                  "description": "DHE · KRW · 손익 −12.50%"
+                },
+                {
+                  "title": "Helixon Pharma",
+                  "description": "HLX · GBP · 손익 −10.57%"
+                }
+              ],
+              "variant": "card"
+            }
+          ]
+        },
+        {
+          "type": "filter-bar",
+          "placeholder": "종목 포지션 검색",
+          "filters": [
+            "전체",
+            "USD",
+            "KRW",
+            "GBP",
+            "EUR"
+          ],
+          "selected": 0
+        },
+        {
           "type": "metric",
           "label": "platform-purpose-4",
           "value": "0"
@@ -1502,16 +1949,16 @@
     "materials": {
       "palette": "palette:blueprint-tech",
       "subtokenSet": "subtoken-set:data-dense",
-      "typeSystem": "type-system:work-insight",
-      "styleContext": "style-context:ledger",
+      "typeSystem": "type-system:work-finance-numeric",
+      "styleContext": "style-context:insight",
       "families": {
-        "base-component:card-surface": "family:dense-enterprise",
-        "base-component:data-table": "family:dense-enterprise"
+        "base-component:card-surface": "family:corporate-formal",
+        "base-component:data-table": "family:corporate-formal"
       },
       "purposes": [
         {
           "id": "purpose:card.kpi",
-          "visual": "family:dense-enterprise",
+          "visual": "family:corporate-formal",
           "content": {
             "label": "평가금액",
             "value": "6.8억",
@@ -1521,7 +1968,7 @@
         },
         {
           "id": "purpose:card.kpi",
-          "visual": "family:dense-enterprise",
+          "visual": "family:corporate-formal",
           "content": {
             "label": "평가손익",
             "value": "+0.77%",
@@ -1533,7 +1980,7 @@
         },
         {
           "id": "purpose:card.kpi",
-          "visual": "family:dense-enterprise",
+          "visual": "family:corporate-formal",
           "content": {
             "label": "KRW 노출",
             "value": "25.1%",
@@ -1542,7 +1989,7 @@
         },
         {
           "id": "purpose:card.kpi",
-          "visual": "family:dense-enterprise",
+          "visual": "family:corporate-formal",
           "content": {
             "label": "손실 종목",
             "value": "12/30",
@@ -1914,17 +2361,18 @@
       ],
       "surface": "surface:hairline-panel",
       "motion": "motion:snappy",
-      "background": "background:plain-canvas",
-      "media": "media:square-tech"
+      "background": "background:blueprint-grid-lines",
+      "media": "media:square-tech",
+      "renderRevision": "responsive-10"
     }
   },
   "integrity": {
     "algorithm": "sha256",
     "files": {
-      "index.html": "044a382eb74f106c1329a8b2a12849ec75acb328431287ea19378df5e6588969",
-      "tokens.css": "1b60273337a3031f5b74a59d5211c70aad400c20863239f3de43d10fe51f7eda",
-      "tokens.json": "f02553303ea569249729ed9f4b18c1838ce2c351f33de862120b141de32440fd",
-      "blueprint.json": "34fdb1d5e039e6b2e81d5c13d72b43c1260963b82a8f4b2bb6d7c28e637c7cc8"
+      "index.html": "6f5a0eeb7f7236f26e74aa527a3794f0ab9937f206f53d729b342712e9704726",
+      "tokens.css": "be177af0c967a6615ec7ccc38cfbfd804ab8a2484d20f6049764f4e797ae277d",
+      "tokens.json": "01e1e1629a189d73dff2e5b97f9f4e023cdc8fb4f383e044b03796e577f1eb0c",
+      "blueprint.json": "be29e63bac726de6352ee8315e94502e0803595157b7455a52d17664a013b1f0"
     }
   }
 }
