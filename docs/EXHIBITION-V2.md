@@ -73,3 +73,6 @@ EV2-00 실제 운영 URL/배포 digest/main/build inputs 비교, 전체 전시 i
 
 ### 8.4 품질 갭을 개발 목표로 전환
 미달 시 기존 작품을 계속 다듬기보다 문제의 원인과 개선 수준을 결정한다: 콘텐츠/아트 디렉션 재설계, 재료 교체, 구도 재설계, flexible/creative 모드, 재료/렌더러/조립 기능 추가, 하네스 개선. 목표 화면, 실제 결과, 실패 근거, 필요한 능력, 담당 레포, 재검증 과업을 gap record로 연결한다. 툴킷이 목표한 디자인까지 발전하도록 하며, 무한 개발은 금지: 비용을 고려해 범위를 보류할 수 있으나 합격으로 둔갑시키지 않는다. 새 기능이 다른 프로젝트에도 재사용 가능하면 별도 재료 승인 후 환류한다. 결과물의 수량 대신 각 작품의 독립적인 선택 가치를 평가하고, 기존 shell의 반복은 축소한다.
+
+## 9. 공통 재료 및 견본 체계 연계 (2026-12-29)
+[Material System V2](https://github.com/winterholic/design-system-static-kit-core/blob/main/docs/MATERIAL-SYSTEM-V2.md)의 S1–S6 specimen/lineage 규약을 적용한다. S6는 실제 승인된 Flagship의 정확한 사용 재료에만 backlink를 연결한다. 동일 작품을 여러 재료의 실제 적용 사례로 보여줄 수 있으나 작품 수나 독립 재료 수로 중복 집계하지 않는다. Core·package·renderer·fixture·asset·font·deployment digest를 추적하고 stale evidence는 재검증 전 승인 상태에서 제외한다. 기존 G3+ 외부 경쟁력과 비교 실험은 그대로 유지한다.
