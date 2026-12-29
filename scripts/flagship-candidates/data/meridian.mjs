@@ -67,11 +67,12 @@ const row = (p, total) => ({
 });
 
 /** opts.kpis: KPI 줄을 넣는가 / opts.rowDetails: 행 상세 / opts.list: 오른쪽 위험 목록 */
-export function meridianContent({kpis = true, rowDetails = false, list = false} = {}) {
+export function meridianContent({kpis = true, rowDetails = false, list = false, fold = true} = {}) {
   const s = summary(), top = s.ccyRows[0], total = s.value;
   const sorted = [...s.ps].sort((a, b) => a.plPct - b.plPct);
   const content = {
     name: 'Meridian',
+    dateline: false, // 사이드바 셸이라 띠가 없지만 제작 메타 문구가 새지 않도록 명시한다(ADR v2-0014).
     title: '포지션 위험 터미널',
     description: `보유 ${s.ps.length}종목, 평가금액 ${eok(s.value)}원(가정 환율). 손실 종목 ${s.losers.length}개이며 ${s.worst.name}가 ${pct(s.worst.plPct)}로 가장 큽니다. ★는 관심목록입니다.`,
     nav: [{label: '포지션', icon: 'list', anchor: 'main', current: 'page'}, {label: '관심목록', icon: 'tag', anchor: 'main'}, {label: '주문', icon: 'dollar', anchor: 'main'}, {label: '리스크', icon: 'chart', anchor: 'main'}],
@@ -80,6 +81,8 @@ export function meridianContent({kpis = true, rowDetails = false, list = false} 
       paging: 'all',
       // r2(ADR v2-0013): 칩은 많이 나온 통화 순, ★ 줄바꿈 방지, 좁은 폭(≤800px)에서는 종목+손익만 두고 나머지는 행 상세로 본다.
       filters: {by: 'frequency'}, keepMarks: true, priorityColumns: ['pl'],
+      // r3(ADR v2-0014): 숨긴 열 값은 행마다 "나머지 열" 접기로 본다(rowDetails 대체). fold=false는 r2 입력(행 상세)을 재현한다.
+      ...(fold ? {hiddenColumns: 'fold'} : {}),
       columns: [{id: 'symbol', label: '종목'}, {id: 'name', label: '이름'}, {id: 'price', label: '현재가'}, {id: 'qty', label: '수량'}, {id: 'value', label: '평가금액(₩)'}, {id: 'pl', label: '손익(P/L)', signTone: true}, {id: 'updated', label: '갱신 시각'}, {id: 'ccy', label: '통화'}],
       rows: s.ps.map(p => row(p, total)),
     },

@@ -20,6 +20,7 @@
           }
         ],
         "title": "빛과 하중이 이야기하는 건물",
+        "dateline": "오슬로 · 서울 · 건축 스튜디오",
         "description": "오슬로와 서울 · 주거, 문화시설, 리노베이션 · 2011년부터",
         "hero": {
           "eyebrow": "건축 스튜디오",
@@ -130,8 +131,8 @@
     }
   },
   "index": {
-    "catalogDigest": "e0e98e0926296f7d758aff42b1d014e53e89f0b1450a306e403e77603ae04029",
-    "indexDigest": "daa6ff2914a8bf30418d15e488b23e46f1322d7ad901737f13111c703abad649",
+    "catalogDigest": "0ffe3b681af46768322b214b01875e1632ef780ebd0e37cd2a69f5518169f61f",
+    "indexDigest": "4f1d44b113174610014946e380a8fdb67c4cc812294968ad6dc64efe1d6a77b4",
     "dictionaryRevision": "ko-en-5"
   },
   "picks": [
@@ -259,7 +260,7 @@
   ],
   "discoverGaps": [],
   "plan": {
-    "planDigest": "4066e0cfad58b7b91af9966e722f661940e65e49a7feda01bd7de5dbc059e34a",
+    "planDigest": "0a3f430a0aa5668623830fa49561248fa62e6634bdf7919a0b01f4ab36a40f5f",
     "applied": [
       {
         "ref": "style-context:studio",
@@ -346,6 +347,7 @@
           }
         ],
         "title": "빛과 하중이 이야기하는 건물",
+        "dateline": "오슬로 · 서울 · 건축 스튜디오",
         "description": "오슬로와 서울 · 주거, 문화시설, 리노베이션 · 2011년부터",
         "hero": {
           "eyebrow": "건축 스튜디오",
@@ -612,7 +614,7 @@
         "ref": {
           "id": "purpose:table.business",
           "revision": "1.0.0",
-          "digest": "sha256:d3d11cc3c1f41a4f1f1d304f8022a668094f332258bd80fe5415ba91db9538bb"
+          "digest": "sha256:d124be15a2844a8de278ab7a8da02406b3f5e1749bb2c156553a041ffde9cb8e"
         }
       },
       {
@@ -735,11 +737,11 @@
   "contractVersion": "1.3.0",
   "catalogVersion": "2.7.0",
   "fileDigests": {
-    "index.html": "1dd66b3fdd8a8de6a2268afdd0fdda0716d05ed7e7eadc57e1ab1a8e6ed2f855",
-    "tokens.css": "dba581d58f1bea6b3408c3a18e0af30f33c705b43b965a5b6821df80865204c9",
+    "index.html": "b16a18a776e25327d0573faec2be87c66bcee2c9158685ca06f8d9797e98f0d6",
+    "tokens.css": "6d8fdd3aade553392664d23abc19cc7d4dc1a58f651db53ce2ef9a680bc5f345",
     "tokens.json": "3ba9c32bf2d20d164e13aea0af8f323af840e217352a9f0f594e3f71545f57ed",
-    "blueprint.json": "89c5821571d0b472ed294ff01e387d71e56b4937eb0e8f85dcb8b34320a421d1",
-    "compile-manifest.json": "7e489f1065ef3c9e7aec6a8bd9c6248c7b17127f1dee6396e18b4fe6a3b9fd7b"
+    "blueprint.json": "2e81f644074173de003176f7099e1cd1dfe22848189c5b7be91c9663ca1a4aa3",
+    "compile-manifest.json": "bdb9e5211dd4cf00c01ca328c3e74723f6dcc325e86ded626edc7ac2d77be14f"
   },
-  "outputDigest": "2c8612e2f92606fd3c495f41c415a211cadf1e846981acdf0870748e7deed2f8"
+  "outputDigest": "44ebf7fc27c3f2ef0586cd320336b4ddba1fc5493fac2a3b67729a737ade9917"
 }

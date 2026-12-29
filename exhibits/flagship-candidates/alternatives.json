@@ -13,13 +13,13 @@
       "media:square-tech",
       "axis-value:mode.dark"
     ],
-    "outputDigest": "e60b05e34cb277fcb712c937e4e2d4f73f2eaa8956a8b44c3ebd11fbf829c14b",
+    "outputDigest": "7bdfedba73a2b5c22454d266d84230b902c1ee0d97b9a3bc57ec3bfa0bf60a13",
     "quality": "pass 100"
   },
   {
     "id": "t02-alt1-ledger-nodetail",
     "of": "T02",
-    "note": "선택 방향(ledger)에서 행 상세만 뺀 구조 변형, r2 옵션 적용(390 문서 2622px, 좁은 폭에서 숨긴 열 값에 닿을 길이 없음)",
+    "note": "r3 최종과 같은 방향에서 접기 없이 행 상세도 없는 변형(390 문서 2622px, 좁은 폭에서 숨긴 열 값에 닿을 길이 없음)",
     "picks": [
       "style-context:ledger",
       "palette:blueprint-tech",
@@ -30,7 +30,24 @@
       "media:square-tech",
       "axis-value:mode.dark"
     ],
-    "outputDigest": "c9b867ac9f09517664937811160c2d507f97154381117dcf6a0b2ed2b7b2b68d",
+    "outputDigest": "90fb4892c7ef3c08b6e41a59f4acda54b9514ca949c634a80b6cbacdeae8785d",
+    "quality": "pass 100"
+  },
+  {
+    "id": "t02-r2-rowdetails",
+    "of": "T02",
+    "note": "r2 최종(행 상세 30개, 접기 없음, h4 구역으로 axe heading-order 1건; 390 12867px)",
+    "picks": [
+      "style-context:ledger",
+      "palette:blueprint-tech",
+      "type-system:work-insight",
+      "surface:hairline-panel",
+      "background:plain-canvas",
+      "motion:snappy",
+      "media:square-tech",
+      "axis-value:mode.dark"
+    ],
+    "outputDigest": "9be9c9bded15e583823beab539ec86334fe3a293d2b259389b80b7b5371ecce6",
     "quality": "pass 100"
   },
   {
@@ -47,7 +64,7 @@
       "media:square-tech",
       "axis-value:mode.dark"
     ],
-    "outputDigest": "414cdb5f0583c20c644706c4f6c209d5e9e23353eeec170d160e17f645593aa6",
+    "outputDigest": "23ff0c2c4f986b06a9588ce803fa86b67210c972400e4e154e2bc8aeb96bc0f0",
     "quality": "pass 100"
   },
   {
@@ -64,7 +81,7 @@
       "media:square-tech",
       "axis-value:mode.dark"
     ],
-    "outputDigest": "fcc422d9ae66031c6da19e5595b80cfa95904cc6e838bb30f49e5424a7f5d043",
+    "outputDigest": "b1c52c6a6aba1525eb86150245351aaa52b525bd4e39114db1ba5bfabea1f2df",
     "quality": "pass 100"
   },
   {
@@ -81,7 +98,7 @@
       "media:square-tech",
       "axis-value:mode.light"
     ],
-    "outputDigest": "42829126f18db89dfa1f134821ad5fe13311b6944be70f9e1089fe30ef3500cb",
+    "outputDigest": "5f5475cc9cb44b7c84e4716efa6dec4f9a1410445561c4b59b5289b5f9649f19",
     "quality": "pass 100"
   },
   {
@@ -98,7 +115,7 @@
       "media:fine-editorial",
       "axis-value:mode.light"
     ],
-    "outputDigest": "a74a5957f37d9095413fd6d5c80933cd793e4ef5a6a5c5cce93411cb540446a1",
+    "outputDigest": "4455803acd925b511f236535414c6902127ef3912554bf0998f4a405fe50386a",
     "quality": "pass 100"
   },
   {
@@ -115,7 +132,7 @@
       "media:fine-editorial",
       "axis-value:mode.light"
     ],
-    "outputDigest": "3725942588a6ca160a22256ee7bccea73b9d209eb2dc77b6ba979b77520f0a83",
+    "outputDigest": "02b91ba68a840dd4e461c809379c912f4383f5e542fdf3bda744b417ad0b9fff",
     "quality": "pass 100"
   },
   {
@@ -132,13 +149,13 @@
       "media:fine-editorial",
       "axis-value:mode.light"
     ],
-    "outputDigest": "062a12b4c33d47e50e6f6022c32b044bf1751c614bf4f33c1d9fc14e15b6a940",
+    "outputDigest": "6aef67a5c97628f5296cc2977f24b01f8f8cae0aea2b3024483df87ec182fff1",
     "quality": "pass 100"
   },
   {
     "id": "t02-r2-r10",
     "of": "T02",
-    "note": "r2 옵션 + structure.renderRevision responsive-10(768 짧아지나 390 길어지고 상단 내비가 아이콘만 남음)",
+    "note": "r3 최종 + structure.renderRevision responsive-10(접기 유지: 768 짧아지나 390은 카드 행이라 최종보다 길고 상단 내비가 아이콘만 남음)",
     "picks": [
       "style-context:ledger",
       "palette:blueprint-tech",
@@ -149,7 +166,7 @@
       "media:square-tech",
       "axis-value:mode.dark"
     ],
-    "outputDigest": "e27f76aec1a927a7bb98fec26cb0dee4ceefa893b767ee83a99e2228ff0e52e0",
+    "outputDigest": "3f8788f0bb989f6ed363046c9f5e8a9170e8a8c2dd01e6aaa7d8e04b290b0299",
     "quality": "pass 100"
   }
 ]

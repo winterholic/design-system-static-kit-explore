@@ -798,7 +798,8 @@
           "label": "문의",
           "href": "#main"
         }
-      ]
+      ],
+      "dateline": "오슬로 · 서울 · 건축 스튜디오"
     },
     "tree": {
       "type": "page",
@@ -1003,10 +1004,10 @@
   "integrity": {
     "algorithm": "sha256",
     "files": {
-      "index.html": "1dd66b3fdd8a8de6a2268afdd0fdda0716d05ed7e7eadc57e1ab1a8e6ed2f855",
-      "tokens.css": "dba581d58f1bea6b3408c3a18e0af30f33c705b43b965a5b6821df80865204c9",
+      "index.html": "b16a18a776e25327d0573faec2be87c66bcee2c9158685ca06f8d9797e98f0d6",
+      "tokens.css": "6d8fdd3aade553392664d23abc19cc7d4dc1a58f651db53ce2ef9a680bc5f345",
       "tokens.json": "3ba9c32bf2d20d164e13aea0af8f323af840e217352a9f0f594e3f71545f57ed",
-      "blueprint.json": "89c5821571d0b472ed294ff01e387d71e56b4937eb0e8f85dcb8b34320a421d1"
+      "blueprint.json": "2e81f644074173de003176f7099e1cd1dfe22848189c5b7be91c9663ca1a4aa3"
     }
   }
 }
