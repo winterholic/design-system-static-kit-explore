@@ -13,7 +13,7 @@
       51607471930
     ]
   },
-  "coreSha256": "aa99227bebdf5b42245872a9d1434299ed7b29bef621d63cdeeb3563e79b7f3d",
+  "coreSha256": "fd560a6b1dd7f484c3195c7f075b14306656b42bb15c85dabf27c5dae9cff23d",
   "acceptance": [
     "All 256 curated design IDs and responsive detail routes, SVG/HTML/Blueprint parity, gallery compat, axis comparison + palette verdict cache from same Core, link same request to Studio; /explore/combos redirects to QA preserving query"
   ],

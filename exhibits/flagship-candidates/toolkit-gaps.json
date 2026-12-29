@@ -87,7 +87,7 @@
   "owner": "core 미디어 재료",
   "acceptance": "건축·도면·입면 유형의 중립 자리 또는 주제 중립 자리",
   "status": "resolved-partial",
-  "resolution": "works visual:\"pattern\"으로 풍경 일러스트는 사라지고 중립 도형 무늬가 됨. 건축으로 읽히는 자리는 아님(미완료: Core 건축 전용 자리 없음). W_WORKS_PLACEHOLDER_THEME 경고 해소"
+  "resolution": "works visual:\"pattern\"으로 풍경 일러스트는 사라지고 중립 도형 무늬가 됨. 건축으로 읽히는 자리는 아님(미완료: Core 건축 전용 자리 없음). W_WORKS_PLACEHOLDER_THEME 경고 해소 r4: Core ADR v2-0017로 r10에서 항목 글 시드로 6종 구도(층판·입면 격자·아치·접힌 지붕·호·스카이라인)가 갤러리 안에서 겹치지 않게 나옴(1440 렌더 직접 열람). 사진·건축 도면은 아님(미완료: 건축 전용 자리 없음)."
  },
  {
   "id": "TG-10",
@@ -187,7 +187,7 @@
   "owner": "core 렌더 revision",
   "acceptance": "revision을 올려도 좁은 폭 표 행 높이가 늘지 않거나 행 높이를 고르는 입력",
   "status": "open",
-  "resolution": "Meridian은 접기 + r10(대안 t02-r2-r10)도 390 6,577px로 최종 3,726px보다 길어 r10 기각. Core가 카드 행 높이 입력을 만들지 않음(미완료)"
+  "resolution": "Meridian은 접기 + r10(대안 t02-r2-r10)도 390 6,577px로 최종 3,726px보다 길어 r10 기각. Core가 카드 행 높이 입력을 만들지 않음(미완료) r4: Meridian은 dashboard-grid + responsive-10이라 390에서 표 행이 카드로 풀려 7,368px(erp-workspace+접기 3,726px의 약 2배)."
  },
  {
   "id": "TG-20",
@@ -208,5 +208,45 @@
   "acceptance": "2열 구간에서 홀수 마지막 작업이 전폭이 되지 않는다",
   "status": "resolved",
   "resolution": "r3: Core responsive-10 갤러리 규칙으로 Northline 768이 2+2+2(관찰)"
+ },
+ {
+  "id": "TG-22",
+  "gapType": "material",
+  "title": "가로 막대 차트의 자동 값 축이 최대값의 약 두 배까지 잡혀 막대가 절반만 쓴다",
+  "repro": "meridian 통화별 노출 bars-h: 값 최대 25.1인데 자동 축은 0~50(막대가 칸의 절반). axis:{min:0,max:30}을 주면 약 83%를 쓰나, axis.max만 주고 labels를 안 주면 값 라벨이 사라진다",
+  "owner": "core 차트",
+  "acceptance": "자동 축이 최대값 바로 위 눈금으로 끝나거나 값 라벨이 axis 입력과 독립",
+  "status": "resolved-partial",
+  "resolution": "입력으로 조절 가능: axis:{min:0,max:<올림값>}과 labels:'values'를 함께 준다(채택, 후보 데이터 meridian.mjs). 기본값이 낭비인 점은 그대로(미완료: Core 기본 축 규칙 변경 없음). 대안 t02-r4-dg-autoaxis로 보존"
+ },
+ {
+  "id": "TG-23",
+  "gapType": "material",
+  "title": "어두운 띠(cta)에서 primary 버튼이 회색 채움+어두운 글자로 대비 약 4.9:1, 반전 primary 변형이 없다",
+  "repro": "northline 렌더 맨 아래 띠의 '상담 요청'(variant primary). 입력 variant만 있고 반전(밝은 채움) 선택지가 없다",
+  "owner": "core 페이지 콘텐츠",
+  "acceptance": "어두운 띠 위에서 밝은 채움+어두운 글자 primary 또는 inverse variant",
+  "status": "open",
+  "resolution": "우회: cta.action.variant:'secondary'(어두운 채움+밝은 글자 약 13:1, 윤곽선). 대가로 주 행동 강조가 약해짐. 히어로 보조 행동은 기본 ghost(밑줄 글자)가 주 버튼과 모양이 달라 variant:'secondary'로 같은 알약으로 맞춤(채택). 미완료: 반전 primary"
+ },
+ {
+  "id": "TG-24",
+  "gapType": "layout",
+  "title": "dashboard-grid는 표 앞에 지표·차트·목록이 오므로 1440 첫 화면에 표 행이 거의 없고, 390은 표 행이 카드로 풀려 길다",
+  "repro": "meridian r4 최종 1440 첫 화면 900px: 표는 머리줄과 1행. 390 문서 7,368px(erp-workspace+접기는 3,726px)",
+  "owner": "core 템플릿",
+  "acceptance": "차트를 표 옆·뒤로 두는 배치 입력 또는 표 행 높이 입력(TG-19)",
+  "status": "open",
+  "resolution": "수용: 위험 시각화를 얻는 대가로 기록(결정 문서 r4). 미완료: 배치 입력 없음"
+ },
+ {
+  "id": "TG-25",
+  "gapType": "intent",
+  "title": "손익률 분포 히스토그램이 손실 구간을 색으로 가르지 못한다",
+  "repro": "meridian 손익률 분포: 8개 막대가 모두 같은 색, 손실(0 미만) 구간 구분은 축 눈금뿐",
+  "owner": "core 차트",
+  "acceptance": "기준선(0) 이하 구간 톤 입력 또는 구간 강조",
+  "status": "open",
+  "resolution": "미완료: 입력 경로를 찾지 못함(시도하지 않음: 확인 못함). 손실 상위 5종목 목록이 같은 정보를 글로 보완"
  }
 ]

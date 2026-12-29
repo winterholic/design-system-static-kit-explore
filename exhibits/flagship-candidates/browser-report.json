@@ -3,7 +3,7 @@
     "390": {
       "scrollWidth": 390,
       "clientWidth": 390,
-      "height": 3726,
+      "height": 7368,
       "images": 0,
       "overflowX": false,
       "consoleErrors": 0
@@ -11,7 +11,7 @@
     "768": {
       "scrollWidth": 768,
       "clientWidth": 768,
-      "height": 3054,
+      "height": 3596,
       "images": 0,
       "overflowX": false,
       "consoleErrors": 0
@@ -19,16 +19,16 @@
     "1440": {
       "scrollWidth": 1440,
       "clientWidth": 1440,
-      "height": 1741,
+      "height": 2068,
       "images": 0,
       "overflowX": false,
       "consoleErrors": 0
     },
     "axe": {
       "violations": [],
-      "passes": 45
+      "passes": 47
     },
-    "tabStops": 12,
+    "tabStops": 11,
     "hasSortHeader": false
   },
   "northline-architecture": {

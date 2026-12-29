@@ -21,10 +21,10 @@ export function northlineContent({featured = true} = {}) {
       facts: [{value: '23', label: '준공 프로젝트'}, {value: '6.4m', label: '호반 주택 거실 깊이'}, {value: '280mm', label: '외벽 두께'}],
       decoration: 'none',
       action: {label: '프로젝트 문의', variant: 'primary'},
-      secondaryAction: {label: '작업 보기', href: '#work'},
+      secondaryAction: {label: '작업 보기', href: '#work', variant: 'secondary'}, // r4: 기본 ghost(밑줄 글자)는 주 버튼과 모양이 달라 secondary(같은 알약)로 맞춤,
     },
     works: WORKS.map(([title, client, year, kind, result, alt, caption]) => ({title, client, year, kind, result, visual: 'pattern', mediaAlt: alt, mediaCaption: caption})),
     footer: {note: '© 2026 Northline · 가상의 스튜디오와 프로젝트로 만든 시연 화면입니다'},
-    cta: {title: '대지를 먼저 보여 주세요', body: '주소와 예산 범위를 알려 주시면 영업일 사흘 안에 첫 답을 드립니다.', action: {label: '상담 요청', variant: 'primary'}},
+    cta: {title: '대지를 먼저 보여 주세요', body: '주소와 예산 범위를 알려 주시면 영업일 사흘 안에 첫 답을 드립니다.', action: {label: '상담 요청', variant: 'secondary'}} // r4: 어두운 띠의 primary는 회색 채움+어두운 글자(대비 약 4.9:1)라 secondary(어두운 채움+밝은 글자, 약 13:1)로 바꿈. 대가: 주 행동 강조가 윤곽선으로 약해짐,
   };
 }

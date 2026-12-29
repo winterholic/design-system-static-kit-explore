@@ -47,7 +47,8 @@
           },
           "secondaryAction": {
             "label": "작업 보기",
-            "href": "#work"
+            "href": "#work",
+            "variant": "secondary"
           }
         },
         "works": [
@@ -120,7 +121,7 @@
           "body": "주소와 예산 범위를 알려 주시면 영업일 사흘 안에 첫 답을 드립니다.",
           "action": {
             "label": "상담 요청",
-            "variant": "primary"
+            "variant": "secondary"
           }
         }
       },
@@ -131,8 +132,8 @@
     }
   },
   "index": {
-    "catalogDigest": "0ffe3b681af46768322b214b01875e1632ef780ebd0e37cd2a69f5518169f61f",
-    "indexDigest": "4f1d44b113174610014946e380a8fdb67c4cc812294968ad6dc64efe1d6a77b4",
+    "catalogDigest": "acb9572439c6485c94b944f76fedf5267866a7c70afa6cd13b9f774dcb747f5d",
+    "indexDigest": "d481174bf43c35767719baafb73f7e76f815beaf992151558f2cc4448ac40132",
     "dictionaryRevision": "ko-en-5"
   },
   "picks": [
@@ -260,7 +261,7 @@
   ],
   "discoverGaps": [],
   "plan": {
-    "planDigest": "0a3f430a0aa5668623830fa49561248fa62e6634bdf7919a0b01f4ab36a40f5f",
+    "planDigest": "a7de990cb6b94e058ab2f11e2f7fc78eb39c2b76d55f387a2ac1c1e64cb7f189",
     "applied": [
       {
         "ref": "style-context:studio",
@@ -374,7 +375,8 @@
           },
           "secondaryAction": {
             "label": "작업 보기",
-            "href": "#work"
+            "href": "#work",
+            "variant": "secondary"
           }
         },
         "works": [
@@ -447,7 +449,7 @@
           "body": "주소와 예산 범위를 알려 주시면 영업일 사흘 안에 첫 답을 드립니다.",
           "action": {
             "label": "상담 요청",
-            "variant": "primary"
+            "variant": "secondary"
           }
         }
       },
@@ -737,11 +739,11 @@
   "contractVersion": "1.3.0",
   "catalogVersion": "2.7.0",
   "fileDigests": {
-    "index.html": "b16a18a776e25327d0573faec2be87c66bcee2c9158685ca06f8d9797e98f0d6",
+    "index.html": "36e5d8075c9ebbfe988139b7f214f9c0faf1dd7b70da5333f129082476ed569f",
     "tokens.css": "6d8fdd3aade553392664d23abc19cc7d4dc1a58f651db53ce2ef9a680bc5f345",
     "tokens.json": "3ba9c32bf2d20d164e13aea0af8f323af840e217352a9f0f594e3f71545f57ed",
-    "blueprint.json": "2e81f644074173de003176f7099e1cd1dfe22848189c5b7be91c9663ca1a4aa3",
-    "compile-manifest.json": "bdb9e5211dd4cf00c01ca328c3e74723f6dcc325e86ded626edc7ac2d77be14f"
+    "blueprint.json": "05e6dc8e3e0eebd80b4e55ef032070a1fce0ef37a6854b50de7df0db1efceb9c",
+    "compile-manifest.json": "bbcdd4d77cc71f6fbf53f8cfb274fa01c5fd4e01449e044d4768806dc4bef399"
   },
-  "outputDigest": "44ebf7fc27c3f2ef0586cd320336b4ddba1fc5493fac2a3b67729a737ade9917"
+  "outputDigest": "70687c5d33327be2ac9b28acc82255a37e7d200bf7d9c9581dad0fc3ab6f62de"
 }

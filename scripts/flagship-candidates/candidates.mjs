@@ -4,11 +4,12 @@ import {northlineContent} from './data/northline.mjs';
 
 const T02_QUERY = '차분하고 정밀한 금융 업무 터미널 다크';
 const T04_QUERY = '건축 스튜디오 에디토리얼 포트폴리오 라이트 절제된 세리프';
-const t02 = (over = {}, content = {kpis: true}) => ({query: T02_QUERY, purpose: 'work-dashboard', composition: 'workbench', selection: 'harmonious', alt: 0, content: meridianContent(content), structure: {pattern: 'erp-workspace'}, ...over});
+const t02 = (over = {}, content = {kpis: true}, structure = {pattern: 'erp-workspace'}) => ({query: T02_QUERY, purpose: 'work-dashboard', composition: 'workbench', selection: 'harmonious', alt: 0, content: meridianContent(content), structure, ...over});
 const t04 = (over = {}, structure = {}) => ({query: T04_QUERY, purpose: 'creative-portfolio', composition: 'seeded', selection: 'harmonious', alt: 0, content: northlineContent(), structure: {pattern: 'portfolio-showcase', shell: 'masthead', featured: 'first', renderRevision: 'responsive-10', ...structure}, ...over});
 
 export const FINALS = [
-  {id: 'meridian-risk-terminal', task: 'T02', title: 'Meridian 포지션 위험 터미널', args: t02({alt: 1})},
+  // r4: 위험 시각화(통화별 노출·손익률 분포·손실 상위)를 넣은 dashboard-grid + responsive-10(content.actions가 템플릿 기본 행동을 대체). 비교 기록은 docs/flagship-candidates-r4-2026-12-30.md
+  {id: 'meridian-risk-terminal', task: 'T02', title: 'Meridian 포지션 위험 터미널', args: t02({alt: 1}, {kpis: true, risk: true}, {pattern: 'dashboard-grid', renderRevision: 'responsive-10'})},
   {id: 'northline-architecture', task: 'T04', title: 'Northline 건축 스튜디오', args: t04({alt: 0})},
 ];
 
@@ -25,4 +26,8 @@ export const ALTERNATIVES = [
   {of: 'T04', id: 't04-topbar-nofeatured', note: '구조 변형: topbar 셸(정적 데모 띠 없음, masthead 성격 상실). r2 옵션 적용', args: t04({alt: 0}, {shell: 'topbar', featured: 'none'})},
   // r2 대안(Core W30 옵션 비교)
   {of: 'T02', id: 't02-r2-r10', note: 'r3 최종 + structure.renderRevision responsive-10(접기 유지: 768 짧아지나 390은 카드 행이라 최종보다 길고 상단 내비가 아이콘만 남음)', args: (() => { const a = t02({alt: 1}); a.structure.renderRevision = 'responsive-10'; return a; })()},
+  // r4 대안(위험 시각화 구성 비교)
+  {of: 'T02', id: 't02-r3-erp-fold', note: 'r3 최종: erp-workspace + KPI + 표(접기), 위험 시각화 없음, 템플릿 기본 행동(주문 추가·내보내기) 노출. 1440 1741 / 768 3054 / 390 3726px', args: t02({alt: 1})},
+  {of: 'T02', id: 't02-r4-dg-nofold', note: 'dashboard-grid + 위험 시각화 + 접기 없음(390에서 숨긴 열 6개(이름·현재가·수량·평가금액·시각·통화)가 display:none이고 닿을 길이 없음을 확인). 390 6090px', args: t02({alt: 1}, {kpis: true, risk: true, fold: false}, {pattern: 'dashboard-grid', renderRevision: 'responsive-10'})},
+  {of: 'T02', id: 't02-r4-dg-autoaxis', note: '최종과 같고 막대 축을 자동(axis 입력 없음)에 맡긴 것: 막대 최대 25.1에 축이 50까지라 막대가 절반만 쓴다', args: t02({alt: 1}, {kpis: true, risk: true, axisFit: false}, {pattern: 'dashboard-grid', renderRevision: 'responsive-10'})},
 ];
