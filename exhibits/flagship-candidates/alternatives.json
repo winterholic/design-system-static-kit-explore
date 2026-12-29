@@ -13,13 +13,13 @@
       "media:square-tech",
       "axis-value:mode.dark"
     ],
-    "outputDigest": "c9ff9f05393d1056de44cedce235194b91a783430acbf02acaf03fdc58811bbc",
+    "outputDigest": "e60b05e34cb277fcb712c937e4e2d4f73f2eaa8956a8b44c3ebd11fbf829c14b",
     "quality": "pass 100"
   },
   {
     "id": "t02-alt1-ledger-nodetail",
     "of": "T02",
-    "note": "선택 방향(ledger)에서 행 상세만 뺀 구조 변형",
+    "note": "선택 방향(ledger)에서 행 상세만 뺀 구조 변형, r2 옵션 적용(390 문서 2622px, 좁은 폭에서 숨긴 열 값에 닿을 길이 없음)",
     "picks": [
       "style-context:ledger",
       "palette:blueprint-tech",
@@ -30,7 +30,7 @@
       "media:square-tech",
       "axis-value:mode.dark"
     ],
-    "outputDigest": "2211a3f6888d7278ee96d02ce98afa34d180ffc177d7575ae02c7ff9f14d681c",
+    "outputDigest": "c9b867ac9f09517664937811160c2d507f97154381117dcf6a0b2ed2b7b2b68d",
     "quality": "pass 100"
   },
   {
@@ -47,7 +47,7 @@
       "media:square-tech",
       "axis-value:mode.dark"
     ],
-    "outputDigest": "3a4f24cf187c0ab95ab604c80b5f0e210fbc39c38ccb6981f71c82a6443ca9b5",
+    "outputDigest": "414cdb5f0583c20c644706c4f6c209d5e9e23353eeec170d160e17f645593aa6",
     "quality": "pass 100"
   },
   {
@@ -64,7 +64,7 @@
       "media:square-tech",
       "axis-value:mode.dark"
     ],
-    "outputDigest": "dbb32acc40d7d33550fdae71df450c2ff1ddb03b43fe2c1ede71776f50931f68",
+    "outputDigest": "fcc422d9ae66031c6da19e5595b80cfa95904cc6e838bb30f49e5424a7f5d043",
     "quality": "pass 100"
   },
   {
@@ -81,7 +81,7 @@
       "media:square-tech",
       "axis-value:mode.light"
     ],
-    "outputDigest": "540f84dda80abd0cfef34b91398899b06cf3335c5a3593535eb405199c3e696e",
+    "outputDigest": "42829126f18db89dfa1f134821ad5fe13311b6944be70f9e1089fe30ef3500cb",
     "quality": "pass 100"
   },
   {
@@ -98,7 +98,7 @@
       "media:fine-editorial",
       "axis-value:mode.light"
     ],
-    "outputDigest": "58f750fa870cce9f8391a377d9213fd94a5023703ec2f89be72a93cdc3b76d17",
+    "outputDigest": "a74a5957f37d9095413fd6d5c80933cd793e4ef5a6a5c5cce93411cb540446a1",
     "quality": "pass 100"
   },
   {
@@ -115,13 +115,13 @@
       "media:fine-editorial",
       "axis-value:mode.light"
     ],
-    "outputDigest": "d0c14afd786b38498eb71cfcd9106bcb338b0c3c08ed769500147093c7c4644a",
+    "outputDigest": "3725942588a6ca160a22256ee7bccea73b9d209eb2dc77b6ba979b77520f0a83",
     "quality": "pass 100"
   },
   {
     "id": "t04-topbar-nofeatured",
     "of": "T04",
-    "note": "구조 변형: topbar 셸, 대표 작업 없이 균등 격자",
+    "note": "구조 변형: topbar 셸(정적 데모 띠 없음, masthead 성격 상실). r2 옵션 적용",
     "picks": [
       "style-context:studio",
       "palette:graphite-mono",
@@ -132,7 +132,24 @@
       "media:fine-editorial",
       "axis-value:mode.light"
     ],
-    "outputDigest": "af64e3dd4d04f45633b5d1e8c56c66bc40757cb76b0ea3a88c2118853f22624b",
+    "outputDigest": "062a12b4c33d47e50e6f6022c32b044bf1751c614bf4f33c1d9fc14e15b6a940",
+    "quality": "pass 100"
+  },
+  {
+    "id": "t02-r2-r10",
+    "of": "T02",
+    "note": "r2 옵션 + structure.renderRevision responsive-10(768 짧아지나 390 길어지고 상단 내비가 아이콘만 남음)",
+    "picks": [
+      "style-context:ledger",
+      "palette:blueprint-tech",
+      "type-system:work-insight",
+      "surface:hairline-panel",
+      "background:plain-canvas",
+      "motion:snappy",
+      "media:square-tech",
+      "axis-value:mode.dark"
+    ],
+    "outputDigest": "e27f76aec1a927a7bb98fec26cb0dee4ceefa893b767ee83a99e2228ff0e52e0",
     "quality": "pass 100"
   }
 ]

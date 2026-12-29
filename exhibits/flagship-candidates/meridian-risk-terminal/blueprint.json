@@ -85,10 +85,10 @@
         "placeholder": "종목 포지션 검색",
         "filters": [
           "전체",
-          "EUR",
+          "USD",
+          "KRW",
           "GBP",
-          "HKD",
-          "JPY"
+          "EUR"
         ],
         "selected": 0
       },
@@ -184,7 +184,8 @@
         },
         "props": {
           "sortable": true,
-          "selectable": true
+          "selectable": true,
+          "responsive": "priority"
         },
         "content": {
           "title": "종목 포지션",
@@ -195,31 +196,38 @@
             },
             {
               "id": "name",
-              "label": "이름"
+              "label": "이름",
+              "hideBelow": "800px"
             },
             {
               "id": "price",
-              "label": "현재가"
+              "label": "현재가",
+              "hideBelow": "800px"
             },
             {
               "id": "qty",
-              "label": "수량"
+              "label": "수량",
+              "hideBelow": "800px"
             },
             {
               "id": "value",
-              "label": "평가금액(₩)"
+              "label": "평가금액(₩)",
+              "hideBelow": "800px"
             },
             {
               "id": "pl",
-              "label": "손익(P/L)"
+              "label": "손익(P/L)",
+              "signTone": true
             },
             {
               "id": "updated",
-              "label": "갱신 시각"
+              "label": "갱신 시각",
+              "hideBelow": "800px"
             },
             {
               "id": "ccy",
-              "label": "통화"
+              "label": "통화",
+              "hideBelow": "800px"
             }
           ],
           "rows": [
@@ -524,6 +532,7 @@
               "ccy": "GBP"
             }
           ],
+          "priorityFit": true,
           "rowDetails": [
             {
               "title": "한빛테크 (HBT)",
@@ -645,7 +654,8 @@
               "title": "Stonebridge Capital (STN)",
               "body": "평균단가 £60.20 대비 현재가 £64.35로 +6.89%, 평가손익 +₩1,371,990입니다."
             }
-          ]
+          ],
+          "keepMarks": true
         }
       }
     ],

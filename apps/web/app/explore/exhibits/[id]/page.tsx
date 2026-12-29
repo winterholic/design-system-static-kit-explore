@@ -22,7 +22,9 @@ export default async function ExhibitPage({params}: Props) {
   if (!c) notFound();
   const {record: r, provenance: p, blueprint: bp, input, browser, core, gaps, alts} = c;
   const base = `/explore/exhibits/${id}`;
-  const renderRevision = bp.materials?.renderRevision ?? '기록 없음(확인 못함)';
+  const renderRevision = p.composed ? (p.composed.renderRevision ?? '기록 없음(요청하지 않음: 구형 렌더 규칙)') : (bp.materials?.renderRevision ?? '기록 없음(확인 못함)');
+  const pickIds = new Set(p.picks.map(k => k.ref.id));
+  const composedRefs = (p.composed?.refs ?? []).filter(x => !pickIds.has(x.id));
   const command = `node scripts/flagship-candidates/generate.mjs --verify   # Core ${core.version} (${core.sourceCommit?.slice(0, 7) ?? '커밋 확인 못함'})`;
 
   return (
@@ -109,12 +111,19 @@ export default async function ExhibitPage({params}: Props) {
             <tbody>{p.picks.map(k => <tr key={k.ref.id}><td>{k.kind}</td><td className={styles.mono}>{k.ref.id}</td><td>{k.ref.revision}</td><td className={styles.mono}>{k.ref.digest}</td><td>{k.how}</td></tr>)}</tbody>
           </table>
         </div>
-        <p style={{maxWidth: '62rem'}}>조립이 함께 끌어온 구성 재료(id만 기록됨, revision·digest 확인 못함): {[bp.materials?.subtokenSet, ...Object.values(bp.materials?.families ?? {}), ...[...new Set((bp.materials?.purposes ?? []).map(x => x.id))]].filter(Boolean).join(', ')}</p>
+        <h3 style={{marginTop: 'var(--space-5)'}}>구성 재료 (조립이 함께 끌어온 것)</h3>
+        <p style={{maxWidth: '62rem'}}>provenance.composed.refs의 exact ref입니다.{composedRefs.some(x => !x.ref) ? ' ref가 null인 항목은 색인에서 풀지 못한 것입니다.' : ''}</p>
+        <div className={styles.tableWrap}>
+          <table className={styles.table}>
+            <thead><tr><th scope="col">id</th><th scope="col">revision</th><th scope="col">digest</th></tr></thead>
+            <tbody>{composedRefs.map(x => <tr key={x.id}><td className={styles.mono}>{x.id}</td><td>{x.ref?.revision ?? '확인 못함'}</td><td className={styles.mono}>{x.ref?.digest ?? '확인 못함'}</td></tr>)}</tbody>
+          </table>
+        </div>
         <dl className={styles.gates}>
           <dt>Core</dt><dd>{core.version} · 커밋 <span className={styles.mono}>{core.sourceCommit ?? '확인 못함'}</span></dd>
           <dt>계약</dt><dd>contract {p.contractVersion} · catalog {p.catalogVersion}</dd>
           <dt>색인</dt><dd className={styles.mono}>catalog {p.index.catalogDigest}</dd>
-          <dt>렌더</dt><dd>renderRevision {renderRevision}</dd>
+          <dt>렌더</dt><dd>renderRevision {renderRevision}{p.composed?.renderRevisionNote ? ` · ${p.composed.renderRevisionNote}` : ''}</dd>
           <dt>출력</dt><dd className={styles.mono}>outputDigest {p.outputDigest}</dd>
         </dl>
       </section>
@@ -142,8 +151,8 @@ export default async function ExhibitPage({params}: Props) {
         <h2 className="section-title" id="s-gaps">툴킷 gap</h2>
         <div className={styles.tableWrap}>
           <table className={styles.table}>
-            <thead><tr><th scope="col">id</th><th scope="col">종류</th><th scope="col">내용</th><th scope="col">재현 입력</th></tr></thead>
-            <tbody>{gaps.map(g => <tr key={g.id}><td>{g.id}</td><td>{g.gapType}</td><td>{g.title}<br />수용 기준: {g.acceptance}</td><td>{g.repro}</td></tr>)}</tbody>
+            <thead><tr><th scope="col">id</th><th scope="col">상태</th><th scope="col">종류</th><th scope="col">내용</th><th scope="col">재현 입력</th></tr></thead>
+            <tbody>{gaps.map(g => <tr key={g.id}><td>{g.id}</td><td>{g.status}<br />{g.resolution}</td><td>{g.gapType}</td><td>{g.title}<br />수용 기준: {g.acceptance}</td><td>{g.repro}</td></tr>)}</tbody>
           </table>
         </div>
       </section>

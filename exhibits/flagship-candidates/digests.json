@@ -1,12 +1,12 @@
 {
   "core": {
     "version": "2.1.0",
-    "sourceCommit": "0aa6d31f4f1aae60f39ec3360644c3da6e25abd5"
+    "sourceCommit": "7dff7ed339cf97ce58e48783dc7806d1c1ab8d50"
   },
   "candidates": [
     {
       "id": "meridian-risk-terminal",
-      "outputDigest": "0f6fd95d49b5c6a476f0e6ae0bc4ac1b6cf55eace05a90001620f9936be0c438",
+      "outputDigest": "bbe92e6633ef9d6cd81ac907aeb3a4145619d5e7f6cd85bb7853f6226c0f4766",
       "verdict": "pass",
       "quality": "pass 100",
       "picks": [
@@ -54,7 +54,7 @@
     },
     {
       "id": "northline-architecture",
-      "outputDigest": "b649fcba1c66dbc5b8ced55670f2417d974060188c426e0eeff650f6e2273f92",
+      "outputDigest": "2c8612e2f92606fd3c495f41c415a211cadf1e846981acdf0870748e7deed2f8",
       "verdict": "pass",
       "quality": "pass 100",
       "picks": [

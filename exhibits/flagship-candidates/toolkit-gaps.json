@@ -5,7 +5,9 @@
   "title": "표 필터 칩이 마지막 열 값 중 정렬 앞 4개만 만든다",
   "repro": "input.json(meridian) content.table 마지막 열 ccy가 USD·KRW·JPY·EUR·GBP·HKD → 칩은 전체 EUR GBP HKD JPY. 가장 큰 USD·KRW 누락(page-content.mjs 표 toolbar: sort().slice(0,4))",
   "owner": "core 페이지 콘텐츠",
-  "acceptance": "칩 값 목록을 입력으로 받거나 개수·정렬 규칙을 드러낸다"
+  "acceptance": "칩 값 목록을 입력으로 받거나 개수·정렬 규칙을 드러낸다",
+  "status": "resolved",
+  "resolution": "Core W30 filters:{by:\"frequency\"}로 칩이 전체·USD·KRW·GBP·EUR(빈도순)으로 바뀌고 W_TABLE_FILTER_TRUNCATED 경고가 사라짐. 채택"
  },
  {
   "id": "TG-02",
@@ -13,7 +15,9 @@
   "title": "정렬·검색·필터가 정적 문서에서 동작하지 않는다",
   "repro": "meridian index.html에서 칩/정렬 화살표/검색을 눌러도 행이 변하지 않음(스크립트는 칩 aria-pressed만 바꿈)",
   "owner": "core 렌더러",
-  "acceptance": "진보적 향상 스크립트 또는 동작 안 함을 화면에 표시"
+  "acceptance": "진보적 향상 스크립트 또는 동작 안 함을 화면에 표시",
+  "status": "open",
+  "resolution": "Core가 보류(ADR v2-0013 14항, 스크립트 진보적 향상은 CSP·런타임 계약 변경). 여전히 동작하지 않음"
  },
  {
   "id": "TG-03",
@@ -21,7 +25,9 @@
   "title": "768·390에서 표의 손익 열이 내부 가로 스크롤 뒤로 밀린다",
   "repro": "meridian 렌더를 768·390으로 열기: 수량 뒤 열이 첫 화면 밖",
   "owner": "core 표 패밀리",
-  "acceptance": "핵심 열(손익)을 좁은 폭에서도 보이게 하는 열 우선순위 입력"
+  "acceptance": "핵심 열(손익)을 좁은 폭에서도 보이게 하는 열 우선순위 입력",
+  "status": "resolved-partial",
+  "resolution": "priorityColumns:[\"pl\"]로 768·390에서 종목+손익만 남아 손익이 첫 화면에 보임. 대신 숨긴 열 값은 행 상세로만 닿고, 390 문서는 12,867px로 여전히 긺(TG-04·TG-20)"
  },
  {
   "id": "TG-04",
@@ -29,7 +35,9 @@
   "title": "행 상세는 앵커 점프뿐이고 정렬과 함께 쓸 수 없으며 30개 상세가 문서를 길게 만든다",
   "repro": "meridian input.json content.table.rowDetails 사용 → 정렬 화살표 사라지고 문서 6898px(1440)",
   "owner": "core 표",
-  "acceptance": "선택한 한 행만 보이는 master-detail 또는 접이식 상세"
+  "acceptance": "선택한 한 행만 보이는 master-detail 또는 접이식 상세",
+  "status": "open",
+  "resolution": "Core가 보류(ADR 14항). 30행 rowDetails가 390 문서를 12,867px로 만듦. rowDetails를 빼면 2,622px(대안 렌더)이나 숨긴 열 값에 닿을 길이 없어짐"
  },
  {
   "id": "TG-05",
@@ -37,7 +45,9 @@
   "title": "표 열 8개 상한",
   "repro": "content.table.columns 9개 → P_PAGE_CONTENT 거부",
   "owner": "core 표",
-  "acceptance": "상한 사유와 대안(열 묶기) 안내 또는 상향"
+  "acceptance": "상한 사유와 대안(열 묶기) 안내 또는 상향",
+  "status": "contract-kept",
+  "resolution": "Core가 8열 상한 유지. 현재 8열로 제작"
  },
  {
   "id": "TG-06",
@@ -45,7 +55,9 @@
   "title": "좁은 종목 셀에서 ★와 코드가 줄바꿈된다",
   "repro": "meridian 768·390 렌더의 첫 열",
   "owner": "core 표",
-  "acceptance": "접두 표식을 줄바꿈 없이 붙이는 셀 규칙"
+  "acceptance": "접두 표식을 줄바꿈 없이 붙이는 셀 규칙",
+  "status": "resolved",
+  "resolution": "keepMarks:true로 ★와 코드가 한 줄. 채택"
  },
  {
   "id": "TG-07",
@@ -53,7 +65,9 @@
   "title": "손익 부호를 색 의미로 구분하는 입력 경로를 확인하지 못함",
   "repro": "content.table.tones 키는 통과되지만 값 형식 문서를 찾지 못했고 시도하지 않음. 현재 렌더는 글자 부호만",
   "owner": "core 표",
-  "acceptance": "음수·양수 셀 톤 입력과 대비 규칙"
+  "acceptance": "음수·양수 셀 톤 입력과 대비 규칙",
+  "status": "resolved",
+  "resolution": "pl 열 signTone:true. 부호 글자는 그대로, 손실은 붉은 톤·이익은 초록 톤(390·768 관찰). 채택"
  },
  {
   "id": "TG-08",
@@ -61,7 +75,9 @@
   "title": "portfolio works에서 mediaAlt·mediaCaption이 조용히 버려진다(경고 없음)",
   "repro": "northline input.json works[].mediaAlt → index.html에 해당 문구 0건, check 경고 없음",
   "owner": "core 포트폴리오",
-  "acceptance": "렌더하거나 W_ITEM_KEY_UNUSED로 알린다"
+  "acceptance": "렌더하거나 W_ITEM_KEY_UNUSED로 알린다",
+  "status": "resolved",
+  "resolution": "mediaAlt·mediaCaption이 렌더됨. 캡션의 \"사진 자리 · \" 접두는 META_COPY 규칙에 걸려 입력에서 제거. 채택"
  },
  {
   "id": "TG-09",
@@ -69,7 +85,9 @@
   "title": "작업 이미지 자리가 산·언덕 풍경 일러스트라 건축으로 읽히지 않는다",
   "repro": "northline 렌더의 갤러리 6칸(visual: photo, media:fine-editorial)",
   "owner": "core 미디어 재료",
-  "acceptance": "건축·도면·입면 유형의 중립 자리 또는 주제 중립 자리"
+  "acceptance": "건축·도면·입면 유형의 중립 자리 또는 주제 중립 자리",
+  "status": "resolved-partial",
+  "resolution": "works visual:\"pattern\"으로 풍경 일러스트는 사라지고 중립 도형 무늬가 됨. 건축으로 읽히는 자리는 아님(미완료: Core 건축 전용 자리 없음). W_WORKS_PLACEHOLDER_THEME 경고 해소"
  },
  {
   "id": "TG-10",
@@ -77,7 +95,9 @@
   "title": "히어로 도형 일러스트가 팔레트와 어긋나고 좁은 폭에서 작은 조각이 된다",
   "repro": "northline 렌더 1440 오른쪽 히어로(보라·금색 막대), 768·390",
   "owner": "core 포트폴리오 히어로",
-  "acceptance": "히어로 장식 끄기 옵션 또는 팔레트 연동"
+  "acceptance": "히어로 장식 끄기 옵션 또는 팔레트 연동",
+  "status": "resolved-partial",
+  "resolution": "hero.decoration:\"none\"(variant centered)로 보라·금색 막대와 도형이 사라지고 가운데 정렬 히어로가 됨. 히어로 좌우 분할 구성은 잃음. 팔레트 연동은 Core 미구현"
  },
  {
   "id": "TG-11",
@@ -85,7 +105,9 @@
   "title": "portfolio-showcase에 footer 슬롯이 없는데 inputOptions는 content.footer를 안내한다",
   "repro": "northline content.footer 입력 → P_PAGE_SLOT(hero·works·cta만 받음)",
   "owner": "core compose-check",
-  "acceptance": "패턴별로 안내를 맞춘다"
+  "acceptance": "패턴별로 안내를 맞춘다",
+  "status": "resolved",
+  "resolution": "content.footer 허용. 바닥글 문구를 넣고 W_FOOTER_DEFAULT 경고 없음"
  },
  {
   "id": "TG-12",
@@ -93,7 +115,9 @@
   "title": "크레딧 전용 필드가 없다",
   "repro": "works 항목에 credits 키 없음. '성과' 열 이름으로 '설계 ○○'를 넣음",
   "owner": "core 포트폴리오",
-  "acceptance": "열 이름과 크레딧 필드 입력"
+  "acceptance": "열 이름과 크레딧 필드 입력",
+  "status": "open",
+  "resolution": "Core가 보류. 성과 열에 \"설계 ○○\"를 두는 방식 유지"
  },
  {
   "id": "TG-13",
@@ -101,7 +125,9 @@
   "title": "조화 선택이 minimal 셸을 고르면 내비 3개가 거부되는데 check가 shell 대안을 주지 않는다",
   "repro": "northline 입력에서 structure.shell을 빼고 nav 3개 → NAV_COUNT 거부(allowed 없음). 정적 내비의 가짜 목적지(관심목록·주문·리스크는 #main)도 단일 페이지라 막을 수 없음",
   "owner": "core compose-check",
-  "acceptance": "거부 시 허용 shell 목록 제시"
+  "acceptance": "거부 시 허용 shell 목록 제시",
+  "status": "resolved",
+  "resolution": "거부 오류에 허용 shell 목록이 붙음(이번 입력은 이미 structure.shell:masthead 명시라 직접 겪지 않음)"
  },
  {
   "id": "TG-14",
@@ -109,7 +135,9 @@
   "title": "구성 재료(세부 토큰 세트·패밀리·목적)의 exact ref가 provenance에 없다",
   "repro": "provenance.json은 style-context 등 8개 pick만 revision·digest를 가짐. blueprint.materials의 subtoken-set, families, purposes는 id뿐",
   "owner": "core compose provenance",
-  "acceptance": "S1–S6 추적용으로 구성 재료의 id·revision·digest 기록"
+  "acceptance": "S1–S6 추적용으로 구성 재료의 id·revision·digest 기록",
+  "status": "resolved",
+  "resolution": "provenance.composed.refs로 구성 재료 exact ref를 상세에 채움(Meridian 14개, Northline 12개)"
  },
  {
   "id": "TG-15",
@@ -117,7 +145,9 @@
   "title": "renderRevision이 blueprint에 항상 기록되지 않는다",
   "repro": "northline blueprint.materials.renderRevision=responsive-9, meridian에는 없음(기본값 사용 여부는 확인 못함)",
   "owner": "core compose provenance",
-  "acceptance": "provenance에 렌더 revision 기록"
+  "acceptance": "provenance에 렌더 revision 기록",
+  "status": "resolved",
+  "resolution": "composed.renderRevision: Meridian null(요청 없음, 구형 렌더 규칙), Northline responsive-10"
  },
  {
   "id": "TG-16",
@@ -125,6 +155,58 @@
   "title": "재료 ref별 정확한 상세 주소가 없다",
   "repro": "provenance.json의 picks[].ref(id·revision·digest)로 열 수 있는 Explore·재료 앱 주소가 없어 상세에서 ref 문자열과 digest만 보여 줌",
   "owner": "explore·각 재료 앱",
-  "acceptance": "id@revision 단위 고정 링크"
+  "acceptance": "id@revision 단위 고정 링크",
+  "status": "open",
+  "resolution": "Core는 ref→주소 규칙만 정함(앱 구현). 이 앱의 재료 상세 링크·digest 불일치 경고는 미완료"
+ },
+ {
+  "id": "TG-17",
+  "gapType": "a11y",
+  "title": "행 상세 제목이 h1 다음 h4로 시작해 heading-order 위반(axe moderate 1곳)",
+  "repro": "meridian index.html: <h4 class=\"pf-row-details-title\">행 상세</h4>가 h1 직후. rowDetails를 쓰는 모든 표에서 재현",
+  "owner": "core 표 패밀리 rowDetails",
+  "acceptance": "제목 단계가 건너뛰지 않는다(축 검사 0건)",
+  "status": "open",
+  "resolution": "이번에도 남음. 후처리하지 않음(custom 0 유지)"
+ },
+ {
+  "id": "TG-18",
+  "gapType": "intent",
+  "title": "masthead 셸이 \"정적 데모 · Static Kit\" 띠를 결과물 맨 위에 항상 넣는다",
+  "repro": "northline index.html 맨 위 <p class=\"kit-dateline\">. Core src/render/shell.mjs:36에 문구가 고정돼 있고 content·chrome 입력으로 끌 수 없음(b.shell===masthead && !ad 조건뿐). topbar 셸로 바꾸면 사라지나 masthead 성격을 잃음",
+  "owner": "core 셸 렌더러",
+  "acceptance": "dateline 문구를 입력으로 바꾸거나 끄는 옵션(제품 결과물에 데모 표식이 남지 않게)",
+  "status": "open",
+  "resolution": "끄는 입력을 Core에서 찾지 못함. 미완료"
+ },
+ {
+  "id": "TG-19",
+  "gapType": "layout",
+  "title": "renderRevision을 안 주면 구형 렌더 규칙이 적용되고, 올리면 390에서 표 행이 3줄 카드로 풀려 더 길어진다",
+  "repro": "meridian input에 structure.renderRevision:\"responsive-10\"(또는 9) 추가: 768 10,720→8,469px로 짧아지나 390 12,867→15,478px, 상단 내비가 아이콘만 남고 브랜드명이 사라짐",
+  "owner": "core 렌더 revision",
+  "acceptance": "revision을 올려도 좁은 폭 표 행 높이가 늘지 않거나 행 높이를 고르는 입력",
+  "status": "open",
+  "resolution": "Meridian은 r10 기각(대안 렌더 t02-r2-r10 참고)"
+ },
+ {
+  "id": "TG-20",
+  "gapType": "layout",
+  "title": "priorityColumns가 숨긴 열 값에 닿는 길이 rowDetails뿐이다",
+  "repro": "meridian에서 rowDetails를 빼면 ≤800px에서 이름·현재가·수량·평가금액·시각·통화가 어디에도 보이지 않음(2,622px)",
+  "owner": "core 표 패밀리",
+  "acceptance": "숨긴 열을 접어 보거나 행 단위로 한 줄 요약하는 입력(문서가 길어지지 않는 방식)",
+  "status": "open",
+  "resolution": "관찰만. 고치지 않음"
+ },
+ {
+  "id": "TG-21",
+  "gapType": "layout",
+  "title": "768px 갤러리가 1+2+2+1 구성이라 마지막 작업이 전폭으로 커진다",
+  "repro": "northline 렌더 768: 대표 작업 전폭, 2열 두 줄, 마지막 \"외부 계단\"이 전폭(r10을 줘도 그대로)",
+  "owner": "core 갤러리 masonry",
+  "acceptance": "2열 구간에서 홀수 마지막 작업이 전폭이 되지 않는다",
+  "status": "open",
+  "resolution": "Core ADR v2-0013도 미완료로 명시. 이번 렌더에서 그대로 관찰됨"
  }
 ]

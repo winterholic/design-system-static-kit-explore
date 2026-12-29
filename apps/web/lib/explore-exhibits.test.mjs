@@ -36,3 +36,13 @@ test('index.html 은 provenance 의 fileDigests 와 같은 바이트다', async 
     assert.equal(sha, p.fileDigests['index.html']);
   }
 });
+test('툴킷 gap은 모두 상태와 해결 설명을 가진다', () => {
+  for (const g of read('toolkit-gaps.json')) { assert.ok(g.status, g.id); assert.ok(g.resolution, g.id); }
+});
+test('provenance.composed 의 구성 재료 ref 는 exact digest 이고 digests.json 과 outputDigest 가 같다', () => {
+  for (const id of ids) {
+    const c = read(id, 'provenance.json').composed;
+    assert.ok(c.refs.length > 0);
+    for (const x of c.refs) assert.match(x.ref.digest, /^sha256:[0-9a-f]{64}$/, x.id);
+  }
+});

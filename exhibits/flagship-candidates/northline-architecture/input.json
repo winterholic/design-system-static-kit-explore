@@ -40,6 +40,7 @@
             "label": "외벽 두께"
           }
         ],
+        "decoration": "none",
         "action": {
           "label": "프로젝트 문의",
           "variant": "primary"
@@ -56,9 +57,9 @@
           "year": "2026",
           "kind": "주거 설계",
           "result": "설계 이도윤",
-          "visual": "photo",
+          "visual": "pattern",
           "mediaAlt": "호수를 향해 지붕선이 두 번 꺾인 목구조 주택의 남서측 외관",
-          "mediaCaption": "사진 자리 · 호수 쪽 남서 입면"
+          "mediaCaption": "호수 쪽 남서 입면"
         },
         {
           "title": "달빛 도서관",
@@ -66,9 +67,9 @@
           "year": "2025",
           "kind": "문화시설",
           "result": "설계 Marta Lund",
-          "visual": "photo",
+          "visual": "pattern",
           "mediaAlt": "노출 콘크리트 열람실 천창으로 들어오는 오후 빛",
-          "mediaCaption": "사진 자리 · 열람실 천창"
+          "mediaCaption": "열람실 천창"
         },
         {
           "title": "골목 안 작업실",
@@ -76,9 +77,9 @@
           "year": "2025",
           "kind": "리노베이션",
           "result": "설계 이도윤",
-          "visual": "photo",
+          "visual": "pattern",
           "mediaAlt": "벽돌 창고를 개조한 작업실 내부와 목재 작업대",
-          "mediaCaption": "사진 자리 · 작업대와 벽돌 벽"
+          "mediaCaption": "작업대와 벽돌 벽"
         },
         {
           "title": "피오르 별채",
@@ -86,9 +87,9 @@
           "year": "2024",
           "kind": "숙박",
           "result": "설계 Marta Lund",
-          "visual": "photo",
+          "visual": "pattern",
           "mediaAlt": "경사지에 놓인 검은 목재 별채의 정면",
-          "mediaCaption": "사진 자리 · 경사지 정면"
+          "mediaCaption": "경사지 정면"
         },
         {
           "title": "연남 상가주택",
@@ -96,9 +97,9 @@
           "year": "2023",
           "kind": "복합 용도",
           "result": "설계 박서진",
-          "visual": "photo",
+          "visual": "pattern",
           "mediaAlt": "1층 상가와 위층 주거가 겹친 입면",
-          "mediaCaption": "사진 자리 · 겹친 입면"
+          "mediaCaption": "겹친 입면"
         },
         {
           "title": "강당 증축",
@@ -106,11 +107,14 @@
           "year": "2022",
           "kind": "교육시설",
           "result": "설계 박서진",
-          "visual": "photo",
+          "visual": "pattern",
           "mediaAlt": "기존 교사와 증축 강당 사이의 외부 계단",
-          "mediaCaption": "사진 자리 · 외부 계단"
+          "mediaCaption": "외부 계단"
         }
       ],
+      "footer": {
+        "note": "© 2026 Northline · 가상의 스튜디오와 프로젝트로 만든 시연 화면입니다"
+      },
       "cta": {
         "title": "대지를 먼저 보여 주세요",
         "body": "주소와 예산 범위를 알려 주시면 영업일 사흘 안에 첫 답을 드립니다.",
@@ -123,7 +127,8 @@
     "structure": {
       "pattern": "portfolio-showcase",
       "shell": "masthead",
-      "featured": "first"
+      "featured": "first",
+      "renderRevision": "responsive-10"
     }
   },
   "core": {

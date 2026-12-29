@@ -33,7 +33,7 @@
         "href": "#index"
       }
     ],
-    "footerNote": "© 2026 Northline",
+    "footerNote": "© 2026 Northline · 가상의 스튜디오와 프로젝트로 만든 시연 화면입니다",
     "footerLinks": [
       {
         "label": "이용약관",
@@ -59,7 +59,7 @@
       },
       {
         "type": "hero",
-        "variant": "cover",
+        "variant": "centered",
         "eyebrow": "건축 스튜디오",
         "title": "북쪽 빛을 따라\n짓는 집",
         "body": "대표 프로젝트 '호반 주택'은 북향 대지의 낮은 해를 끌어들이기 위해 지붕선을 두 번 꺾고, 거실 깊이를 6.4미터로 줄여 겨울에도 오후 세 시까지 직사광이 바닥에 닿게 했습니다. 구조는 목구조와 노출 콘크리트 슬래브를 섞어 외벽 두께를 280밀리미터로 맞췄고, 시공 중 변경된 창호 위치도 도면에 그대로 반영했습니다.",
@@ -100,34 +100,34 @@
             "layout": "masonry",
             "items": [
               {
-                "kind": "photo",
-                "alt": "호반 주택, 주거 설계",
-                "caption": "호반 주택 · 주거 설계"
+                "kind": "pattern",
+                "alt": "호수를 향해 지붕선이 두 번 꺾인 목구조 주택의 남서측 외관",
+                "caption": "호수 쪽 남서 입면"
               },
               {
-                "kind": "photo",
-                "alt": "달빛 도서관, 문화시설",
-                "caption": "달빛 도서관 · 문화시설"
+                "kind": "pattern",
+                "alt": "노출 콘크리트 열람실 천창으로 들어오는 오후 빛",
+                "caption": "열람실 천창"
               },
               {
-                "kind": "photo",
-                "alt": "골목 안 작업실, 리노베이션",
-                "caption": "골목 안 작업실 · 리노베이션"
+                "kind": "pattern",
+                "alt": "벽돌 창고를 개조한 작업실 내부와 목재 작업대",
+                "caption": "작업대와 벽돌 벽"
               },
               {
-                "kind": "photo",
-                "alt": "피오르 별채, 숙박",
-                "caption": "피오르 별채 · 숙박"
+                "kind": "pattern",
+                "alt": "경사지에 놓인 검은 목재 별채의 정면",
+                "caption": "경사지 정면"
               },
               {
-                "kind": "photo",
-                "alt": "연남 상가주택, 복합 용도",
-                "caption": "연남 상가주택 · 복합 용도"
+                "kind": "pattern",
+                "alt": "1층 상가와 위층 주거가 겹친 입면",
+                "caption": "겹친 입면"
               },
               {
-                "kind": "photo",
-                "alt": "강당 증축, 교육시설",
-                "caption": "강당 증축 · 교육시설"
+                "kind": "pattern",
+                "alt": "기존 교사와 증축 강당 사이의 외부 계단",
+                "caption": "외부 계단"
               }
             ]
           }
@@ -246,6 +246,6 @@
     "motion": "motion:still",
     "background": "background:plain-canvas",
     "media": "media:fine-editorial",
-    "renderRevision": "responsive-9"
+    "renderRevision": "responsive-10"
   }
 }
