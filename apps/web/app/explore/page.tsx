@@ -17,6 +17,8 @@ import {material, platformReady, probeDesign} from '@/features/platform/platform
 import {renderSrc} from '@/features/platform/render-url';
 import {readState, requestOf, writeState, type AssembleState} from '@/features/platform/assemble-state';
 import {purposeOf, shortId} from '@/features/platform/labels';
+import {STATUS_LABEL, approvedCount, summaries} from '@/features/exhibits/exhibits.server';
+import exhibitStyles from '@/features/exhibits/exhibits.module.css';
 
 export const metadata = {title: 'Exhibition'};
 
@@ -81,7 +83,8 @@ export default async function ExplorePage({searchParams}: Props) {
 
   const featured = workspace === 'cases' ? designs.filter(d => d.template === FEATURED_TEMPLATE).slice(0, 4) : [];
   return (
-    <PageShell eyebrow="Exhibition" title="디자인 탐색" lead={`페이지 구조를 찾거나 스타일을 비교하고, Core가 컴파일한 완성 화면 ${designs.length}개에서 Studio 편집으로 이어갈 수 있습니다.`}>
+    <PageShell eyebrow="Exhibition" title="디자인 탐색" lead={`페이지 구조를 찾거나 스타일을 비교하고, Core가 컴파일한 조합 화면 ${designs.length}개(기술 fixture)에서 Studio 편집으로 이어갈 수 있습니다.`}>
+      {workspace === 'gallery' && !groupOverview ? <FlagshipState /> : null}
       <ExploreNav active={workspace} availableCases={platformReady()} />
       <p><OwnerLink href="/studio/library" prefetch={false}>전문 디자인 백과사전 · 40개 도메인 과업 탐색</OwnerLink> · <OwnerLink href="/studio/visual-study" prefetch={false}>동일 조건 시각 언어 비교</OwnerLink></p>
       {groupOverview ? <section aria-labelledby="explore-groups" data-testid="explore-groups">
@@ -136,6 +139,34 @@ export default async function ExplorePage({searchParams}: Props) {
         컴파일러가 들어 있는 단일 파일을 내려받아 오프라인에서 쓰려면 <a href="/gallery/index.html">오프라인 갤러리</a>를 여세요.
       </p>
     </PageShell>
+  );
+}
+
+/** 승인 flagship 수와 검수 대기 후보. 승인 0개이면 '검증 중'을 그대로 보인다(Exhibition V2: 수를 채우려 낮은 품질을 더하지 않는다). */
+function FlagshipState() {
+  const approved = approvedCount(), items = summaries();
+  return (
+    <section className={exhibitStyles.banner} aria-labelledby="explore-flagship" data-testid="flagship-state">
+      <h2 className="section-title" id="explore-flagship">Flagship 전시 {approved ? `${approved}개` : '· 검증 중'}</h2>
+      <ul className={exhibitStyles.counts}>
+        <li>승인 flagship <strong>{approved}</strong>개</li>
+        <li>사람 검수 대기 후보 <strong>{items.length}</strong>개</li>
+      </ul>
+      <p>{approved ? '승인된 전시입니다.' : '아직 승인된 flagship이 없습니다. 아래 후보는 사람의 독립 시각 검수를 기다리는 상태이며 승인으로 세지 않습니다. 이 아래의 조합 목록은 기술 fixture이고 승인 flagship이 아닙니다.'}</p>
+      <ul className={exhibitStyles.cands}>
+        {items.map(c => (
+          <li key={c.id} className={exhibitStyles.cand} data-exhibit={c.id}>
+            <Link href={`/explore/exhibits/${c.id}`} className={exhibitStyles.link} prefetch={false}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img className={exhibitStyles.thumb} src={`/explore/exhibits/${c.id}/preview/desktop-view`} alt={`${c.title} 1440px 첫 화면 캡처`} loading="lazy" />
+              <h3>{c.title}</h3>
+              <p><span className={exhibitStyles.status}>{c.status} · {STATUS_LABEL[c.status]}</span> {c.genre}</p>
+            </Link>
+          </li>
+        ))}
+      </ul>
+      <p><Link href="/explore/exhibits" prefetch={false}>후보 전체와 결정 기록 보기</Link></p>
+    </section>
   );
 }
 

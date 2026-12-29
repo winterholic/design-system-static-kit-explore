@@ -1,0 +1,634 @@
+{
+  "schema": "vertical-provenance/1",
+  "query": "건축 스튜디오 에디토리얼 포트폴리오 라이트 절제된 세리프",
+  "base": {
+    "purpose": "creative-portfolio",
+    "composition": "seeded",
+    "request": {
+      "content": {
+        "name": "Northline",
+        "nav": [
+          {
+            "label": "작업",
+            "icon": "image",
+            "anchor": "work"
+          },
+          {
+            "label": "프로젝트 목록·크레딧",
+            "icon": "list",
+            "anchor": "index"
+          }
+        ],
+        "title": "빛과 하중이 이야기하는 건물",
+        "description": "오슬로와 서울 · 주거, 문화시설, 리노베이션 · 2011년부터",
+        "hero": {
+          "eyebrow": "건축 스튜디오",
+          "title": "북쪽 빛을 따라\n짓는 집",
+          "body": "대표 프로젝트 '호반 주택'은 북향 대지의 낮은 해를 끌어들이기 위해 지붕선을 두 번 꺾고, 거실 깊이를 6.4미터로 줄여 겨울에도 오후 세 시까지 직사광이 바닥에 닿게 했습니다. 구조는 목구조와 노출 콘크리트 슬래브를 섞어 외벽 두께를 280밀리미터로 맞췄고, 시공 중 변경된 창호 위치도 도면에 그대로 반영했습니다.",
+          "facts": [
+            {
+              "value": "23",
+              "label": "준공 프로젝트"
+            },
+            {
+              "value": "6.4m",
+              "label": "호반 주택 거실 깊이"
+            },
+            {
+              "value": "280mm",
+              "label": "외벽 두께"
+            }
+          ],
+          "action": {
+            "label": "프로젝트 문의",
+            "variant": "primary"
+          },
+          "secondaryAction": {
+            "label": "작업 보기",
+            "href": "#work"
+          }
+        },
+        "works": [
+          {
+            "title": "호반 주택",
+            "client": "개인 주거",
+            "year": "2026",
+            "kind": "주거 설계",
+            "result": "설계 이도윤",
+            "visual": "photo",
+            "mediaAlt": "호수를 향해 지붕선이 두 번 꺾인 목구조 주택의 남서측 외관",
+            "mediaCaption": "사진 자리 · 호수 쪽 남서 입면"
+          },
+          {
+            "title": "달빛 도서관",
+            "client": "성북구",
+            "year": "2025",
+            "kind": "문화시설",
+            "result": "설계 Marta Lund",
+            "visual": "photo",
+            "mediaAlt": "노출 콘크리트 열람실 천창으로 들어오는 오후 빛",
+            "mediaCaption": "사진 자리 · 열람실 천창"
+          },
+          {
+            "title": "골목 안 작업실",
+            "client": "목공 협동조합",
+            "year": "2025",
+            "kind": "리노베이션",
+            "result": "설계 이도윤",
+            "visual": "photo",
+            "mediaAlt": "벽돌 창고를 개조한 작업실 내부와 목재 작업대",
+            "mediaCaption": "사진 자리 · 작업대와 벽돌 벽"
+          },
+          {
+            "title": "피오르 별채",
+            "client": "Fjord Stay",
+            "year": "2024",
+            "kind": "숙박",
+            "result": "설계 Marta Lund",
+            "visual": "photo",
+            "mediaAlt": "경사지에 놓인 검은 목재 별채의 정면",
+            "mediaCaption": "사진 자리 · 경사지 정면"
+          },
+          {
+            "title": "연남 상가주택",
+            "client": "개인 주거",
+            "year": "2023",
+            "kind": "복합 용도",
+            "result": "설계 박서진",
+            "visual": "photo",
+            "mediaAlt": "1층 상가와 위층 주거가 겹친 입면",
+            "mediaCaption": "사진 자리 · 겹친 입면"
+          },
+          {
+            "title": "강당 증축",
+            "client": "한솔중학교",
+            "year": "2022",
+            "kind": "교육시설",
+            "result": "설계 박서진",
+            "visual": "photo",
+            "mediaAlt": "기존 교사와 증축 강당 사이의 외부 계단",
+            "mediaCaption": "사진 자리 · 외부 계단"
+          }
+        ],
+        "cta": {
+          "title": "대지를 먼저 보여 주세요",
+          "body": "주소와 예산 범위를 알려 주시면 영업일 사흘 안에 첫 답을 드립니다.",
+          "action": {
+            "label": "상담 요청",
+            "variant": "primary"
+          }
+        }
+      },
+      "pattern": "portfolio-showcase",
+      "shell": "masthead",
+      "featured": "first"
+    }
+  },
+  "index": {
+    "catalogDigest": "f063371eaba04509a8ec812e625b177dbf4011a029acb8ac649826c9f3e07b65",
+    "indexDigest": "cea2701edc61420876d9e69fa7fc3c663f07132c0bb533432eb90cbf5dbbb934",
+    "dictionaryRevision": "ko-en-5"
+  },
+  "picks": [
+    {
+      "kind": "style-context",
+      "ref": {
+        "id": "style-context:studio",
+        "revision": "0.1.0",
+        "digest": "sha256:bc8d8eb299af3c0e1e9467787c9476baf072f0941621fa6263c2cad0d136e6e4"
+      },
+      "how": "harmony:direction",
+      "reasons": [
+        "질의 분위기 minimal 일치",
+        "질의 낱말이 라벨·id·본문에 직접 일치"
+      ]
+    },
+    {
+      "kind": "palette",
+      "ref": {
+        "id": "palette:graphite-mono",
+        "revision": "0.1.0",
+        "digest": "sha256:f37daf7e940e374fa33def646ea225b65e27c842786e0cd9dcf1d7573ebe8306"
+      },
+      "how": "harmony",
+      "reasons": [
+        "질의 분위기 editorial·minimal 일치",
+        "방향 재료와 분위기 공유",
+        "discover 상위",
+        "관계 점수 70",
+        "스튜디오(에이전시·포트폴리오)의 1순위 팔레트: 거의 무채색인 흑연"
+      ]
+    },
+    {
+      "kind": "type-system",
+      "ref": {
+        "id": "type-system:doc-exp-mixed-serif",
+        "revision": "0.1.0",
+        "digest": "sha256:51c54f858bc1952a0caa3c3fe7fd4de8c2a05775c6af2bc68951ce7cde39a7b5"
+      },
+      "how": "harmony",
+      "reasons": [
+        "질의 분위기 editorial 일치",
+        "방향 재료와 분위기 공유",
+        "질의 낱말이 라벨·id·본문에 직접 일치"
+      ]
+    },
+    {
+      "kind": "surface",
+      "ref": {
+        "id": "surface:hairline-panel",
+        "revision": "0.1.0",
+        "digest": "sha256:2bb759bd1137023cd72c2366de162050bfd4ca94c2272ad51d9530d15fd03067"
+      },
+      "how": "harmony",
+      "reasons": [
+        "질의 분위기 minimal 일치",
+        "방향 재료와 분위기 공유",
+        "discover 상위",
+        "관계 점수 20",
+        "스튜디오는 radius=subtle를 2순위로 선호한다",
+        "스튜디오는 elevation=outline를 2순위로 선호한다"
+      ]
+    },
+    {
+      "kind": "background",
+      "ref": {
+        "id": "background:plain-canvas",
+        "revision": "0.1.0",
+        "digest": "sha256:404aa39674fcb5f3011157c761db7b57daeff6cf8af20ba3b9ca4c5b99a3b172"
+      },
+      "how": "harmony",
+      "reasons": [
+        "질의 분위기 minimal 일치",
+        "방향 재료와 분위기 공유",
+        "discover 상위",
+        "관계 점수 30",
+        "스튜디오는 backdrop=plain를 1순위로 선호한다",
+        "스튜디오는 ornament=none를 1순위로 선호한다"
+      ]
+    },
+    {
+      "kind": "motion",
+      "ref": {
+        "id": "motion:still",
+        "revision": "0.1.0",
+        "digest": "sha256:7c24559baa5bc18e02b2f7e0c7e505f6486da7814a454c1fb37efacf3a64c9f6"
+      },
+      "how": "harmony",
+      "reasons": [
+        "질의 분위기 minimal 일치",
+        "방향 재료와 분위기 공유",
+        "discover 상위",
+        "관계 점수 20",
+        "스튜디오는 motion=none를 2순위로 선호한다"
+      ]
+    },
+    {
+      "kind": "media",
+      "ref": {
+        "id": "media:fine-editorial",
+        "revision": "0.1.0",
+        "digest": "sha256:7d20486c27edbcb9f000da4f5050d624fb410a38350b529c5560ee947f2b8a6b"
+      },
+      "how": "harmony",
+      "reasons": [
+        "질의 분위기 editorial·minimal 일치",
+        "방향 재료와 분위기 공유",
+        "질의 낱말이 라벨·id·본문에 직접 일치",
+        "관계 점수 10",
+        "스튜디오는 icon=line-fine를 1순위로 선호한다"
+      ]
+    },
+    {
+      "kind": "axis-value",
+      "ref": {
+        "id": "axis-value:mode.light",
+        "revision": "0.1.0",
+        "digest": "sha256:c63ab4973f4393dcf2b2a763dcb12cb9e16665af52d38eb766e8dde05c482ce3"
+      },
+      "how": "harmony:explicit",
+      "reasons": [
+        "질의에 라이트가 명시됨"
+      ]
+    }
+  ],
+  "discoverGaps": [],
+  "plan": {
+    "planDigest": "c0d891b0570b0d1765b09f6e8a5087f4981aca87124bc6cc9e041840900afd48",
+    "applied": [
+      {
+        "ref": "style-context:studio",
+        "kind": "style-context",
+        "via": "assembleDesign",
+        "slot": "styleContext",
+        "value": "style-context:studio"
+      },
+      {
+        "ref": "palette:graphite-mono",
+        "kind": "palette",
+        "via": "assembleDesign",
+        "slot": "palette",
+        "value": "palette:graphite-mono"
+      },
+      {
+        "ref": "type-system:doc-exp-mixed-serif",
+        "kind": "type-system",
+        "via": "assembleDesign",
+        "slot": "typeSystem",
+        "value": "type-system:doc-exp-mixed-serif"
+      },
+      {
+        "ref": "surface:hairline-panel",
+        "kind": "surface",
+        "via": "assembleDesign",
+        "slot": "surface",
+        "value": "surface:hairline-panel"
+      },
+      {
+        "ref": "background:plain-canvas",
+        "kind": "background",
+        "via": "assembleDesign",
+        "slot": "background",
+        "value": "background:plain-canvas"
+      },
+      {
+        "ref": "motion:still",
+        "kind": "motion",
+        "via": "assembleDesign",
+        "slot": "motion",
+        "value": "motion:still"
+      },
+      {
+        "ref": "media:fine-editorial",
+        "kind": "media",
+        "via": "assembleDesign",
+        "slot": "media",
+        "value": "media:fine-editorial"
+      },
+      {
+        "ref": "axis-value:mode.light",
+        "kind": "axis-value",
+        "via": "assembleDesign",
+        "slot": "mode",
+        "value": "light"
+      }
+    ],
+    "unapplied": [],
+    "editSteps": [],
+    "assembleRequest": {
+      "styleContext": "style-context:studio",
+      "palette": "palette:graphite-mono",
+      "typeSystem": "type-system:doc-exp-mixed-serif",
+      "surface": "surface:hairline-panel",
+      "background": "background:plain-canvas",
+      "motion": "motion:still",
+      "media": "media:fine-editorial",
+      "mode": "light",
+      "purpose": "creative-portfolio",
+      "composition": "seeded",
+      "content": {
+        "name": "Northline",
+        "nav": [
+          {
+            "label": "작업",
+            "icon": "image",
+            "anchor": "work"
+          },
+          {
+            "label": "프로젝트 목록·크레딧",
+            "icon": "list",
+            "anchor": "index"
+          }
+        ],
+        "title": "빛과 하중이 이야기하는 건물",
+        "description": "오슬로와 서울 · 주거, 문화시설, 리노베이션 · 2011년부터",
+        "hero": {
+          "eyebrow": "건축 스튜디오",
+          "title": "북쪽 빛을 따라\n짓는 집",
+          "body": "대표 프로젝트 '호반 주택'은 북향 대지의 낮은 해를 끌어들이기 위해 지붕선을 두 번 꺾고, 거실 깊이를 6.4미터로 줄여 겨울에도 오후 세 시까지 직사광이 바닥에 닿게 했습니다. 구조는 목구조와 노출 콘크리트 슬래브를 섞어 외벽 두께를 280밀리미터로 맞췄고, 시공 중 변경된 창호 위치도 도면에 그대로 반영했습니다.",
+          "facts": [
+            {
+              "value": "23",
+              "label": "준공 프로젝트"
+            },
+            {
+              "value": "6.4m",
+              "label": "호반 주택 거실 깊이"
+            },
+            {
+              "value": "280mm",
+              "label": "외벽 두께"
+            }
+          ],
+          "action": {
+            "label": "프로젝트 문의",
+            "variant": "primary"
+          },
+          "secondaryAction": {
+            "label": "작업 보기",
+            "href": "#work"
+          }
+        },
+        "works": [
+          {
+            "title": "호반 주택",
+            "client": "개인 주거",
+            "year": "2026",
+            "kind": "주거 설계",
+            "result": "설계 이도윤",
+            "visual": "photo",
+            "mediaAlt": "호수를 향해 지붕선이 두 번 꺾인 목구조 주택의 남서측 외관",
+            "mediaCaption": "사진 자리 · 호수 쪽 남서 입면"
+          },
+          {
+            "title": "달빛 도서관",
+            "client": "성북구",
+            "year": "2025",
+            "kind": "문화시설",
+            "result": "설계 Marta Lund",
+            "visual": "photo",
+            "mediaAlt": "노출 콘크리트 열람실 천창으로 들어오는 오후 빛",
+            "mediaCaption": "사진 자리 · 열람실 천창"
+          },
+          {
+            "title": "골목 안 작업실",
+            "client": "목공 협동조합",
+            "year": "2025",
+            "kind": "리노베이션",
+            "result": "설계 이도윤",
+            "visual": "photo",
+            "mediaAlt": "벽돌 창고를 개조한 작업실 내부와 목재 작업대",
+            "mediaCaption": "사진 자리 · 작업대와 벽돌 벽"
+          },
+          {
+            "title": "피오르 별채",
+            "client": "Fjord Stay",
+            "year": "2024",
+            "kind": "숙박",
+            "result": "설계 Marta Lund",
+            "visual": "photo",
+            "mediaAlt": "경사지에 놓인 검은 목재 별채의 정면",
+            "mediaCaption": "사진 자리 · 경사지 정면"
+          },
+          {
+            "title": "연남 상가주택",
+            "client": "개인 주거",
+            "year": "2023",
+            "kind": "복합 용도",
+            "result": "설계 박서진",
+            "visual": "photo",
+            "mediaAlt": "1층 상가와 위층 주거가 겹친 입면",
+            "mediaCaption": "사진 자리 · 겹친 입면"
+          },
+          {
+            "title": "강당 증축",
+            "client": "한솔중학교",
+            "year": "2022",
+            "kind": "교육시설",
+            "result": "설계 박서진",
+            "visual": "photo",
+            "mediaAlt": "기존 교사와 증축 강당 사이의 외부 계단",
+            "mediaCaption": "사진 자리 · 외부 계단"
+          }
+        ],
+        "cta": {
+          "title": "대지를 먼저 보여 주세요",
+          "body": "주소와 예산 범위를 알려 주시면 영업일 사흘 안에 첫 답을 드립니다.",
+          "action": {
+            "label": "상담 요청",
+            "variant": "primary"
+          }
+        }
+      },
+      "pattern": "portfolio-showcase",
+      "shell": "masthead",
+      "featured": "first"
+    },
+    "compatibility": {
+      "ok": true,
+      "checkedIds": [
+        "style-context:studio",
+        "palette:graphite-mono",
+        "type-system:doc-exp-mixed-serif",
+        "surface:hairline-panel",
+        "background:plain-canvas",
+        "motion:still",
+        "media:fine-editorial"
+      ],
+      "relations": [
+        {
+          "from": "style-context:studio",
+          "type": "prefers",
+          "to": "palette:graphite-mono",
+          "reason": "스튜디오(에이전시·포트폴리오)의 1순위 팔레트: 거의 무채색인 흑연"
+        }
+      ]
+    }
+  },
+  "verification": [
+    {
+      "ref": "style-context:studio",
+      "slot": "styleContext",
+      "expected": "style-context:studio",
+      "actual": "style-context:studio",
+      "ok": true
+    },
+    {
+      "ref": "palette:graphite-mono",
+      "slot": "palette",
+      "expected": "palette:graphite-mono",
+      "actual": "palette:graphite-mono",
+      "ok": true
+    },
+    {
+      "ref": "type-system:doc-exp-mixed-serif",
+      "slot": "typeSystem",
+      "expected": "type-system:doc-exp-mixed-serif",
+      "actual": "type-system:doc-exp-mixed-serif",
+      "ok": true
+    },
+    {
+      "ref": "surface:hairline-panel",
+      "slot": "surface",
+      "expected": "surface:hairline-panel",
+      "actual": "surface:hairline-panel",
+      "ok": true
+    },
+    {
+      "ref": "background:plain-canvas",
+      "slot": "background",
+      "expected": "background:plain-canvas",
+      "actual": "background:plain-canvas",
+      "ok": true
+    },
+    {
+      "ref": "motion:still",
+      "slot": "motion",
+      "expected": "motion:still",
+      "actual": "motion:still",
+      "ok": true
+    },
+    {
+      "ref": "media:fine-editorial",
+      "slot": "media",
+      "expected": "media:fine-editorial",
+      "actual": "media:fine-editorial",
+      "ok": true
+    },
+    {
+      "ref": "axis-value:mode.light",
+      "slot": "mode",
+      "expected": "light",
+      "actual": "light",
+      "ok": true
+    }
+  ],
+  "validation": {
+    "ok": true,
+    "warnings": [],
+    "notes": [
+      "구형 palette 필드는 색에 쓰이지 않는 자리표시자입니다. 선택한 팔레트는 materials.palette(palette:graphite-mono)에 반영되어 있습니다."
+    ]
+  },
+  "quality": {
+    "profile": "product",
+    "metaCopy": 0,
+    "score": 100,
+    "grade": "pass",
+    "findings": 0,
+    "contractWarnings": []
+  },
+  "harmony": {
+    "alt": 0,
+    "intent": {
+      "query": "건축 스튜디오 에디토리얼 포트폴리오 라이트 절제된 세리프",
+      "purpose": "creative-portfolio",
+      "pattern": "portfolio-showcase",
+      "pageContext": "portfolio",
+      "moods": [
+        "editorial",
+        "minimal"
+      ],
+      "mode": "light"
+    },
+    "direction": {
+      "ref": {
+        "id": "style-context:studio",
+        "revision": "0.1.0",
+        "digest": "sha256:bc8d8eb299af3c0e1e9467787c9476baf072f0941621fa6263c2cad0d136e6e4"
+      },
+      "id": "style-context:studio",
+      "label": "스튜디오",
+      "moods": [
+        "premium",
+        "minimal"
+      ],
+      "score": 114,
+      "parts": {
+        "mood": 40,
+        "cohesion": 0,
+        "profile": 0,
+        "avoid": 0,
+        "discover": 36,
+        "lexical": 30,
+        "mode": 8
+      },
+      "reasons": [
+        "질의 분위기 minimal 일치",
+        "질의 낱말이 라벨·id·본문에 직접 일치"
+      ],
+      "basis": "moods premium·minimal"
+    },
+    "compatibility": {
+      "ok": true,
+      "checkedIds": [
+        "style-context:studio",
+        "palette:graphite-mono",
+        "type-system:doc-exp-mixed-serif",
+        "surface:hairline-panel",
+        "background:plain-canvas",
+        "motion:still",
+        "media:fine-editorial"
+      ],
+      "violations": []
+    },
+    "alternatives": [
+      {
+        "direction": "style-context:magazine",
+        "moods": [
+          "premium",
+          "editorial"
+        ],
+        "difference": "스튜디오와 다른 분위기 방향(premium·editorial)이고 질의 일치 점수는 108 대 114다."
+      },
+      {
+        "direction": "style-context:gallery",
+        "moods": [
+          "calm",
+          "minimal"
+        ],
+        "difference": "스튜디오와 다른 분위기 방향(calm·minimal)이고 질의 일치 점수는 81 대 114다."
+      },
+      {
+        "direction": "style-context:hanji",
+        "moods": [
+          "calm",
+          "editorial",
+          "trust"
+        ],
+        "difference": "스튜디오와 다른 분위기 방향(calm·editorial·trust)이고 질의 일치 점수는 75 대 114다."
+      }
+    ],
+    "notes": []
+  },
+  "contractVersion": "1.3.0",
+  "catalogVersion": "2.7.0",
+  "fileDigests": {
+    "index.html": "6f089c61a463dd37255107e60ccc004c084551d8c2a9fd3c58645f39a507d781",
+    "tokens.css": "f77e0e15e814fb7e1d5d4903c5503c8887e84f7b47ec5cb5ca3294dcd012fafd",
+    "tokens.json": "3ba9c32bf2d20d164e13aea0af8f323af840e217352a9f0f594e3f71545f57ed",
+    "blueprint.json": "13169075ca06ae1d57e6b33e077339ddec9f8473e088e02390dd480f3f2af799",
+    "compile-manifest.json": "e34780d3b049b324bd11f736c7c895cefc9a27268521f340566b62f0b7228dd6"
+  },
+  "outputDigest": "b649fcba1c66dbc5b8ced55670f2417d974060188c426e0eeff650f6e2273f92"
+}

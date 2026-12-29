@@ -1,0 +1,104 @@
+{
+  "core": {
+    "version": "2.1.0",
+    "sourceCommit": "0aa6d31f4f1aae60f39ec3360644c3da6e25abd5"
+  },
+  "candidates": [
+    {
+      "id": "meridian-risk-terminal",
+      "outputDigest": "0f6fd95d49b5c6a476f0e6ae0bc4ac1b6cf55eace05a90001620f9936be0c438",
+      "verdict": "pass",
+      "quality": "pass 100",
+      "picks": [
+        {
+          "id": "style-context:ledger",
+          "revision": "0.1.0",
+          "digest": "sha256:7e6c0307481d53b51aa717571c2cba55c77b56cc52f1e13538362a50c1a78654"
+        },
+        {
+          "id": "palette:blueprint-tech",
+          "revision": "0.1.0",
+          "digest": "sha256:36e2a5085b00a7b9b7939587108680e9cdc05ddb54d073160f13e022dd39ae4c"
+        },
+        {
+          "id": "type-system:work-insight",
+          "revision": "0.1.0",
+          "digest": "sha256:ab31f4de162708c8deb2a936d56657e550817e71b539c2685ca5b00d11dacce0"
+        },
+        {
+          "id": "surface:hairline-panel",
+          "revision": "0.1.0",
+          "digest": "sha256:2bb759bd1137023cd72c2366de162050bfd4ca94c2272ad51d9530d15fd03067"
+        },
+        {
+          "id": "background:plain-canvas",
+          "revision": "0.1.0",
+          "digest": "sha256:404aa39674fcb5f3011157c761db7b57daeff6cf8af20ba3b9ca4c5b99a3b172"
+        },
+        {
+          "id": "motion:snappy",
+          "revision": "0.1.0",
+          "digest": "sha256:58e6f62b325fcc5ad039d7264c5e22af875b8cedc589aff66dfc8db1a0e82caf"
+        },
+        {
+          "id": "media:square-tech",
+          "revision": "0.1.0",
+          "digest": "sha256:10ba344a813c99615b90c3feb6197649d43054498ed0a7250152af4ff207c7a7"
+        },
+        {
+          "id": "axis-value:mode.dark",
+          "revision": "0.1.0",
+          "digest": "sha256:d629cf7b1717d7788a0fdf3539cc991b7fff870ec6facb5374f6f5a43bad771d"
+        }
+      ]
+    },
+    {
+      "id": "northline-architecture",
+      "outputDigest": "b649fcba1c66dbc5b8ced55670f2417d974060188c426e0eeff650f6e2273f92",
+      "verdict": "pass",
+      "quality": "pass 100",
+      "picks": [
+        {
+          "id": "style-context:studio",
+          "revision": "0.1.0",
+          "digest": "sha256:bc8d8eb299af3c0e1e9467787c9476baf072f0941621fa6263c2cad0d136e6e4"
+        },
+        {
+          "id": "palette:graphite-mono",
+          "revision": "0.1.0",
+          "digest": "sha256:f37daf7e940e374fa33def646ea225b65e27c842786e0cd9dcf1d7573ebe8306"
+        },
+        {
+          "id": "type-system:doc-exp-mixed-serif",
+          "revision": "0.1.0",
+          "digest": "sha256:51c54f858bc1952a0caa3c3fe7fd4de8c2a05775c6af2bc68951ce7cde39a7b5"
+        },
+        {
+          "id": "surface:hairline-panel",
+          "revision": "0.1.0",
+          "digest": "sha256:2bb759bd1137023cd72c2366de162050bfd4ca94c2272ad51d9530d15fd03067"
+        },
+        {
+          "id": "background:plain-canvas",
+          "revision": "0.1.0",
+          "digest": "sha256:404aa39674fcb5f3011157c761db7b57daeff6cf8af20ba3b9ca4c5b99a3b172"
+        },
+        {
+          "id": "motion:still",
+          "revision": "0.1.0",
+          "digest": "sha256:7c24559baa5bc18e02b2f7e0c7e505f6486da7814a454c1fb37efacf3a64c9f6"
+        },
+        {
+          "id": "media:fine-editorial",
+          "revision": "0.1.0",
+          "digest": "sha256:7d20486c27edbcb9f000da4f5050d624fb410a38350b529c5560ee947f2b8a6b"
+        },
+        {
+          "id": "axis-value:mode.light",
+          "revision": "0.1.0",
+          "digest": "sha256:c63ab4973f4393dcf2b2a763dcb12cb9e16665af52d38eb766e8dde05c482ce3"
+        }
+      ]
+    }
+  ]
+}
