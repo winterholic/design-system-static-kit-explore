@@ -14,3 +14,4 @@ test-results/
 
 # 후보 대안의 비교용 렌더(재생성 가능, 썸네일만 커밋)
 exhibits/flagship-candidates/alternatives/*/index.html
+apps/web/next-env.d.ts
