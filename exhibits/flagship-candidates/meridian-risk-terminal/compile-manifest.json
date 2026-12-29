@@ -1,0 +1,2151 @@
+{
+  "blueprintVersion": "2.0",
+  "catalogVersion": "2.7.0",
+  "theme": "ledger",
+  "mode": "dark",
+  "pageType": "listing",
+  "axes": {
+    "shell": "sidebar",
+    "typography": "sans",
+    "density": "compact",
+    "radius": "subtle",
+    "control": "match",
+    "elevation": "outline",
+    "motion": "none",
+    "icon": "line-square",
+    "ornament": "none",
+    "backdrop": "plain",
+    "width": "full",
+    "scale": "tight",
+    "weight": "medium",
+    "footer": "minimal"
+  },
+  "contrast": [
+    {
+      "mode": "dark",
+      "name": "text/canvas",
+      "ratio": 14.3594,
+      "minimum": 7
+    },
+    {
+      "mode": "dark",
+      "name": "text/surface",
+      "ratio": 14.3594,
+      "minimum": 7
+    },
+    {
+      "mode": "dark",
+      "name": "text/soft",
+      "ratio": 13.1217,
+      "minimum": 7
+    },
+    {
+      "mode": "dark",
+      "name": "text/cardHover",
+      "ratio": 13.1217,
+      "minimum": 7
+    },
+    {
+      "mode": "dark",
+      "name": "text/cardActive",
+      "ratio": 10.6033,
+      "minimum": 7
+    },
+    {
+      "mode": "dark",
+      "name": "muted/canvas",
+      "ratio": 6.4367,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "muted/surface",
+      "ratio": 6.4367,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "muted/soft",
+      "ratio": 5.8819,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "muted/cardHover",
+      "ratio": 5.8819,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "muted/cardActive",
+      "ratio": 4.753,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "rule/surface",
+      "ratio": 4.3359,
+      "minimum": 3
+    },
+    {
+      "mode": "dark",
+      "name": "action/canvas",
+      "ratio": 4.96,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "action/surface",
+      "ratio": 4.96,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "onAction/action",
+      "ratio": 4.96,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "link/canvas",
+      "ratio": 7.0421,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "link/surface",
+      "ratio": 7.0421,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "link/soft",
+      "ratio": 6.4351,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "link/cardHover",
+      "ratio": 6.4351,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "link/cardActive",
+      "ratio": 5.2001,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "focus/canvas",
+      "ratio": 7.0421,
+      "minimum": 3
+    },
+    {
+      "mode": "dark",
+      "name": "focus/surface",
+      "ratio": 7.0421,
+      "minimum": 3
+    },
+    {
+      "mode": "dark",
+      "name": "accent/surface",
+      "ratio": 6.816,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "accent/soft",
+      "ratio": 6.2285,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "onAccent/accent",
+      "ratio": 6.816,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "success/surface",
+      "ratio": 9.4812,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "success/soft",
+      "ratio": 8.6639,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "warning/surface",
+      "ratio": 9.7434,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "warning/soft",
+      "ratio": 8.9036,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "danger/surface",
+      "ratio": 8.515,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "danger/dangerSoft",
+      "ratio": 7.9627,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "info/surface",
+      "ratio": 9.2501,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "info/soft",
+      "ratio": 8.4528,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "disabledFg/disabledBg",
+      "ratio": 3.9622,
+      "minimum": 3
+    },
+    {
+      "mode": "dark",
+      "name": "onActionHover/actionHover",
+      "ratio": 5.6172,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "onActionActive/actionActive",
+      "ratio": 6.118,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "onAccentHover/accentHover",
+      "ratio": 7.4282,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "onAccentActive/accentActive",
+      "ratio": 7.8956,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "text/tableHead",
+      "ratio": 14.3594,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "text/tableHover",
+      "ratio": 13.1217,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "text/tableSelected",
+      "ratio": 10.6033,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "accentInk/accentSoft",
+      "ratio": 6.2285,
+      "minimum": 4.5
+    },
+    {
+      "mode": "dark",
+      "name": "controlBorder/surface",
+      "ratio": 4.3359,
+      "minimum": 3
+    },
+    {
+      "mode": "dark",
+      "name": "controlHoverBorder/surface",
+      "ratio": 4.96,
+      "minimum": 3
+    },
+    {
+      "mode": "dark",
+      "name": "focus/tableHead",
+      "ratio": 7.0421,
+      "minimum": 3
+    },
+    {
+      "mode": "dark",
+      "name": "focus/tableHover",
+      "ratio": 6.4351,
+      "minimum": 3
+    },
+    {
+      "mode": "dark",
+      "name": "focus/tableSelected",
+      "ratio": 5.2001,
+      "minimum": 3
+    },
+    {
+      "mode": "dark",
+      "name": "chart1/surface",
+      "ratio": 4.96,
+      "minimum": 3
+    },
+    {
+      "mode": "dark",
+      "name": "chart2/surface",
+      "ratio": 9.444,
+      "minimum": 3
+    },
+    {
+      "mode": "dark",
+      "name": "chart3/surface",
+      "ratio": 4.7664,
+      "minimum": 3
+    },
+    {
+      "mode": "dark",
+      "name": "chart4/surface",
+      "ratio": 5.0711,
+      "minimum": 3
+    },
+    {
+      "mode": "dark",
+      "name": "chart5/surface",
+      "ratio": 9.9716,
+      "minimum": 3
+    },
+    {
+      "mode": "dark",
+      "name": "chart6/surface",
+      "ratio": 3.1061,
+      "minimum": 3
+    },
+    {
+      "mode": "dark",
+      "name": "chart-categorical/pairwise ΔE76",
+      "ratio": 41.3853,
+      "minimum": 18
+    },
+    {
+      "mode": "dark",
+      "name": "chart-sequential-high/surface",
+      "ratio": 9.669,
+      "minimum": 3
+    },
+    {
+      "mode": "dark",
+      "name": "chart-sequential-step/adjacent ΔE76",
+      "ratio": 8.1963,
+      "minimum": 6
+    },
+    {
+      "mode": "dark",
+      "name": "chart-diverging/two hues ≥60° apart",
+      "ratio": 156.4511,
+      "minimum": 60
+    },
+    {
+      "mode": "dark",
+      "name": "chart-diverging-end/surface",
+      "ratio": 5.828,
+      "minimum": 3
+    },
+    {
+      "mode": "dark",
+      "name": "chart-diverging-end/surface",
+      "ratio": 6.6189,
+      "minimum": 3
+    },
+    {
+      "mode": "dark",
+      "name": "chart-diverging-mid/surface ΔE76",
+      "ratio": 11.4734,
+      "minimum": 6
+    },
+    {
+      "mode": "dark",
+      "name": "chart-diverging-step/adjacent ΔE76",
+      "ratio": 9.7987,
+      "minimum": 6
+    }
+  ],
+  "platform": {
+    "contract": "0.9.0",
+    "materials": {
+      "palette": "palette:blueprint-tech",
+      "subtokenSet": "subtoken-set:data-dense",
+      "typeSystem": "type-system:work-insight",
+      "styleContext": "style-context:ledger",
+      "families": {
+        "base-component:card-surface": "family:dense-enterprise",
+        "base-component:data-table": "family:dense-enterprise"
+      },
+      "purposes": [
+        {
+          "id": "purpose:card.kpi",
+          "visual": "family:dense-enterprise",
+          "content": {
+            "label": "평가금액",
+            "value": "6.8억",
+            "unit": "원",
+            "caption": "가정 환율 · 30종목"
+          }
+        },
+        {
+          "id": "purpose:card.kpi",
+          "visual": "family:dense-enterprise",
+          "content": {
+            "label": "평가손익",
+            "value": "+0.77%",
+            "delta": "+0.1억",
+            "deltaDirection": "up",
+            "deltaSentiment": "good",
+            "caption": "평균단가 대비"
+          }
+        },
+        {
+          "id": "purpose:card.kpi",
+          "visual": "family:dense-enterprise",
+          "content": {
+            "label": "KRW 노출",
+            "value": "25.1%",
+            "caption": "통화 6개 중 가장 큰 비중"
+          }
+        },
+        {
+          "id": "purpose:card.kpi",
+          "visual": "family:dense-enterprise",
+          "content": {
+            "label": "손실 종목",
+            "value": "12/30",
+            "deltaSentiment": "bad",
+            "caption": "−8% 이하 7개"
+          }
+        },
+        {
+          "id": "purpose:table.business",
+          "visual": "family:quiet",
+          "variant": {
+            "toolbar": "none"
+          },
+          "props": {
+            "sortable": true,
+            "selectable": true
+          },
+          "content": {
+            "title": "종목 포지션",
+            "columns": [
+              {
+                "id": "symbol",
+                "label": "종목"
+              },
+              {
+                "id": "name",
+                "label": "이름"
+              },
+              {
+                "id": "price",
+                "label": "현재가"
+              },
+              {
+                "id": "qty",
+                "label": "수량"
+              },
+              {
+                "id": "value",
+                "label": "평가금액(₩)"
+              },
+              {
+                "id": "pl",
+                "label": "손익(P/L)"
+              },
+              {
+                "id": "updated",
+                "label": "갱신 시각"
+              },
+              {
+                "id": "ccy",
+                "label": "통화"
+              }
+            ],
+            "rows": [
+              {
+                "symbol": "★ HBT",
+                "name": "한빛테크",
+                "price": "₩84,200",
+                "qty": "310",
+                "value": "₩26,102,000",
+                "pl": "+5.78%",
+                "updated": "2026-12-29 09:41",
+                "ccy": "KRW"
+              },
+              {
+                "symbol": "★ DHE",
+                "name": "동해에너지",
+                "price": "₩31,850",
+                "qty": "1,200",
+                "value": "₩38,220,000",
+                "pl": "−12.50%",
+                "updated": "2026-12-29 09:41",
+                "ccy": "KRW"
+              },
+              {
+                "symbol": "★ SRM",
+                "name": "새롬반도체",
+                "price": "₩152,300",
+                "qty": "140",
+                "value": "₩21,322,000",
+                "pl": "+16.26%",
+                "updated": "2026-12-29 09:41",
+                "ccy": "KRW"
+              },
+              {
+                "symbol": "BGL",
+                "name": "북극물류",
+                "price": "₩12,480",
+                "qty": "2,600",
+                "value": "₩32,448,000",
+                "pl": "−3.63%",
+                "updated": "2026-12-29 09:40",
+                "ccy": "KRW"
+              },
+              {
+                "symbol": "MRH",
+                "name": "미래헬스",
+                "price": "₩47,100",
+                "qty": "420",
+                "value": "₩19,782,000",
+                "pl": "+12.68%",
+                "updated": "2026-12-29 09:41",
+                "ccy": "KRW"
+              },
+              {
+                "symbol": "★ NLR",
+                "name": "Norland Robotics",
+                "price": "$184.35",
+                "qty": "95",
+                "value": "₩24,168,285",
+                "pl": "+13.73%",
+                "updated": "2026-12-29 23:12",
+                "ccy": "USD"
+              },
+              {
+                "symbol": "QTX",
+                "name": "Quartzline Systems",
+                "price": "$71.80",
+                "qty": "210",
+                "value": "₩20,807,640",
+                "pl": "−8.24%",
+                "updated": "2026-12-29 23:12",
+                "ccy": "USD"
+              },
+              {
+                "symbol": "★ HVN",
+                "name": "Harven Biologics",
+                "price": "$36.42",
+                "qty": "380",
+                "value": "₩19,098,648",
+                "pl": "−13.08%",
+                "updated": "2026-12-29 23:11",
+                "ccy": "USD"
+              },
+              {
+                "symbol": "ALC",
+                "name": "Alcove Cloud",
+                "price": "$312.60",
+                "qty": "44",
+                "value": "₩18,981,072",
+                "pl": "+22.40%",
+                "updated": "2026-12-29 23:12",
+                "ccy": "USD"
+              },
+              {
+                "symbol": "PWR",
+                "name": "Pierwater Utilities",
+                "price": "$58.15",
+                "qty": "260",
+                "value": "₩20,864,220",
+                "pl": "+1.48%",
+                "updated": "2026-12-29 23:12",
+                "ccy": "USD"
+              },
+              {
+                "symbol": "SKY",
+                "name": "Skyfold Aerospace",
+                "price": "$128.90",
+                "qty": "85",
+                "value": "₩15,119,970",
+                "pl": "−7.73%",
+                "updated": "2026-12-29 23:10",
+                "ccy": "USD"
+              },
+              {
+                "symbol": "★ KMS",
+                "name": "Kamosu Precision",
+                "price": "¥5,420",
+                "qty": "700",
+                "value": "₩34,904,800",
+                "pl": "+8.84%",
+                "updated": "2026-12-29 15:00",
+                "ccy": "JPY"
+              },
+              {
+                "symbol": "TOU",
+                "name": "東雲化学",
+                "price": "¥2,874",
+                "qty": "1,100",
+                "value": "₩29,084,880",
+                "pl": "−7.44%",
+                "updated": "2026-12-29 15:00",
+                "ccy": "JPY"
+              },
+              {
+                "symbol": "NSK",
+                "name": "Nishikaze Foods",
+                "price": "¥1,936",
+                "qty": "1,600",
+                "value": "₩28,497,920",
+                "pl": "+7.44%",
+                "updated": "2026-12-29 15:00",
+                "ccy": "JPY"
+              },
+              {
+                "symbol": "YMT",
+                "name": "Yamatsuki Rail",
+                "price": "¥8,830",
+                "qty": "240",
+                "value": "₩19,496,640",
+                "pl": "+4.99%",
+                "updated": "2026-12-29 15:00",
+                "ccy": "JPY"
+              },
+              {
+                "symbol": "★ ARD",
+                "name": "Ardelle Luxe",
+                "price": "€612.40",
+                "qty": "22",
+                "value": "₩20,074,472",
+                "pl": "+11.57%",
+                "updated": "2026-12-29 17:35",
+                "ccy": "EUR"
+              },
+              {
+                "symbol": "VND",
+                "name": "Vandermeer Optics",
+                "price": "€285.15",
+                "qty": "48",
+                "value": "₩20,393,928",
+                "pl": "−5.45%",
+                "updated": "2026-12-29 17:35",
+                "ccy": "EUR"
+              },
+              {
+                "symbol": "BRK",
+                "name": "Brekke Marine",
+                "price": "€43.78",
+                "qty": "330",
+                "value": "₩21,526,626",
+                "pl": "+6.26%",
+                "updated": "2026-12-29 17:35",
+                "ccy": "EUR"
+              },
+              {
+                "symbol": "SOL",
+                "name": "Solaire Grid",
+                "price": "€19.64",
+                "qty": "900",
+                "value": "₩26,337,240",
+                "pl": "−13.86%",
+                "updated": "2026-12-29 17:35",
+                "ccy": "EUR"
+              },
+              {
+                "symbol": "WLD",
+                "name": "Wildmoor Brewing",
+                "price": "£31.20",
+                "qty": "420",
+                "value": "₩22,800,960",
+                "pl": "+8.90%",
+                "updated": "2026-12-29 16:30",
+                "ccy": "GBP"
+              },
+              {
+                "symbol": "CRN",
+                "name": "Cranmoor Insurance",
+                "price": "£14.92",
+                "qty": "1,300",
+                "value": "₩33,749,040",
+                "pl": "+5.82%",
+                "updated": "2026-12-29 16:30",
+                "ccy": "GBP"
+              },
+              {
+                "symbol": "★ TRQ",
+                "name": "Torquay Mining",
+                "price": "£8.46",
+                "qty": "2,100",
+                "value": "₩30,912,840",
+                "pl": "−13.14%",
+                "updated": "2026-12-29 16:30",
+                "ccy": "GBP"
+              },
+              {
+                "symbol": "HLX",
+                "name": "Helixon Pharma",
+                "price": "£105.80",
+                "qty": "70",
+                "value": "₩12,886,440",
+                "pl": "−10.57%",
+                "updated": "2026-12-29 16:30",
+                "ccy": "GBP"
+              },
+              {
+                "symbol": "LNG",
+                "name": "龍港貿易",
+                "price": "HK$58.70",
+                "qty": "900",
+                "value": "₩9,350,910",
+                "pl": "+12.24%",
+                "updated": "2026-12-29 16:08",
+                "ccy": "HKD"
+              },
+              {
+                "symbol": "JDE",
+                "name": "Jadeport Holdings",
+                "price": "HK$23.15",
+                "qty": "2,400",
+                "value": "₩9,834,120",
+                "pl": "−6.65%",
+                "updated": "2026-12-29 16:08",
+                "ccy": "HKD"
+              },
+              {
+                "symbol": "★ SWT",
+                "name": "Seawatch Logistics",
+                "price": "HK$142.40",
+                "qty": "310",
+                "value": "₩7,813,488",
+                "pl": "+6.35%",
+                "updated": "2026-12-29 16:08",
+                "ccy": "HKD"
+              },
+              {
+                "symbol": "CPL",
+                "name": "Capella Mobility",
+                "price": "$22.90",
+                "qty": "650",
+                "value": "₩20,541,300",
+                "pl": "+18.35%",
+                "updated": "2026-12-29 23:12",
+                "ccy": "USD"
+              },
+              {
+                "symbol": "ORB",
+                "name": "Orbitel Networks",
+                "price": "$94.55",
+                "qty": "180",
+                "value": "₩23,486,220",
+                "pl": "−9.26%",
+                "updated": "2026-12-29 23:09",
+                "ccy": "USD"
+              },
+              {
+                "symbol": "GRV",
+                "name": "그로브푸드",
+                "price": "₩18,640",
+                "qty": "1,800",
+                "value": "₩33,552,000",
+                "pl": "+9.01%",
+                "updated": "2026-12-29 09:40",
+                "ccy": "KRW"
+              },
+              {
+                "symbol": "STN",
+                "name": "Stonebridge Capital",
+                "price": "£64.35",
+                "qty": "190",
+                "value": "₩21,274,110",
+                "pl": "+6.89%",
+                "updated": "2026-12-29 16:30",
+                "ccy": "GBP"
+              }
+            ],
+            "rowDetails": [
+              {
+                "title": "한빛테크 (HBT)",
+                "body": "평균단가 ₩79,600 대비 현재가 ₩84,200로 +5.78%, 평가손익 +₩1,426,000입니다."
+              },
+              {
+                "title": "동해에너지 (DHE)",
+                "body": "평균단가 ₩36,400 대비 현재가 ₩31,850로 −12.50%, 평가손익 −₩5,460,000입니다."
+              },
+              {
+                "title": "새롬반도체 (SRM)",
+                "body": "평균단가 ₩131,000 대비 현재가 ₩152,300로 +16.26%, 평가손익 +₩2,982,000입니다."
+              },
+              {
+                "title": "북극물류 (BGL)",
+                "body": "평균단가 ₩12,950 대비 현재가 ₩12,480로 −3.63%, 평가손익 −₩1,222,000입니다."
+              },
+              {
+                "title": "미래헬스 (MRH)",
+                "body": "평균단가 ₩41,800 대비 현재가 ₩47,100로 +12.68%, 평가손익 +₩2,226,000입니다."
+              },
+              {
+                "title": "Norland Robotics (NLR)",
+                "body": "평균단가 $162.10 대비 현재가 $184.35로 +13.73%, 평가손익 +₩2,916,975입니다."
+              },
+              {
+                "title": "Quartzline Systems (QTX)",
+                "body": "평균단가 $78.25 대비 현재가 $71.80로 −8.24%, 평가손익 −₩1,869,210입니다."
+              },
+              {
+                "title": "Harven Biologics (HVN)",
+                "body": "평균단가 $41.90 대비 현재가 $36.42로 −13.08%, 평가손익 −₩2,873,712입니다."
+              },
+              {
+                "title": "Alcove Cloud (ALC)",
+                "body": "평균단가 $255.40 대비 현재가 $312.60로 +22.40%, 평가손익 +₩3,473,184입니다."
+              },
+              {
+                "title": "Pierwater Utilities (PWR)",
+                "body": "평균단가 $57.30 대비 현재가 $58.15로 +1.48%, 평가손익 +₩304,980입니다."
+              },
+              {
+                "title": "Skyfold Aerospace (SKY)",
+                "body": "평균단가 $139.70 대비 현재가 $128.90로 −7.73%, 평가손익 −₩1,266,840입니다."
+              },
+              {
+                "title": "Kamosu Precision (KMS)",
+                "body": "평균단가 ¥4,980 대비 현재가 ¥5,420로 +8.84%, 평가손익 +₩2,833,600입니다."
+              },
+              {
+                "title": "東雲化学 (TOU)",
+                "body": "평균단가 ¥3,105 대비 현재가 ¥2,874로 −7.44%, 평가손익 −₩2,337,720입니다."
+              },
+              {
+                "title": "Nishikaze Foods (NSK)",
+                "body": "평균단가 ¥1,802 대비 현재가 ¥1,936로 +7.44%, 평가손익 +₩1,972,480입니다."
+              },
+              {
+                "title": "Yamatsuki Rail (YMT)",
+                "body": "평균단가 ¥8,410 대비 현재가 ¥8,830로 +4.99%, 평가손익 +₩927,360입니다."
+              },
+              {
+                "title": "Ardelle Luxe (ARD)",
+                "body": "평균단가 €548.90 대비 현재가 €612.40로 +11.57%, 평가손익 +₩2,081,530입니다."
+              },
+              {
+                "title": "Vandermeer Optics (VND)",
+                "body": "평균단가 €301.60 대비 현재가 €285.15로 −5.45%, 평가손익 −₩1,176,504입니다."
+              },
+              {
+                "title": "Brekke Marine (BRK)",
+                "body": "평균단가 €41.20 대비 현재가 €43.78로 +6.26%, 평가손익 +₩1,268,586입니다."
+              },
+              {
+                "title": "Solaire Grid (SOL)",
+                "body": "평균단가 €22.80 대비 현재가 €19.64로 −13.86%, 평가손익 −₩4,237,560입니다."
+              },
+              {
+                "title": "Wildmoor Brewing (WLD)",
+                "body": "평균단가 £28.65 대비 현재가 £31.20로 +8.90%, 평가손익 +₩1,863,540입니다."
+              },
+              {
+                "title": "Cranmoor Insurance (CRN)",
+                "body": "평균단가 £14.10 대비 현재가 £14.92로 +5.82%, 평가손익 +₩1,854,840입니다."
+              },
+              {
+                "title": "Torquay Mining (TRQ)",
+                "body": "평균단가 £9.74 대비 현재가 £8.46로 −13.14%, 평가손익 −₩4,677,120입니다."
+              },
+              {
+                "title": "Helixon Pharma (HLX)",
+                "body": "평균단가 £118.30 대비 현재가 £105.80로 −10.57%, 평가손익 −₩1,522,500입니다."
+              },
+              {
+                "title": "龍港貿易 (LNG)",
+                "body": "평균단가 HK$52.30 대비 현재가 HK$58.70로 +12.24%, 평가손익 +₩1,019,520입니다."
+              },
+              {
+                "title": "Jadeport Holdings (JDE)",
+                "body": "평균단가 HK$24.80 대비 현재가 HK$23.15로 −6.65%, 평가손익 −₩700,920입니다."
+              },
+              {
+                "title": "Seawatch Logistics (SWT)",
+                "body": "평균단가 HK$133.90 대비 현재가 HK$142.40로 +6.35%, 평가손익 +₩466,395입니다."
+              },
+              {
+                "title": "Capella Mobility (CPL)",
+                "body": "평균단가 $19.35 대비 현재가 $22.90로 +18.35%, 평가손익 +₩3,184,350입니다."
+              },
+              {
+                "title": "Orbitel Networks (ORB)",
+                "body": "평균단가 $104.20 대비 현재가 $94.55로 −9.26%, 평가손익 −₩2,397,060입니다."
+              },
+              {
+                "title": "그로브푸드 (GRV)",
+                "body": "평균단가 ₩17,100 대비 현재가 ₩18,640로 +9.01%, 평가손익 +₩2,772,000입니다."
+              },
+              {
+                "title": "Stonebridge Capital (STN)",
+                "body": "평균단가 £60.20 대비 현재가 £64.35로 +6.89%, 평가손익 +₩1,371,990입니다."
+              }
+            ]
+          }
+        }
+      ],
+      "surface": "surface:hairline-panel",
+      "motion": "motion:snappy",
+      "background": "background:plain-canvas",
+      "media": "media:square-tech"
+    },
+    "selection": {
+      "styleContext": "style-context:ledger",
+      "palette": "palette:blueprint-tech",
+      "subtokenSet": "subtoken-set:data-dense",
+      "typeSystem": "type-system:work-insight",
+      "families": {
+        "base-component:card-surface": "family:dense-enterprise",
+        "base-component:data-table": "family:dense-enterprise",
+        "purpose:card.kpi": "family:dense-enterprise",
+        "purpose:table.business": "family:quiet"
+      }
+    },
+    "styleMaterials": {
+      "surface": "surface:hairline-panel",
+      "motion": "motion:snappy",
+      "background": "background:plain-canvas",
+      "media": "media:square-tech",
+      "spacing": "spacing:compact",
+      "states": []
+    },
+    "contrast": {
+      "components": [
+        {
+          "base": "purpose:card.kpi",
+          "family": "family:dense-enterprise",
+          "pairs": [
+            {
+              "fg": "--kit-muted",
+              "bg": "--kit-surface",
+              "minimum": 4.5,
+              "use": "KPI label",
+              "ratio": 6.4367,
+              "ok": true
+            },
+            {
+              "fg": "--kit-muted",
+              "bg": "--kit-card-hover",
+              "minimum": 4.5,
+              "use": "KPI label on filled",
+              "ratio": 5.8819,
+              "ok": true
+            },
+            {
+              "fg": "--kit-text",
+              "bg": "--kit-surface",
+              "minimum": 7,
+              "use": "KPI value",
+              "ratio": 14.3594,
+              "ok": true
+            },
+            {
+              "fg": "--kit-text",
+              "bg": "--kit-card-hover",
+              "minimum": 7,
+              "use": "KPI value on filled",
+              "ratio": 13.1217,
+              "ok": true
+            },
+            {
+              "fg": "--kit-link",
+              "bg": "--kit-surface",
+              "minimum": 4.5,
+              "use": "KPI sparkline",
+              "ratio": 7.0421,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "base": "purpose:card.kpi",
+          "family": "family:dense-enterprise",
+          "pairs": [
+            {
+              "fg": "--kit-muted",
+              "bg": "--kit-surface",
+              "minimum": 4.5,
+              "use": "KPI label",
+              "ratio": 6.4367,
+              "ok": true
+            },
+            {
+              "fg": "--kit-muted",
+              "bg": "--kit-card-hover",
+              "minimum": 4.5,
+              "use": "KPI label on filled",
+              "ratio": 5.8819,
+              "ok": true
+            },
+            {
+              "fg": "--kit-text",
+              "bg": "--kit-surface",
+              "minimum": 7,
+              "use": "KPI value",
+              "ratio": 14.3594,
+              "ok": true
+            },
+            {
+              "fg": "--kit-text",
+              "bg": "--kit-card-hover",
+              "minimum": 7,
+              "use": "KPI value on filled",
+              "ratio": 13.1217,
+              "ok": true
+            },
+            {
+              "fg": "--kit-link",
+              "bg": "--kit-surface",
+              "minimum": 4.5,
+              "use": "KPI sparkline",
+              "ratio": 7.0421,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "base": "purpose:card.kpi",
+          "family": "family:dense-enterprise",
+          "pairs": [
+            {
+              "fg": "--kit-muted",
+              "bg": "--kit-surface",
+              "minimum": 4.5,
+              "use": "KPI label",
+              "ratio": 6.4367,
+              "ok": true
+            },
+            {
+              "fg": "--kit-muted",
+              "bg": "--kit-card-hover",
+              "minimum": 4.5,
+              "use": "KPI label on filled",
+              "ratio": 5.8819,
+              "ok": true
+            },
+            {
+              "fg": "--kit-text",
+              "bg": "--kit-surface",
+              "minimum": 7,
+              "use": "KPI value",
+              "ratio": 14.3594,
+              "ok": true
+            },
+            {
+              "fg": "--kit-text",
+              "bg": "--kit-card-hover",
+              "minimum": 7,
+              "use": "KPI value on filled",
+              "ratio": 13.1217,
+              "ok": true
+            },
+            {
+              "fg": "--kit-link",
+              "bg": "--kit-surface",
+              "minimum": 4.5,
+              "use": "KPI sparkline",
+              "ratio": 7.0421,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "base": "purpose:card.kpi",
+          "family": "family:dense-enterprise",
+          "pairs": [
+            {
+              "fg": "--kit-muted",
+              "bg": "--kit-surface",
+              "minimum": 4.5,
+              "use": "KPI label",
+              "ratio": 6.4367,
+              "ok": true
+            },
+            {
+              "fg": "--kit-muted",
+              "bg": "--kit-card-hover",
+              "minimum": 4.5,
+              "use": "KPI label on filled",
+              "ratio": 5.8819,
+              "ok": true
+            },
+            {
+              "fg": "--kit-text",
+              "bg": "--kit-surface",
+              "minimum": 7,
+              "use": "KPI value",
+              "ratio": 14.3594,
+              "ok": true
+            },
+            {
+              "fg": "--kit-text",
+              "bg": "--kit-card-hover",
+              "minimum": 7,
+              "use": "KPI value on filled",
+              "ratio": 13.1217,
+              "ok": true
+            },
+            {
+              "fg": "--kit-link",
+              "bg": "--kit-surface",
+              "minimum": 4.5,
+              "use": "KPI sparkline",
+              "ratio": 7.0421,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "base": "purpose:table.business",
+          "family": "family:quiet",
+          "pairs": [
+            {
+              "fg": "--kit-text",
+              "bg": "--kit-surface",
+              "minimum": 7,
+              "use": "table title",
+              "ratio": 14.3594,
+              "ok": true
+            },
+            {
+              "fg": "--kit-text",
+              "bg": "--kit-card-hover",
+              "minimum": 7,
+              "use": "table title on filled",
+              "ratio": 13.1217,
+              "ok": true
+            },
+            {
+              "fg": "--kit-text",
+              "bg": "--kit-canvas",
+              "minimum": 7,
+              "use": "table title on canvas",
+              "ratio": 14.3594,
+              "ok": true
+            },
+            {
+              "fg": "--kit-muted",
+              "bg": "--kit-surface",
+              "minimum": 4.5,
+              "use": "header·note",
+              "ratio": 6.4367,
+              "ok": true
+            },
+            {
+              "fg": "--kit-muted",
+              "bg": "--kit-card-hover",
+              "minimum": 4.5,
+              "use": "header·note on filled",
+              "ratio": 5.8819,
+              "ok": true
+            },
+            {
+              "fg": "--kit-muted",
+              "bg": "--kit-canvas",
+              "minimum": 4.5,
+              "use": "header·note on canvas",
+              "ratio": 6.4367,
+              "ok": true
+            },
+            {
+              "fg": "--kit-danger",
+              "bg": "--kit-canvas",
+              "minimum": 4.5,
+              "use": "error state on canvas",
+              "ratio": 8.515,
+              "ok": true
+            },
+            {
+              "fg": "--kit-success",
+              "bg": "--kit-surface",
+              "minimum": 3,
+              "use": "status icon success",
+              "ratio": 9.4812,
+              "ok": true
+            },
+            {
+              "fg": "--kit-warning",
+              "bg": "--kit-surface",
+              "minimum": 3,
+              "use": "status icon warning",
+              "ratio": 9.7434,
+              "ok": true
+            },
+            {
+              "fg": "--kit-danger",
+              "bg": "--kit-surface",
+              "minimum": 3,
+              "use": "status icon danger",
+              "ratio": 8.515,
+              "ok": true
+            },
+            {
+              "fg": "--kit-info",
+              "bg": "--kit-surface",
+              "minimum": 3,
+              "use": "status icon info",
+              "ratio": 9.2501,
+              "ok": true
+            },
+            {
+              "fg": "--kit-muted",
+              "bg": "--kit-surface",
+              "minimum": 3,
+              "use": "status icon neutral",
+              "ratio": 6.4367,
+              "ok": true
+            },
+            {
+              "fg": "--kit-text",
+              "bg": "--kit-surface",
+              "minimum": 7,
+              "use": "status chip text",
+              "ratio": 14.3594,
+              "ok": true
+            },
+            {
+              "fg": "--kit-text",
+              "bg": "--kit-soft",
+              "minimum": 4.5,
+              "use": "selected row",
+              "ratio": 13.1217,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "base": "base-component:card-surface",
+          "family": null,
+          "pairs": [
+            {
+              "fg": "--kit-text",
+              "bg": "--kit-surface",
+              "minimum": 7,
+              "use": "title",
+              "ratio": 14.3594,
+              "ok": true
+            },
+            {
+              "fg": "--kit-muted",
+              "bg": "--kit-surface",
+              "minimum": 4.5,
+              "use": "body",
+              "ratio": 6.4367,
+              "ok": true
+            },
+            {
+              "fg": "--kit-muted",
+              "bg": "--kit-card-hover",
+              "minimum": 4.5,
+              "use": "body hover",
+              "ratio": 5.8819,
+              "ok": true
+            },
+            {
+              "fg": "--kit-muted",
+              "bg": "--kit-card-active",
+              "minimum": 4.5,
+              "use": "body active/filled",
+              "ratio": 4.753,
+              "ok": true
+            },
+            {
+              "fg": "--kit-danger",
+              "bg": "--kit-danger-soft",
+              "minimum": 4.5,
+              "use": "error message",
+              "ratio": 7.9627,
+              "ok": true
+            },
+            {
+              "fg": "--kit-link",
+              "bg": "--kit-surface",
+              "minimum": 4.5,
+              "use": "link title",
+              "ratio": 7.0421,
+              "ok": true
+            },
+            {
+              "fg": "--kit-action",
+              "bg": "--kit-surface",
+              "minimum": 3,
+              "use": "selected ring",
+              "ratio": 4.96,
+              "ok": true
+            },
+            {
+              "fg": "--kit-focus",
+              "bg": "--kit-surface",
+              "minimum": 3,
+              "use": "focus ring",
+              "ratio": 7.0421,
+              "ok": true
+            },
+            {
+              "fg": "--kit-control-disabled-fg",
+              "bg": "--kit-control-disabled-bg",
+              "minimum": 3,
+              "use": "disabled",
+              "ratio": 3.9622,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "base": "base-component:data-table",
+          "family": null,
+          "pairs": [
+            {
+              "fg": "--kit-text",
+              "bg": "--kit-surface",
+              "minimum": 4.5,
+              "use": "cell text",
+              "ratio": 14.3594,
+              "ok": true
+            },
+            {
+              "fg": "--kit-muted",
+              "bg": "--kit-surface",
+              "minimum": 4.5,
+              "use": "header",
+              "ratio": 6.4367,
+              "ok": true
+            },
+            {
+              "fg": "--kit-text",
+              "bg": "--kit-soft",
+              "minimum": 4.5,
+              "use": "row hover·selected",
+              "ratio": 13.1217,
+              "ok": true
+            },
+            {
+              "fg": "--kit-muted",
+              "bg": "--kit-soft",
+              "minimum": 4.5,
+              "use": "header on hover",
+              "ratio": 5.8819,
+              "ok": true
+            },
+            {
+              "fg": "--kit-danger",
+              "bg": "--kit-surface",
+              "minimum": 4.5,
+              "use": "error state",
+              "ratio": 8.515,
+              "ok": true
+            },
+            {
+              "fg": "--kit-focus",
+              "bg": "--kit-surface",
+              "minimum": 3,
+              "use": "focus ring",
+              "ratio": 7.0421,
+              "ok": true
+            }
+          ]
+        }
+      ],
+      "derived": [
+        {
+          "fg": "accentInk",
+          "bg": "accentSoft",
+          "minimum": 4.5,
+          "ratio": 6.2285,
+          "ok": true
+        },
+        {
+          "fg": "onActionHover",
+          "bg": "actionHover",
+          "minimum": 4.5,
+          "ratio": 5.6172,
+          "ok": true
+        },
+        {
+          "fg": "text",
+          "bg": "table-head",
+          "minimum": 7,
+          "ratio": 14.3594,
+          "ok": true
+        },
+        {
+          "fg": "text",
+          "bg": "table-hover",
+          "minimum": 7,
+          "ratio": 13.1217,
+          "ok": true
+        },
+        {
+          "fg": "text",
+          "bg": "table-selected",
+          "minimum": 7,
+          "ratio": 10.6033,
+          "ok": true
+        },
+        {
+          "fg": "control-fg",
+          "bg": "control-bg",
+          "minimum": 7,
+          "ratio": 14.3594,
+          "ok": true
+        }
+      ],
+      "styleMaterials": [
+        {
+          "material": "surface:hairline-panel",
+          "fg": "text",
+          "bg": "surface",
+          "minimum": 4.5,
+          "ratio": 14.3594,
+          "ok": true
+        },
+        {
+          "material": "surface:hairline-panel",
+          "fg": "muted",
+          "bg": "surface",
+          "minimum": 4.5,
+          "ratio": 6.4367,
+          "ok": true
+        },
+        {
+          "material": "background:plain-canvas",
+          "fg": "text",
+          "bg": "canvas",
+          "minimum": 7,
+          "ratio": 14.3594,
+          "ok": true
+        },
+        {
+          "material": "background:plain-canvas",
+          "fg": "muted",
+          "bg": "canvas",
+          "minimum": 4.5,
+          "ratio": 6.4367,
+          "ok": true
+        },
+        {
+          "material": "media:square-tech",
+          "fg": "link",
+          "bg": "soft",
+          "minimum": 3,
+          "ratio": 6.4351,
+          "ok": true
+        },
+        {
+          "material": "media:square-tech",
+          "fg": "text",
+          "bg": "canvas",
+          "minimum": 7,
+          "ratio": 14.3594,
+          "ok": true
+        }
+      ]
+    },
+    "derivedTokens": [],
+    "reuses": [
+      "axis-value:density.compact",
+      "axis:backdrop",
+      "axis:elevation",
+      "axis:icon",
+      "axis:motion",
+      "axis:ornament",
+      "axis:radius",
+      "base-component:button-control",
+      "base-component:card-surface",
+      "base-component:data-table",
+      "component:card-surface",
+      "component:data-table",
+      "theme:ledger"
+    ]
+  },
+  "blueprint": {
+    "version": "2.0",
+    "catalogVersion": "2.7.0",
+    "name": "Meridian",
+    "theme": "ledger",
+    "palette": "dark-slate-whisper",
+    "mode": "dark",
+    "pageType": "listing",
+    "shell": "sidebar",
+    "typography": "sans",
+    "density": "compact",
+    "radius": "subtle",
+    "control": "match",
+    "elevation": "outline",
+    "motion": "none",
+    "icon": "line-square",
+    "ornament": "none",
+    "backdrop": "plain",
+    "width": "full",
+    "scale": "tight",
+    "weight": "medium",
+    "footer": "minimal",
+    "chrome": {
+      "nav": [
+        {
+          "label": "포지션",
+          "icon": "list",
+          "current": "page",
+          "href": "#main"
+        },
+        {
+          "label": "관심목록",
+          "icon": "tag",
+          "href": "#main"
+        },
+        {
+          "label": "주문",
+          "icon": "dollar",
+          "href": "#main"
+        },
+        {
+          "label": "리스크",
+          "icon": "chart",
+          "href": "#main"
+        }
+      ],
+      "footerNote": "© 2026 Meridian · 가상 종목과 가정 환율로 만든 시연 화면입니다 · 기준일 2026-12-29",
+      "footerLinks": [
+        {
+          "label": "이용약관",
+          "href": "#main"
+        },
+        {
+          "label": "개인정보",
+          "href": "#main"
+        },
+        {
+          "label": "문의",
+          "href": "#main"
+        }
+      ]
+    },
+    "tree": {
+      "type": "page",
+      "children": [
+        {
+          "type": "page-header",
+          "title": "포지션 위험 터미널",
+          "description": "보유 30종목, 평가금액 6.8억원(가정 환율). 손실 종목 12개이며 Solaire Grid가 −13.86%로 가장 큽니다. ★는 관심목록입니다.",
+          "actions": [
+            {
+              "label": "주문 추가",
+              "href": "#main",
+              "variant": "primary"
+            },
+            {
+              "label": "내보내기",
+              "href": "#main",
+              "variant": "secondary"
+            }
+          ]
+        },
+        {
+          "type": "filter-bar",
+          "placeholder": "종목 포지션 검색",
+          "filters": [
+            "전체",
+            "EUR",
+            "GBP",
+            "HKD",
+            "JPY"
+          ],
+          "selected": 0
+        },
+        {
+          "type": "grid",
+          "columns": "four",
+          "children": [
+            {
+              "type": "metric",
+              "label": "platform-purpose-0",
+              "value": "0"
+            },
+            {
+              "type": "metric",
+              "label": "platform-purpose-1",
+              "value": "0"
+            },
+            {
+              "type": "metric",
+              "label": "platform-purpose-2",
+              "value": "0"
+            },
+            {
+              "type": "metric",
+              "label": "platform-purpose-3",
+              "value": "0"
+            }
+          ]
+        },
+        {
+          "type": "metric",
+          "label": "platform-purpose-4",
+          "value": "0"
+        }
+      ]
+    },
+    "materials": {
+      "palette": "palette:blueprint-tech",
+      "subtokenSet": "subtoken-set:data-dense",
+      "typeSystem": "type-system:work-insight",
+      "styleContext": "style-context:ledger",
+      "families": {
+        "base-component:card-surface": "family:dense-enterprise",
+        "base-component:data-table": "family:dense-enterprise"
+      },
+      "purposes": [
+        {
+          "id": "purpose:card.kpi",
+          "visual": "family:dense-enterprise",
+          "content": {
+            "label": "평가금액",
+            "value": "6.8억",
+            "unit": "원",
+            "caption": "가정 환율 · 30종목"
+          }
+        },
+        {
+          "id": "purpose:card.kpi",
+          "visual": "family:dense-enterprise",
+          "content": {
+            "label": "평가손익",
+            "value": "+0.77%",
+            "delta": "+0.1억",
+            "deltaDirection": "up",
+            "deltaSentiment": "good",
+            "caption": "평균단가 대비"
+          }
+        },
+        {
+          "id": "purpose:card.kpi",
+          "visual": "family:dense-enterprise",
+          "content": {
+            "label": "KRW 노출",
+            "value": "25.1%",
+            "caption": "통화 6개 중 가장 큰 비중"
+          }
+        },
+        {
+          "id": "purpose:card.kpi",
+          "visual": "family:dense-enterprise",
+          "content": {
+            "label": "손실 종목",
+            "value": "12/30",
+            "deltaSentiment": "bad",
+            "caption": "−8% 이하 7개"
+          }
+        },
+        {
+          "id": "purpose:table.business",
+          "visual": "family:quiet",
+          "variant": {
+            "toolbar": "none"
+          },
+          "props": {
+            "sortable": true,
+            "selectable": true
+          },
+          "content": {
+            "title": "종목 포지션",
+            "columns": [
+              {
+                "id": "symbol",
+                "label": "종목"
+              },
+              {
+                "id": "name",
+                "label": "이름"
+              },
+              {
+                "id": "price",
+                "label": "현재가"
+              },
+              {
+                "id": "qty",
+                "label": "수량"
+              },
+              {
+                "id": "value",
+                "label": "평가금액(₩)"
+              },
+              {
+                "id": "pl",
+                "label": "손익(P/L)"
+              },
+              {
+                "id": "updated",
+                "label": "갱신 시각"
+              },
+              {
+                "id": "ccy",
+                "label": "통화"
+              }
+            ],
+            "rows": [
+              {
+                "symbol": "★ HBT",
+                "name": "한빛테크",
+                "price": "₩84,200",
+                "qty": "310",
+                "value": "₩26,102,000",
+                "pl": "+5.78%",
+                "updated": "2026-12-29 09:41",
+                "ccy": "KRW"
+              },
+              {
+                "symbol": "★ DHE",
+                "name": "동해에너지",
+                "price": "₩31,850",
+                "qty": "1,200",
+                "value": "₩38,220,000",
+                "pl": "−12.50%",
+                "updated": "2026-12-29 09:41",
+                "ccy": "KRW"
+              },
+              {
+                "symbol": "★ SRM",
+                "name": "새롬반도체",
+                "price": "₩152,300",
+                "qty": "140",
+                "value": "₩21,322,000",
+                "pl": "+16.26%",
+                "updated": "2026-12-29 09:41",
+                "ccy": "KRW"
+              },
+              {
+                "symbol": "BGL",
+                "name": "북극물류",
+                "price": "₩12,480",
+                "qty": "2,600",
+                "value": "₩32,448,000",
+                "pl": "−3.63%",
+                "updated": "2026-12-29 09:40",
+                "ccy": "KRW"
+              },
+              {
+                "symbol": "MRH",
+                "name": "미래헬스",
+                "price": "₩47,100",
+                "qty": "420",
+                "value": "₩19,782,000",
+                "pl": "+12.68%",
+                "updated": "2026-12-29 09:41",
+                "ccy": "KRW"
+              },
+              {
+                "symbol": "★ NLR",
+                "name": "Norland Robotics",
+                "price": "$184.35",
+                "qty": "95",
+                "value": "₩24,168,285",
+                "pl": "+13.73%",
+                "updated": "2026-12-29 23:12",
+                "ccy": "USD"
+              },
+              {
+                "symbol": "QTX",
+                "name": "Quartzline Systems",
+                "price": "$71.80",
+                "qty": "210",
+                "value": "₩20,807,640",
+                "pl": "−8.24%",
+                "updated": "2026-12-29 23:12",
+                "ccy": "USD"
+              },
+              {
+                "symbol": "★ HVN",
+                "name": "Harven Biologics",
+                "price": "$36.42",
+                "qty": "380",
+                "value": "₩19,098,648",
+                "pl": "−13.08%",
+                "updated": "2026-12-29 23:11",
+                "ccy": "USD"
+              },
+              {
+                "symbol": "ALC",
+                "name": "Alcove Cloud",
+                "price": "$312.60",
+                "qty": "44",
+                "value": "₩18,981,072",
+                "pl": "+22.40%",
+                "updated": "2026-12-29 23:12",
+                "ccy": "USD"
+              },
+              {
+                "symbol": "PWR",
+                "name": "Pierwater Utilities",
+                "price": "$58.15",
+                "qty": "260",
+                "value": "₩20,864,220",
+                "pl": "+1.48%",
+                "updated": "2026-12-29 23:12",
+                "ccy": "USD"
+              },
+              {
+                "symbol": "SKY",
+                "name": "Skyfold Aerospace",
+                "price": "$128.90",
+                "qty": "85",
+                "value": "₩15,119,970",
+                "pl": "−7.73%",
+                "updated": "2026-12-29 23:10",
+                "ccy": "USD"
+              },
+              {
+                "symbol": "★ KMS",
+                "name": "Kamosu Precision",
+                "price": "¥5,420",
+                "qty": "700",
+                "value": "₩34,904,800",
+                "pl": "+8.84%",
+                "updated": "2026-12-29 15:00",
+                "ccy": "JPY"
+              },
+              {
+                "symbol": "TOU",
+                "name": "東雲化学",
+                "price": "¥2,874",
+                "qty": "1,100",
+                "value": "₩29,084,880",
+                "pl": "−7.44%",
+                "updated": "2026-12-29 15:00",
+                "ccy": "JPY"
+              },
+              {
+                "symbol": "NSK",
+                "name": "Nishikaze Foods",
+                "price": "¥1,936",
+                "qty": "1,600",
+                "value": "₩28,497,920",
+                "pl": "+7.44%",
+                "updated": "2026-12-29 15:00",
+                "ccy": "JPY"
+              },
+              {
+                "symbol": "YMT",
+                "name": "Yamatsuki Rail",
+                "price": "¥8,830",
+                "qty": "240",
+                "value": "₩19,496,640",
+                "pl": "+4.99%",
+                "updated": "2026-12-29 15:00",
+                "ccy": "JPY"
+              },
+              {
+                "symbol": "★ ARD",
+                "name": "Ardelle Luxe",
+                "price": "€612.40",
+                "qty": "22",
+                "value": "₩20,074,472",
+                "pl": "+11.57%",
+                "updated": "2026-12-29 17:35",
+                "ccy": "EUR"
+              },
+              {
+                "symbol": "VND",
+                "name": "Vandermeer Optics",
+                "price": "€285.15",
+                "qty": "48",
+                "value": "₩20,393,928",
+                "pl": "−5.45%",
+                "updated": "2026-12-29 17:35",
+                "ccy": "EUR"
+              },
+              {
+                "symbol": "BRK",
+                "name": "Brekke Marine",
+                "price": "€43.78",
+                "qty": "330",
+                "value": "₩21,526,626",
+                "pl": "+6.26%",
+                "updated": "2026-12-29 17:35",
+                "ccy": "EUR"
+              },
+              {
+                "symbol": "SOL",
+                "name": "Solaire Grid",
+                "price": "€19.64",
+                "qty": "900",
+                "value": "₩26,337,240",
+                "pl": "−13.86%",
+                "updated": "2026-12-29 17:35",
+                "ccy": "EUR"
+              },
+              {
+                "symbol": "WLD",
+                "name": "Wildmoor Brewing",
+                "price": "£31.20",
+                "qty": "420",
+                "value": "₩22,800,960",
+                "pl": "+8.90%",
+                "updated": "2026-12-29 16:30",
+                "ccy": "GBP"
+              },
+              {
+                "symbol": "CRN",
+                "name": "Cranmoor Insurance",
+                "price": "£14.92",
+                "qty": "1,300",
+                "value": "₩33,749,040",
+                "pl": "+5.82%",
+                "updated": "2026-12-29 16:30",
+                "ccy": "GBP"
+              },
+              {
+                "symbol": "★ TRQ",
+                "name": "Torquay Mining",
+                "price": "£8.46",
+                "qty": "2,100",
+                "value": "₩30,912,840",
+                "pl": "−13.14%",
+                "updated": "2026-12-29 16:30",
+                "ccy": "GBP"
+              },
+              {
+                "symbol": "HLX",
+                "name": "Helixon Pharma",
+                "price": "£105.80",
+                "qty": "70",
+                "value": "₩12,886,440",
+                "pl": "−10.57%",
+                "updated": "2026-12-29 16:30",
+                "ccy": "GBP"
+              },
+              {
+                "symbol": "LNG",
+                "name": "龍港貿易",
+                "price": "HK$58.70",
+                "qty": "900",
+                "value": "₩9,350,910",
+                "pl": "+12.24%",
+                "updated": "2026-12-29 16:08",
+                "ccy": "HKD"
+              },
+              {
+                "symbol": "JDE",
+                "name": "Jadeport Holdings",
+                "price": "HK$23.15",
+                "qty": "2,400",
+                "value": "₩9,834,120",
+                "pl": "−6.65%",
+                "updated": "2026-12-29 16:08",
+                "ccy": "HKD"
+              },
+              {
+                "symbol": "★ SWT",
+                "name": "Seawatch Logistics",
+                "price": "HK$142.40",
+                "qty": "310",
+                "value": "₩7,813,488",
+                "pl": "+6.35%",
+                "updated": "2026-12-29 16:08",
+                "ccy": "HKD"
+              },
+              {
+                "symbol": "CPL",
+                "name": "Capella Mobility",
+                "price": "$22.90",
+                "qty": "650",
+                "value": "₩20,541,300",
+                "pl": "+18.35%",
+                "updated": "2026-12-29 23:12",
+                "ccy": "USD"
+              },
+              {
+                "symbol": "ORB",
+                "name": "Orbitel Networks",
+                "price": "$94.55",
+                "qty": "180",
+                "value": "₩23,486,220",
+                "pl": "−9.26%",
+                "updated": "2026-12-29 23:09",
+                "ccy": "USD"
+              },
+              {
+                "symbol": "GRV",
+                "name": "그로브푸드",
+                "price": "₩18,640",
+                "qty": "1,800",
+                "value": "₩33,552,000",
+                "pl": "+9.01%",
+                "updated": "2026-12-29 09:40",
+                "ccy": "KRW"
+              },
+              {
+                "symbol": "STN",
+                "name": "Stonebridge Capital",
+                "price": "£64.35",
+                "qty": "190",
+                "value": "₩21,274,110",
+                "pl": "+6.89%",
+                "updated": "2026-12-29 16:30",
+                "ccy": "GBP"
+              }
+            ],
+            "rowDetails": [
+              {
+                "title": "한빛테크 (HBT)",
+                "body": "평균단가 ₩79,600 대비 현재가 ₩84,200로 +5.78%, 평가손익 +₩1,426,000입니다."
+              },
+              {
+                "title": "동해에너지 (DHE)",
+                "body": "평균단가 ₩36,400 대비 현재가 ₩31,850로 −12.50%, 평가손익 −₩5,460,000입니다."
+              },
+              {
+                "title": "새롬반도체 (SRM)",
+                "body": "평균단가 ₩131,000 대비 현재가 ₩152,300로 +16.26%, 평가손익 +₩2,982,000입니다."
+              },
+              {
+                "title": "북극물류 (BGL)",
+                "body": "평균단가 ₩12,950 대비 현재가 ₩12,480로 −3.63%, 평가손익 −₩1,222,000입니다."
+              },
+              {
+                "title": "미래헬스 (MRH)",
+                "body": "평균단가 ₩41,800 대비 현재가 ₩47,100로 +12.68%, 평가손익 +₩2,226,000입니다."
+              },
+              {
+                "title": "Norland Robotics (NLR)",
+                "body": "평균단가 $162.10 대비 현재가 $184.35로 +13.73%, 평가손익 +₩2,916,975입니다."
+              },
+              {
+                "title": "Quartzline Systems (QTX)",
+                "body": "평균단가 $78.25 대비 현재가 $71.80로 −8.24%, 평가손익 −₩1,869,210입니다."
+              },
+              {
+                "title": "Harven Biologics (HVN)",
+                "body": "평균단가 $41.90 대비 현재가 $36.42로 −13.08%, 평가손익 −₩2,873,712입니다."
+              },
+              {
+                "title": "Alcove Cloud (ALC)",
+                "body": "평균단가 $255.40 대비 현재가 $312.60로 +22.40%, 평가손익 +₩3,473,184입니다."
+              },
+              {
+                "title": "Pierwater Utilities (PWR)",
+                "body": "평균단가 $57.30 대비 현재가 $58.15로 +1.48%, 평가손익 +₩304,980입니다."
+              },
+              {
+                "title": "Skyfold Aerospace (SKY)",
+                "body": "평균단가 $139.70 대비 현재가 $128.90로 −7.73%, 평가손익 −₩1,266,840입니다."
+              },
+              {
+                "title": "Kamosu Precision (KMS)",
+                "body": "평균단가 ¥4,980 대비 현재가 ¥5,420로 +8.84%, 평가손익 +₩2,833,600입니다."
+              },
+              {
+                "title": "東雲化学 (TOU)",
+                "body": "평균단가 ¥3,105 대비 현재가 ¥2,874로 −7.44%, 평가손익 −₩2,337,720입니다."
+              },
+              {
+                "title": "Nishikaze Foods (NSK)",
+                "body": "평균단가 ¥1,802 대비 현재가 ¥1,936로 +7.44%, 평가손익 +₩1,972,480입니다."
+              },
+              {
+                "title": "Yamatsuki Rail (YMT)",
+                "body": "평균단가 ¥8,410 대비 현재가 ¥8,830로 +4.99%, 평가손익 +₩927,360입니다."
+              },
+              {
+                "title": "Ardelle Luxe (ARD)",
+                "body": "평균단가 €548.90 대비 현재가 €612.40로 +11.57%, 평가손익 +₩2,081,530입니다."
+              },
+              {
+                "title": "Vandermeer Optics (VND)",
+                "body": "평균단가 €301.60 대비 현재가 €285.15로 −5.45%, 평가손익 −₩1,176,504입니다."
+              },
+              {
+                "title": "Brekke Marine (BRK)",
+                "body": "평균단가 €41.20 대비 현재가 €43.78로 +6.26%, 평가손익 +₩1,268,586입니다."
+              },
+              {
+                "title": "Solaire Grid (SOL)",
+                "body": "평균단가 €22.80 대비 현재가 €19.64로 −13.86%, 평가손익 −₩4,237,560입니다."
+              },
+              {
+                "title": "Wildmoor Brewing (WLD)",
+                "body": "평균단가 £28.65 대비 현재가 £31.20로 +8.90%, 평가손익 +₩1,863,540입니다."
+              },
+              {
+                "title": "Cranmoor Insurance (CRN)",
+                "body": "평균단가 £14.10 대비 현재가 £14.92로 +5.82%, 평가손익 +₩1,854,840입니다."
+              },
+              {
+                "title": "Torquay Mining (TRQ)",
+                "body": "평균단가 £9.74 대비 현재가 £8.46로 −13.14%, 평가손익 −₩4,677,120입니다."
+              },
+              {
+                "title": "Helixon Pharma (HLX)",
+                "body": "평균단가 £118.30 대비 현재가 £105.80로 −10.57%, 평가손익 −₩1,522,500입니다."
+              },
+              {
+                "title": "龍港貿易 (LNG)",
+                "body": "평균단가 HK$52.30 대비 현재가 HK$58.70로 +12.24%, 평가손익 +₩1,019,520입니다."
+              },
+              {
+                "title": "Jadeport Holdings (JDE)",
+                "body": "평균단가 HK$24.80 대비 현재가 HK$23.15로 −6.65%, 평가손익 −₩700,920입니다."
+              },
+              {
+                "title": "Seawatch Logistics (SWT)",
+                "body": "평균단가 HK$133.90 대비 현재가 HK$142.40로 +6.35%, 평가손익 +₩466,395입니다."
+              },
+              {
+                "title": "Capella Mobility (CPL)",
+                "body": "평균단가 $19.35 대비 현재가 $22.90로 +18.35%, 평가손익 +₩3,184,350입니다."
+              },
+              {
+                "title": "Orbitel Networks (ORB)",
+                "body": "평균단가 $104.20 대비 현재가 $94.55로 −9.26%, 평가손익 −₩2,397,060입니다."
+              },
+              {
+                "title": "그로브푸드 (GRV)",
+                "body": "평균단가 ₩17,100 대비 현재가 ₩18,640로 +9.01%, 평가손익 +₩2,772,000입니다."
+              },
+              {
+                "title": "Stonebridge Capital (STN)",
+                "body": "평균단가 £60.20 대비 현재가 £64.35로 +6.89%, 평가손익 +₩1,371,990입니다."
+              }
+            ]
+          }
+        }
+      ],
+      "surface": "surface:hairline-panel",
+      "motion": "motion:snappy",
+      "background": "background:plain-canvas",
+      "media": "media:square-tech"
+    }
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "files": {
+      "index.html": "efed8d96e98acb665e287bbc66b6680b9e4adad0e39a0d466ed805fae0a3f7fd",
+      "tokens.css": "93df518dc44615c0bc613c8eac24668dfb8e495b7b6349168e495f28745ae268",
+      "tokens.json": "f02553303ea569249729ed9f4b18c1838ce2c351f33de862120b141de32440fd",
+      "blueprint.json": "a4ba533cec6b6c98edd9b3630a64f3c6bda4891b3805580483504bb45d77ef81"
+    }
+  }
+}

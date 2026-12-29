@@ -1,0 +1,25 @@
+// 후보 2개(최종)와 비교에 쓴 대안의 입력 정의. 입력은 Core ./compose 의 runVertical 인자 그대로다(재료·조립을 툴킷 밖에서 손대지 않는다).
+import {meridianContent} from './data/meridian.mjs';
+import {northlineContent} from './data/northline.mjs';
+
+const T02_QUERY = '차분하고 정밀한 금융 업무 터미널 다크';
+const T04_QUERY = '건축 스튜디오 에디토리얼 포트폴리오 라이트 절제된 세리프';
+const t02 = (over = {}, content = {kpis: true}) => ({query: T02_QUERY, purpose: 'work-dashboard', composition: 'workbench', selection: 'harmonious', alt: 0, content: meridianContent(content), structure: {pattern: 'erp-workspace'}, ...over});
+const t04 = (over = {}, structure = {}) => ({query: T04_QUERY, purpose: 'creative-portfolio', composition: 'seeded', selection: 'harmonious', alt: 0, content: northlineContent(), structure: {pattern: 'portfolio-showcase', shell: 'masthead', featured: 'first', ...structure}, ...over});
+
+export const FINALS = [
+  {id: 'meridian-risk-terminal', task: 'T02', title: 'Meridian 포지션 위험 터미널', args: t02({alt: 1}, {kpis: true, rowDetails: true})},
+  {id: 'northline-architecture', task: 'T04', title: 'Northline 건축 스튜디오', args: t04({alt: 0})},
+];
+
+// 비교한 대안(최종 선택 전 실제로 조립·렌더한 것). id는 결정 기록의 이름이다.
+export const ALTERNATIVES = [
+  {of: 'T02', id: 't02-alt0-insight', note: '조화 1순위 방향(insight/ocean-cool), 행 상세 없음', args: t02({alt: 0})},
+  {of: 'T02', id: 't02-alt1-ledger-nodetail', note: '선택 방향(ledger)에서 행 상세만 뺀 구조 변형', args: t02({alt: 1})},
+  {of: 'T02', id: 't02-alt2-wine', note: '조화 대안 2(wine/clay-earth)', args: t02({alt: 2})},
+  {of: 'T02', id: 't02-alt3-cafe', note: '조화 대안 3(cafe/cedar-woodland)', args: t02({alt: 3})},
+  {of: 'T02', id: 't02-light-list', note: '라이트 질의, KPI 대신 위험 목록(list) 구성', args: t02({query: '차분하고 정밀한 금융 업무 터미널 라이트'}, {kpis: false, list: true})},
+  {of: 'T04', id: 't04-alt1-magazine', note: '조화 대안 1(magazine/cool-gray-studio)', args: t04({alt: 1})},
+  {of: 'T04', id: 't04-alt2-gallery', note: '조화 대안 2(gallery/alabaster-pure)', args: t04({alt: 2})},
+  {of: 'T04', id: 't04-topbar-nofeatured', note: '구조 변형: topbar 셸, 대표 작업 없이 균등 격자', args: t04({alt: 0}, {shell: 'topbar', featured: 'none'})},
+];

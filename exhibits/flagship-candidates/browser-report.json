@@ -1,0 +1,72 @@
+{
+  "meridian-risk-terminal": {
+    "390": {
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "height": 13779,
+      "images": 0,
+      "overflowX": false,
+      "consoleErrors": 0
+    },
+    "768": {
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "height": 12160,
+      "images": 0,
+      "overflowX": false,
+      "consoleErrors": 0
+    },
+    "1440": {
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "height": 6898,
+      "images": 0,
+      "overflowX": false,
+      "consoleErrors": 0
+    },
+    "axe": {
+      "violations": [
+        {
+          "id": "heading-order",
+          "impact": "moderate",
+          "nodes": 1
+        }
+      ],
+      "passes": 47
+    },
+    "tabStops": 12,
+    "hasSortHeader": false
+  },
+  "northline-architecture": {
+    "390": {
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "height": 3023,
+      "images": 0,
+      "overflowX": false,
+      "consoleErrors": 0
+    },
+    "768": {
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "height": 4034,
+      "images": 0,
+      "overflowX": false,
+      "consoleErrors": 0
+    },
+    "1440": {
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "height": 2789,
+      "images": 0,
+      "overflowX": false,
+      "consoleErrors": 0
+    },
+    "axe": {
+      "violations": [],
+      "passes": 45
+    },
+    "tabStops": 9,
+    "hasSortHeader": false
+  }
+}

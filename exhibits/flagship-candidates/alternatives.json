@@ -1,0 +1,138 @@
+[
+  {
+    "id": "t02-alt0-insight",
+    "of": "T02",
+    "note": "조화 1순위 방향(insight/ocean-cool), 행 상세 없음",
+    "picks": [
+      "style-context:insight",
+      "palette:ocean-cool",
+      "type-system:work-finance-numeric",
+      "surface:hairline-panel",
+      "background:soft-tint",
+      "motion:snappy",
+      "media:square-tech",
+      "axis-value:mode.dark"
+    ],
+    "outputDigest": "c9ff9f05393d1056de44cedce235194b91a783430acbf02acaf03fdc58811bbc",
+    "quality": "pass 100"
+  },
+  {
+    "id": "t02-alt1-ledger-nodetail",
+    "of": "T02",
+    "note": "선택 방향(ledger)에서 행 상세만 뺀 구조 변형",
+    "picks": [
+      "style-context:ledger",
+      "palette:blueprint-tech",
+      "type-system:work-insight",
+      "surface:hairline-panel",
+      "background:plain-canvas",
+      "motion:snappy",
+      "media:square-tech",
+      "axis-value:mode.dark"
+    ],
+    "outputDigest": "2211a3f6888d7278ee96d02ce98afa34d180ffc177d7575ae02c7ff9f14d681c",
+    "quality": "pass 100"
+  },
+  {
+    "id": "t02-alt2-wine",
+    "of": "T02",
+    "note": "조화 대안 2(wine/clay-earth)",
+    "picks": [
+      "style-context:wine",
+      "palette:clay-earth",
+      "type-system:work-finance-numeric",
+      "surface:hairline-panel",
+      "background:soft-tint",
+      "motion:snappy",
+      "media:square-tech",
+      "axis-value:mode.dark"
+    ],
+    "outputDigest": "3a4f24cf187c0ab95ab604c80b5f0e210fbc39c38ccb6981f71c82a6443ca9b5",
+    "quality": "pass 100"
+  },
+  {
+    "id": "t02-alt3-cafe",
+    "of": "T02",
+    "note": "조화 대안 3(cafe/cedar-woodland)",
+    "picks": [
+      "style-context:cafe",
+      "palette:cedar-woodland",
+      "type-system:work-finance-numeric",
+      "surface:soft-layered",
+      "background:soft-tint",
+      "motion:snappy",
+      "media:square-tech",
+      "axis-value:mode.dark"
+    ],
+    "outputDigest": "dbb32acc40d7d33550fdae71df450c2ff1ddb03b43fe2c1ede71776f50931f68",
+    "quality": "pass 100"
+  },
+  {
+    "id": "t02-light-list",
+    "of": "T02",
+    "note": "라이트 질의, KPI 대신 위험 목록(list) 구성",
+    "picks": [
+      "style-context:insight",
+      "palette:ocean-cool",
+      "type-system:work-finance-numeric",
+      "surface:hairline-panel",
+      "background:soft-tint",
+      "motion:snappy",
+      "media:square-tech",
+      "axis-value:mode.light"
+    ],
+    "outputDigest": "540f84dda80abd0cfef34b91398899b06cf3335c5a3593535eb405199c3e696e",
+    "quality": "pass 100"
+  },
+  {
+    "id": "t04-alt1-magazine",
+    "of": "T04",
+    "note": "조화 대안 1(magazine/cool-gray-studio)",
+    "picks": [
+      "style-context:magazine",
+      "palette:cool-gray-studio",
+      "type-system:doc-exp-mixed-serif",
+      "surface:hairline-panel",
+      "background:plain-canvas",
+      "motion:still",
+      "media:fine-editorial",
+      "axis-value:mode.light"
+    ],
+    "outputDigest": "58f750fa870cce9f8391a377d9213fd94a5023703ec2f89be72a93cdc3b76d17",
+    "quality": "pass 100"
+  },
+  {
+    "id": "t04-alt2-gallery",
+    "of": "T04",
+    "note": "조화 대안 2(gallery/alabaster-pure)",
+    "picks": [
+      "style-context:gallery",
+      "palette:alabaster-pure",
+      "type-system:doc-exp-mixed-serif",
+      "surface:tonal-sheet",
+      "background:plain-canvas",
+      "motion:still",
+      "media:fine-editorial",
+      "axis-value:mode.light"
+    ],
+    "outputDigest": "d0c14afd786b38498eb71cfcd9106bcb338b0c3c08ed769500147093c7c4644a",
+    "quality": "pass 100"
+  },
+  {
+    "id": "t04-topbar-nofeatured",
+    "of": "T04",
+    "note": "구조 변형: topbar 셸, 대표 작업 없이 균등 격자",
+    "picks": [
+      "style-context:studio",
+      "palette:graphite-mono",
+      "type-system:doc-exp-mixed-serif",
+      "surface:hairline-panel",
+      "background:plain-canvas",
+      "motion:still",
+      "media:fine-editorial",
+      "axis-value:mode.light"
+    ],
+    "outputDigest": "af64e3dd4d04f45633b5d1e8c56c66bc40757cb76b0ea3a88c2118853f22624b",
+    "quality": "pass 100"
+  }
+]
