@@ -123,7 +123,7 @@ axe 위반: 0건, 통과 규칙 45. Tab 12회 동안 서로 다른 초점 요소
 CORE_COMMIT=0aa6d31f4f1aae60f39ec3360644c3da6e25abd5 node scripts/flagship-candidates/generate.mjs --alternatives --verify
 node scripts/flagship-candidates/capture.mjs   # 미리보기 이미지·브라우저 수치
 ```
-Core main 2.1.0 `npm pack` 결과(sha256 `9356f2ebc9dc2837035d44cb6fd5cbb21cb90de65410aa7939306df82099b90f`)를 `vendor/core-compose/package`에 풀어 둔다(`--core`로 경로 지정). 같은 입력으로 두 번 조립해 outputDigest가 일치함을 확인했고, 탐색 때 별도 프로세스에서 낸 digest와도 같았다. npm pack의 tarball 바이트가 결정적인지는 확인하지 않았다.
+Core main 결과(sha256 `9356f2ebc9dc2837035d44cb6fd5cbb21cb90de65410aa7939306df82099b90f`)를 `vendor/core-compose/package`에 풀어 둔다(`--core`로 경로 지정). 같은 입력으로 두 번 조립해 outputDigest가 일치함을 확인했고, 탐색 때 별도 프로세스에서 낸 digest와도 같았다. npm pack의 tarball 바이트가 결정적인지는 확인하지 않았다.
 
 ## 5. 앱 반영과 검증
 

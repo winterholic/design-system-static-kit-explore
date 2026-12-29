@@ -39,6 +39,7 @@
               "label": "외벽 두께"
             }
           ],
+          "decoration": "none",
           "action": {
             "label": "프로젝트 문의",
             "variant": "primary"
@@ -55,9 +56,9 @@
             "year": "2026",
             "kind": "주거 설계",
             "result": "설계 이도윤",
-            "visual": "photo",
+            "visual": "pattern",
             "mediaAlt": "호수를 향해 지붕선이 두 번 꺾인 목구조 주택의 남서측 외관",
-            "mediaCaption": "사진 자리 · 호수 쪽 남서 입면"
+            "mediaCaption": "호수 쪽 남서 입면"
           },
           {
             "title": "달빛 도서관",
@@ -65,9 +66,9 @@
             "year": "2025",
             "kind": "문화시설",
             "result": "설계 Marta Lund",
-            "visual": "photo",
+            "visual": "pattern",
             "mediaAlt": "노출 콘크리트 열람실 천창으로 들어오는 오후 빛",
-            "mediaCaption": "사진 자리 · 열람실 천창"
+            "mediaCaption": "열람실 천창"
           },
           {
             "title": "골목 안 작업실",
@@ -75,9 +76,9 @@
             "year": "2025",
             "kind": "리노베이션",
             "result": "설계 이도윤",
-            "visual": "photo",
+            "visual": "pattern",
             "mediaAlt": "벽돌 창고를 개조한 작업실 내부와 목재 작업대",
-            "mediaCaption": "사진 자리 · 작업대와 벽돌 벽"
+            "mediaCaption": "작업대와 벽돌 벽"
           },
           {
             "title": "피오르 별채",
@@ -85,9 +86,9 @@
             "year": "2024",
             "kind": "숙박",
             "result": "설계 Marta Lund",
-            "visual": "photo",
+            "visual": "pattern",
             "mediaAlt": "경사지에 놓인 검은 목재 별채의 정면",
-            "mediaCaption": "사진 자리 · 경사지 정면"
+            "mediaCaption": "경사지 정면"
           },
           {
             "title": "연남 상가주택",
@@ -95,9 +96,9 @@
             "year": "2023",
             "kind": "복합 용도",
             "result": "설계 박서진",
-            "visual": "photo",
+            "visual": "pattern",
             "mediaAlt": "1층 상가와 위층 주거가 겹친 입면",
-            "mediaCaption": "사진 자리 · 겹친 입면"
+            "mediaCaption": "겹친 입면"
           },
           {
             "title": "강당 증축",
@@ -105,11 +106,14 @@
             "year": "2022",
             "kind": "교육시설",
             "result": "설계 박서진",
-            "visual": "photo",
+            "visual": "pattern",
             "mediaAlt": "기존 교사와 증축 강당 사이의 외부 계단",
-            "mediaCaption": "사진 자리 · 외부 계단"
+            "mediaCaption": "외부 계단"
           }
         ],
+        "footer": {
+          "note": "© 2026 Northline · 가상의 스튜디오와 프로젝트로 만든 시연 화면입니다"
+        },
         "cta": {
           "title": "대지를 먼저 보여 주세요",
           "body": "주소와 예산 범위를 알려 주시면 영업일 사흘 안에 첫 답을 드립니다.",
@@ -121,12 +125,13 @@
       },
       "pattern": "portfolio-showcase",
       "shell": "masthead",
-      "featured": "first"
+      "featured": "first",
+      "renderRevision": "responsive-10"
     }
   },
   "index": {
-    "catalogDigest": "f063371eaba04509a8ec812e625b177dbf4011a029acb8ac649826c9f3e07b65",
-    "indexDigest": "cea2701edc61420876d9e69fa7fc3c663f07132c0bb533432eb90cbf5dbbb934",
+    "catalogDigest": "e0e98e0926296f7d758aff42b1d014e53e89f0b1450a306e403e77603ae04029",
+    "indexDigest": "daa6ff2914a8bf30418d15e488b23e46f1322d7ad901737f13111c703abad649",
     "dictionaryRevision": "ko-en-5"
   },
   "picks": [
@@ -254,7 +259,7 @@
   ],
   "discoverGaps": [],
   "plan": {
-    "planDigest": "c0d891b0570b0d1765b09f6e8a5087f4981aca87124bc6cc9e041840900afd48",
+    "planDigest": "4066e0cfad58b7b91af9966e722f661940e65e49a7feda01bd7de5dbc059e34a",
     "applied": [
       {
         "ref": "style-context:studio",
@@ -360,6 +365,7 @@
               "label": "외벽 두께"
             }
           ],
+          "decoration": "none",
           "action": {
             "label": "프로젝트 문의",
             "variant": "primary"
@@ -376,9 +382,9 @@
             "year": "2026",
             "kind": "주거 설계",
             "result": "설계 이도윤",
-            "visual": "photo",
+            "visual": "pattern",
             "mediaAlt": "호수를 향해 지붕선이 두 번 꺾인 목구조 주택의 남서측 외관",
-            "mediaCaption": "사진 자리 · 호수 쪽 남서 입면"
+            "mediaCaption": "호수 쪽 남서 입면"
           },
           {
             "title": "달빛 도서관",
@@ -386,9 +392,9 @@
             "year": "2025",
             "kind": "문화시설",
             "result": "설계 Marta Lund",
-            "visual": "photo",
+            "visual": "pattern",
             "mediaAlt": "노출 콘크리트 열람실 천창으로 들어오는 오후 빛",
-            "mediaCaption": "사진 자리 · 열람실 천창"
+            "mediaCaption": "열람실 천창"
           },
           {
             "title": "골목 안 작업실",
@@ -396,9 +402,9 @@
             "year": "2025",
             "kind": "리노베이션",
             "result": "설계 이도윤",
-            "visual": "photo",
+            "visual": "pattern",
             "mediaAlt": "벽돌 창고를 개조한 작업실 내부와 목재 작업대",
-            "mediaCaption": "사진 자리 · 작업대와 벽돌 벽"
+            "mediaCaption": "작업대와 벽돌 벽"
           },
           {
             "title": "피오르 별채",
@@ -406,9 +412,9 @@
             "year": "2024",
             "kind": "숙박",
             "result": "설계 Marta Lund",
-            "visual": "photo",
+            "visual": "pattern",
             "mediaAlt": "경사지에 놓인 검은 목재 별채의 정면",
-            "mediaCaption": "사진 자리 · 경사지 정면"
+            "mediaCaption": "경사지 정면"
           },
           {
             "title": "연남 상가주택",
@@ -416,9 +422,9 @@
             "year": "2023",
             "kind": "복합 용도",
             "result": "설계 박서진",
-            "visual": "photo",
+            "visual": "pattern",
             "mediaAlt": "1층 상가와 위층 주거가 겹친 입면",
-            "mediaCaption": "사진 자리 · 겹친 입면"
+            "mediaCaption": "겹친 입면"
           },
           {
             "title": "강당 증축",
@@ -426,11 +432,14 @@
             "year": "2022",
             "kind": "교육시설",
             "result": "설계 박서진",
-            "visual": "photo",
+            "visual": "pattern",
             "mediaAlt": "기존 교사와 증축 강당 사이의 외부 계단",
-            "mediaCaption": "사진 자리 · 외부 계단"
+            "mediaCaption": "외부 계단"
           }
         ],
+        "footer": {
+          "note": "© 2026 Northline · 가상의 스튜디오와 프로젝트로 만든 시연 화면입니다"
+        },
         "cta": {
           "title": "대지를 먼저 보여 주세요",
           "body": "주소와 예산 범위를 알려 주시면 영업일 사흘 안에 첫 답을 드립니다.",
@@ -442,7 +451,8 @@
       },
       "pattern": "portfolio-showcase",
       "shell": "masthead",
-      "featured": "first"
+      "featured": "first",
+      "renderRevision": "responsive-10"
     },
     "compatibility": {
       "ok": true,
@@ -538,6 +548,107 @@
     "findings": 0,
     "contractWarnings": []
   },
+  "composed": {
+    "renderRevision": "responsive-10",
+    "refs": [
+      {
+        "id": "background:plain-canvas",
+        "ref": {
+          "id": "background:plain-canvas",
+          "revision": "0.1.0",
+          "digest": "sha256:404aa39674fcb5f3011157c761db7b57daeff6cf8af20ba3b9ca4c5b99a3b172"
+        }
+      },
+      {
+        "id": "base-component:data-table",
+        "ref": {
+          "id": "base-component:data-table",
+          "revision": "0.1.0",
+          "digest": "sha256:09f100cd70594c9f63ca13b7ef5ec7c4e364419de8a6dd4c077aa036c54d7d18"
+        }
+      },
+      {
+        "id": "family:bold",
+        "ref": {
+          "id": "family:bold",
+          "revision": "0.1.0",
+          "digest": "sha256:16d25250c8e5bdd46bc839e5440caca12f4bce71b1a324363ec9f60a5eefd74c"
+        }
+      },
+      {
+        "id": "family:editorial",
+        "ref": {
+          "id": "family:editorial",
+          "revision": "0.1.0",
+          "digest": "sha256:351788213c7ebc9a53bb91716bfed878b5cb4f699aae14e71fd5749244646500"
+        }
+      },
+      {
+        "id": "media:fine-editorial",
+        "ref": {
+          "id": "media:fine-editorial",
+          "revision": "0.1.0",
+          "digest": "sha256:7d20486c27edbcb9f000da4f5050d624fb410a38350b529c5560ee947f2b8a6b"
+        }
+      },
+      {
+        "id": "motion:still",
+        "ref": {
+          "id": "motion:still",
+          "revision": "0.1.0",
+          "digest": "sha256:7c24559baa5bc18e02b2f7e0c7e505f6486da7814a454c1fb37efacf3a64c9f6"
+        }
+      },
+      {
+        "id": "palette:graphite-mono",
+        "ref": {
+          "id": "palette:graphite-mono",
+          "revision": "0.1.0",
+          "digest": "sha256:f37daf7e940e374fa33def646ea225b65e27c842786e0cd9dcf1d7573ebe8306"
+        }
+      },
+      {
+        "id": "purpose:table.business",
+        "ref": {
+          "id": "purpose:table.business",
+          "revision": "1.0.0",
+          "digest": "sha256:d3d11cc3c1f41a4f1f1d304f8022a668094f332258bd80fe5415ba91db9538bb"
+        }
+      },
+      {
+        "id": "style-context:studio",
+        "ref": {
+          "id": "style-context:studio",
+          "revision": "0.1.0",
+          "digest": "sha256:bc8d8eb299af3c0e1e9467787c9476baf072f0941621fa6263c2cad0d136e6e4"
+        }
+      },
+      {
+        "id": "subtoken-set:standard",
+        "ref": {
+          "id": "subtoken-set:standard",
+          "revision": "0.1.0",
+          "digest": "sha256:889aa41039aefe996b97170f1f2bb14a4d82f43bbc392c76484dcd4b958db9ed"
+        }
+      },
+      {
+        "id": "surface:hairline-panel",
+        "ref": {
+          "id": "surface:hairline-panel",
+          "revision": "0.1.0",
+          "digest": "sha256:2bb759bd1137023cd72c2366de162050bfd4ca94c2272ad51d9530d15fd03067"
+        }
+      },
+      {
+        "id": "type-system:doc-exp-mixed-serif",
+        "ref": {
+          "id": "type-system:doc-exp-mixed-serif",
+          "revision": "0.1.0",
+          "digest": "sha256:51c54f858bc1952a0caa3c3fe7fd4de8c2a05775c6af2bc68951ce7cde39a7b5"
+        }
+      }
+    ]
+  },
   "harmony": {
     "alt": 0,
     "intent": {
@@ -624,11 +735,11 @@
   "contractVersion": "1.3.0",
   "catalogVersion": "2.7.0",
   "fileDigests": {
-    "index.html": "6f089c61a463dd37255107e60ccc004c084551d8c2a9fd3c58645f39a507d781",
-    "tokens.css": "f77e0e15e814fb7e1d5d4903c5503c8887e84f7b47ec5cb5ca3294dcd012fafd",
+    "index.html": "1dd66b3fdd8a8de6a2268afdd0fdda0716d05ed7e7eadc57e1ab1a8e6ed2f855",
+    "tokens.css": "dba581d58f1bea6b3408c3a18e0af30f33c705b43b965a5b6821df80865204c9",
     "tokens.json": "3ba9c32bf2d20d164e13aea0af8f323af840e217352a9f0f594e3f71545f57ed",
-    "blueprint.json": "13169075ca06ae1d57e6b33e077339ddec9f8473e088e02390dd480f3f2af799",
-    "compile-manifest.json": "e34780d3b049b324bd11f736c7c895cefc9a27268521f340566b62f0b7228dd6"
+    "blueprint.json": "89c5821571d0b472ed294ff01e387d71e56b4937eb0e8f85dcb8b34320a421d1",
+    "compile-manifest.json": "7e489f1065ef3c9e7aec6a8bd9c6248c7b17127f1dee6396e18b4fe6a3b9fd7b"
   },
-  "outputDigest": "b649fcba1c66dbc5b8ced55670f2417d974060188c426e0eeff650f6e2273f92"
+  "outputDigest": "2c8612e2f92606fd3c495f41c415a211cadf1e846981acdf0870748e7deed2f8"
 }

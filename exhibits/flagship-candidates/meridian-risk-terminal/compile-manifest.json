@@ -443,7 +443,8 @@
           },
           "props": {
             "sortable": true,
-            "selectable": true
+            "selectable": true,
+            "responsive": "priority"
           },
           "content": {
             "title": "종목 포지션",
@@ -454,31 +455,38 @@
               },
               {
                 "id": "name",
-                "label": "이름"
+                "label": "이름",
+                "hideBelow": "800px"
               },
               {
                 "id": "price",
-                "label": "현재가"
+                "label": "현재가",
+                "hideBelow": "800px"
               },
               {
                 "id": "qty",
-                "label": "수량"
+                "label": "수량",
+                "hideBelow": "800px"
               },
               {
                 "id": "value",
-                "label": "평가금액(₩)"
+                "label": "평가금액(₩)",
+                "hideBelow": "800px"
               },
               {
                 "id": "pl",
-                "label": "손익(P/L)"
+                "label": "손익(P/L)",
+                "signTone": true
               },
               {
                 "id": "updated",
-                "label": "갱신 시각"
+                "label": "갱신 시각",
+                "hideBelow": "800px"
               },
               {
                 "id": "ccy",
-                "label": "통화"
+                "label": "통화",
+                "hideBelow": "800px"
               }
             ],
             "rows": [
@@ -783,6 +791,7 @@
                 "ccy": "GBP"
               }
             ],
+            "priorityFit": true,
             "rowDetails": [
               {
                 "title": "한빛테크 (HBT)",
@@ -904,7 +913,8 @@
                 "title": "Stonebridge Capital (STN)",
                 "body": "평균단가 £60.20 대비 현재가 £64.35로 +6.89%, 평가손익 +₩1,371,990입니다."
               }
-            ]
+            ],
+            "keepMarks": true
           }
         }
       ],
@@ -1569,10 +1579,10 @@
           "placeholder": "종목 포지션 검색",
           "filters": [
             "전체",
-            "EUR",
+            "USD",
+            "KRW",
             "GBP",
-            "HKD",
-            "JPY"
+            "EUR"
           ],
           "selected": 0
         },
@@ -1668,7 +1678,8 @@
           },
           "props": {
             "sortable": true,
-            "selectable": true
+            "selectable": true,
+            "responsive": "priority"
           },
           "content": {
             "title": "종목 포지션",
@@ -1679,31 +1690,38 @@
               },
               {
                 "id": "name",
-                "label": "이름"
+                "label": "이름",
+                "hideBelow": "800px"
               },
               {
                 "id": "price",
-                "label": "현재가"
+                "label": "현재가",
+                "hideBelow": "800px"
               },
               {
                 "id": "qty",
-                "label": "수량"
+                "label": "수량",
+                "hideBelow": "800px"
               },
               {
                 "id": "value",
-                "label": "평가금액(₩)"
+                "label": "평가금액(₩)",
+                "hideBelow": "800px"
               },
               {
                 "id": "pl",
-                "label": "손익(P/L)"
+                "label": "손익(P/L)",
+                "signTone": true
               },
               {
                 "id": "updated",
-                "label": "갱신 시각"
+                "label": "갱신 시각",
+                "hideBelow": "800px"
               },
               {
                 "id": "ccy",
-                "label": "통화"
+                "label": "통화",
+                "hideBelow": "800px"
               }
             ],
             "rows": [
@@ -2008,6 +2026,7 @@
                 "ccy": "GBP"
               }
             ],
+            "priorityFit": true,
             "rowDetails": [
               {
                 "title": "한빛테크 (HBT)",
@@ -2129,7 +2148,8 @@
                 "title": "Stonebridge Capital (STN)",
                 "body": "평균단가 £60.20 대비 현재가 £64.35로 +6.89%, 평가손익 +₩1,371,990입니다."
               }
-            ]
+            ],
+            "keepMarks": true
           }
         }
       ],
@@ -2142,10 +2162,10 @@
   "integrity": {
     "algorithm": "sha256",
     "files": {
-      "index.html": "efed8d96e98acb665e287bbc66b6680b9e4adad0e39a0d466ed805fae0a3f7fd",
-      "tokens.css": "93df518dc44615c0bc613c8eac24668dfb8e495b7b6349168e495f28745ae268",
+      "index.html": "3a2651e4546a9c273fdb0703111054e2cb6d354299f0c7dafacb41bb937ccb47",
+      "tokens.css": "93e0c2a313de60272d8a9d128b2875aebf1743ad34c414a12e7bbbf21d853ef8",
       "tokens.json": "f02553303ea569249729ed9f4b18c1838ce2c351f33de862120b141de32440fd",
-      "blueprint.json": "a4ba533cec6b6c98edd9b3630a64f3c6bda4891b3805580483504bb45d77ef81"
+      "blueprint.json": "cf70272adf794208b59edd34d8e6fb66e60c987bdccbc53a3cd465d80ed3561e"
     }
   }
 }

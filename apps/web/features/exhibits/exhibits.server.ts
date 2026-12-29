@@ -22,7 +22,7 @@ export type ExhibitRecord = {
   observations: {viewport: string; text: string}[];
   customRegions: string[]; customNote: string; toolkitGapRefs: string[]; gates: {[g: string]: Gate};
 };
-export type Gap = {id: string; gapType: string; title: string; repro: string; owner: string; acceptance: string};
+export type Gap = {id: string; gapType: string; title: string; repro: string; owner: string; acceptance: string; status: string; resolution: string};
 export type Alt = {id: string; of: string; note: string; picks: string[]; outputDigest: string; quality: string};
 type Viewport = {scrollWidth: number; clientWidth: number; height: number; images: number; overflowX: boolean; consoleErrors: number};
 export type Browser = {[w: string]: Viewport} & {axe?: {violations: {id: string; impact: string; nodes: number}[]; passes: number}; tabStops?: number};
@@ -37,7 +37,7 @@ export function candidateIds(): string[] {
 export function candidate(id: string) {
   if (!candidateIds().includes(id)) return null;
   const record = read<ExhibitRecord>(id, 'record.json');
-  const provenance = read<{picks: Pick[]; outputDigest: string; contractVersion: string; catalogVersion: string; index: {catalogDigest: string; indexDigest: string}; quality: {grade: string; score: number}; validation: {ok: boolean; warnings: string[]}; fileDigests: {[f: string]: string}; plan: {planDigest: string}; harmony?: {direction: {id: string}}}>(id, 'provenance.json');
+  const provenance = read<{picks: Pick[]; outputDigest: string; contractVersion: string; catalogVersion: string; index: {catalogDigest: string; indexDigest: string}; quality: {grade: string; score: number}; validation: {ok: boolean; warnings: string[]}; fileDigests: {[f: string]: string}; plan: {planDigest: string}; harmony?: {direction: {id: string}}; composed?: {renderRevision: string | null; renderRevisionNote?: string; refs: {id: string; ref: Ref | null}[]}}>(id, 'provenance.json');
   const blueprint = read<{materials?: {renderRevision?: string; subtokenSet?: string; families?: {[k: string]: string}; purposes?: {id: string}[]}}>(id, 'blueprint.json');
   const input = read<{args: {query: string; purpose: string; composition: string; alt: number; structure: object}; core: {version: string}}>(id, 'input.json');
   const browser = read<{[id: string]: Browser}>('browser-report.json')[id];

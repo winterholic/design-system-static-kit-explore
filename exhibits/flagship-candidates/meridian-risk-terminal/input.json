@@ -36,6 +36,13 @@
       "table": {
         "title": "종목 포지션",
         "paging": "all",
+        "filters": {
+          "by": "frequency"
+        },
+        "keepMarks": true,
+        "priorityColumns": [
+          "pl"
+        ],
         "columns": [
           {
             "id": "symbol",
@@ -59,7 +66,8 @@
           },
           {
             "id": "pl",
-            "label": "손익(P/L)"
+            "label": "손익(P/L)",
+            "signTone": true
           },
           {
             "id": "updated",

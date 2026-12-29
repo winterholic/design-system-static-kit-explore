@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 // 후보 재생성: 같은 입력 -> 같은 outputDigest. 사용: node scripts/flagship-candidates/generate.mjs [--core <패키지 디렉터리>] [--out exhibits/flagship-candidates] [--verify] [--alternatives]
-// Core는 ./compose 진입점이 있는 main(2.1.0)의 npm pack 결과를 푼 폴더다. 기본: vendor/core-compose/package.
+// Core는 ./compose 진입점이 있는 main(2.1.0)의 npm pack 결과를 푼 폴더다. 기본: node_modules/@winterholic/design-system-static-kit(vendor/core.tgz를 설치한 것).
 import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto'; import {fileURLToPath, pathToFileURL} from 'node:url';
 const here = path.dirname(fileURLToPath(import.meta.url)), root = path.resolve(here, '../..');
 const arg = (n, d) => { const i = process.argv.indexOf(n); return i < 0 ? d : process.argv[i + 1]; };
-const core = path.resolve(arg('--core', path.join(root, 'vendor/core-compose/package')));
+const core = path.resolve(arg('--core', path.join(root, 'node_modules/@winterholic/design-system-static-kit')));
 const out = path.resolve(arg('--out', path.join(root, 'exhibits/flagship-candidates')));
 const {runVertical, checkCompose} = await import(pathToFileURL(path.join(core, 'src/discovery/compose.mjs')).href);
 const {FINALS, ALTERNATIVES} = await import('./candidates.mjs');

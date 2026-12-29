@@ -35,6 +35,13 @@
         "table": {
           "title": "종목 포지션",
           "paging": "all",
+          "filters": {
+            "by": "frequency"
+          },
+          "keepMarks": true,
+          "priorityColumns": [
+            "pl"
+          ],
           "columns": [
             {
               "id": "symbol",
@@ -58,7 +65,8 @@
             },
             {
               "id": "pl",
-              "label": "손익(P/L)"
+              "label": "손익(P/L)",
+              "signTone": true
             },
             {
               "id": "updated",
@@ -529,8 +537,8 @@
     }
   },
   "index": {
-    "catalogDigest": "f063371eaba04509a8ec812e625b177dbf4011a029acb8ac649826c9f3e07b65",
-    "indexDigest": "cea2701edc61420876d9e69fa7fc3c663f07132c0bb533432eb90cbf5dbbb934",
+    "catalogDigest": "e0e98e0926296f7d758aff42b1d014e53e89f0b1450a306e403e77603ae04029",
+    "indexDigest": "daa6ff2914a8bf30418d15e488b23e46f1322d7ad901737f13111c703abad649",
     "dictionaryRevision": "ko-en-5"
   },
   "picks": [
@@ -666,7 +674,7 @@
   ],
   "discoverGaps": [],
   "plan": {
-    "planDigest": "5378ad8d510235fc443ecc17d32965f3f914b2328789b6d3c679c5733a167712",
+    "planDigest": "1af7ed9d6e8525775e961bcda0b13ea1b78f15e244678c895fd06294a99d29ba",
     "applied": [
       {
         "ref": "style-context:ledger",
@@ -768,6 +776,13 @@
         "table": {
           "title": "종목 포지션",
           "paging": "all",
+          "filters": {
+            "by": "frequency"
+          },
+          "keepMarks": true,
+          "priorityColumns": [
+            "pl"
+          ],
           "columns": [
             {
               "id": "symbol",
@@ -791,7 +806,8 @@
             },
             {
               "id": "pl",
-              "label": "손익(P/L)"
+              "label": "손익(P/L)",
+              "signTone": true
             },
             {
               "id": "updated",
@@ -1366,6 +1382,124 @@
     "findings": 0,
     "contractWarnings": []
   },
+  "composed": {
+    "renderRevision": null,
+    "renderRevisionNote": "Blueprint에 renderRevision이 기록되지 않았다(요청이 없었다): revision 비교가 모두 거짓이 되므로 responsive-6 이상 규칙은 적용되지 않는다. responsive-9로 간주하지 말 것",
+    "refs": [
+      {
+        "id": "background:plain-canvas",
+        "ref": {
+          "id": "background:plain-canvas",
+          "revision": "0.1.0",
+          "digest": "sha256:404aa39674fcb5f3011157c761db7b57daeff6cf8af20ba3b9ca4c5b99a3b172"
+        }
+      },
+      {
+        "id": "base-component:card-surface",
+        "ref": {
+          "id": "base-component:card-surface",
+          "revision": "0.1.0",
+          "digest": "sha256:3ea9b1cce4d2405d521d5a1e69dee7dbde2ad2f07c4167f29625a0fbfee3f412"
+        }
+      },
+      {
+        "id": "base-component:data-table",
+        "ref": {
+          "id": "base-component:data-table",
+          "revision": "0.1.0",
+          "digest": "sha256:09f100cd70594c9f63ca13b7ef5ec7c4e364419de8a6dd4c077aa036c54d7d18"
+        }
+      },
+      {
+        "id": "family:dense-enterprise",
+        "ref": {
+          "id": "family:dense-enterprise",
+          "revision": "0.1.0",
+          "digest": "sha256:46ceed44a4d1bc16e92dc50162b2dbe29bfb75b7529a90c82ff64ccc96616a3d"
+        }
+      },
+      {
+        "id": "family:quiet",
+        "ref": {
+          "id": "family:quiet",
+          "revision": "0.1.0",
+          "digest": "sha256:5815a0388c9a0753ad74deee2167f9fce21fa3184502326b2499529a277984a5"
+        }
+      },
+      {
+        "id": "media:square-tech",
+        "ref": {
+          "id": "media:square-tech",
+          "revision": "0.1.0",
+          "digest": "sha256:10ba344a813c99615b90c3feb6197649d43054498ed0a7250152af4ff207c7a7"
+        }
+      },
+      {
+        "id": "motion:snappy",
+        "ref": {
+          "id": "motion:snappy",
+          "revision": "0.1.0",
+          "digest": "sha256:58e6f62b325fcc5ad039d7264c5e22af875b8cedc589aff66dfc8db1a0e82caf"
+        }
+      },
+      {
+        "id": "palette:blueprint-tech",
+        "ref": {
+          "id": "palette:blueprint-tech",
+          "revision": "0.1.0",
+          "digest": "sha256:36e2a5085b00a7b9b7939587108680e9cdc05ddb54d073160f13e022dd39ae4c"
+        }
+      },
+      {
+        "id": "purpose:card.kpi",
+        "ref": {
+          "id": "purpose:card.kpi",
+          "revision": "1.0.0",
+          "digest": "sha256:554d6380d5ca4514ba4292393fbdb54d3ee0f03b185284c001ebfe719ff2d7d4"
+        }
+      },
+      {
+        "id": "purpose:table.business",
+        "ref": {
+          "id": "purpose:table.business",
+          "revision": "1.0.0",
+          "digest": "sha256:d3d11cc3c1f41a4f1f1d304f8022a668094f332258bd80fe5415ba91db9538bb"
+        }
+      },
+      {
+        "id": "style-context:ledger",
+        "ref": {
+          "id": "style-context:ledger",
+          "revision": "0.1.0",
+          "digest": "sha256:7e6c0307481d53b51aa717571c2cba55c77b56cc52f1e13538362a50c1a78654"
+        }
+      },
+      {
+        "id": "subtoken-set:data-dense",
+        "ref": {
+          "id": "subtoken-set:data-dense",
+          "revision": "0.1.0",
+          "digest": "sha256:bb5691b65f268f31b192b65c54a99e83c93c641dad2da1b93b887893c448cc11"
+        }
+      },
+      {
+        "id": "surface:hairline-panel",
+        "ref": {
+          "id": "surface:hairline-panel",
+          "revision": "0.1.0",
+          "digest": "sha256:2bb759bd1137023cd72c2366de162050bfd4ca94c2272ad51d9530d15fd03067"
+        }
+      },
+      {
+        "id": "type-system:work-insight",
+        "ref": {
+          "id": "type-system:work-insight",
+          "revision": "0.1.0",
+          "digest": "sha256:ab31f4de162708c8deb2a936d56657e550817e71b539c2685ca5b00d11dacce0"
+        }
+      }
+    ]
+  },
   "harmony": {
     "alt": 1,
     "intent": {
@@ -1452,11 +1586,11 @@
   "contractVersion": "1.3.0",
   "catalogVersion": "2.7.0",
   "fileDigests": {
-    "index.html": "efed8d96e98acb665e287bbc66b6680b9e4adad0e39a0d466ed805fae0a3f7fd",
-    "tokens.css": "93df518dc44615c0bc613c8eac24668dfb8e495b7b6349168e495f28745ae268",
+    "index.html": "3a2651e4546a9c273fdb0703111054e2cb6d354299f0c7dafacb41bb937ccb47",
+    "tokens.css": "93e0c2a313de60272d8a9d128b2875aebf1743ad34c414a12e7bbbf21d853ef8",
     "tokens.json": "f02553303ea569249729ed9f4b18c1838ce2c351f33de862120b141de32440fd",
-    "blueprint.json": "a4ba533cec6b6c98edd9b3630a64f3c6bda4891b3805580483504bb45d77ef81",
-    "compile-manifest.json": "1fb77b3aa66d831abcc55743a7528c72e634053af65568bf00a266e37a4e60b2"
+    "blueprint.json": "cf70272adf794208b59edd34d8e6fb66e60c987bdccbc53a3cd465d80ed3561e",
+    "compile-manifest.json": "69e92f5b2e2d8e613a2c81bb4f8b6d51452d6fce569d5ae6aa024315bf493f57"
   },
-  "outputDigest": "0f6fd95d49b5c6a476f0e6ae0bc4ac1b6cf55eace05a90001620f9936be0c438"
+  "outputDigest": "bbe92e6633ef9d6cd81ac907aeb3a4145619d5e7f6cd85bb7853f6226c0f4766"
 }

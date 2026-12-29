@@ -78,7 +78,9 @@ export function meridianContent({kpis = true, rowDetails = false, list = false} 
     table: {
       title: '종목 포지션',
       paging: 'all',
-      columns: [{id: 'symbol', label: '종목'}, {id: 'name', label: '이름'}, {id: 'price', label: '현재가'}, {id: 'qty', label: '수량'}, {id: 'value', label: '평가금액(₩)'}, {id: 'pl', label: '손익(P/L)'}, {id: 'updated', label: '갱신 시각'}, {id: 'ccy', label: '통화'}],
+      // r2(ADR v2-0013): 칩은 많이 나온 통화 순, ★ 줄바꿈 방지, 좁은 폭(≤800px)에서는 종목+손익만 두고 나머지는 행 상세로 본다.
+      filters: {by: 'frequency'}, keepMarks: true, priorityColumns: ['pl'],
+      columns: [{id: 'symbol', label: '종목'}, {id: 'name', label: '이름'}, {id: 'price', label: '현재가'}, {id: 'qty', label: '수량'}, {id: 'value', label: '평가금액(₩)'}, {id: 'pl', label: '손익(P/L)', signTone: true}, {id: 'updated', label: '갱신 시각'}, {id: 'ccy', label: '통화'}],
       rows: s.ps.map(p => row(p, total)),
     },
     footer: {note: `© 2026 Meridian · 가상 종목과 가정 환율로 만든 시연 화면입니다 · 기준일 ${AS_OF}`},
