@@ -76,3 +76,6 @@ EV2-00 실제 운영 URL/배포 digest/main/build inputs 비교, 전체 전시 i
 
 ## 9. 공통 재료 및 견본 체계 연계 (2026-12-29)
 [Material System V2](https://github.com/winterholic/design-system-static-kit-core/blob/main/docs/MATERIAL-SYSTEM-V2.md)의 S1–S6 specimen/lineage 규약을 적용한다. S6는 실제 승인된 Flagship의 정확한 사용 재료에만 backlink를 연결한다. 동일 작품을 여러 재료의 실제 적용 사례로 보여줄 수 있으나 작품 수나 독립 재료 수로 중복 집계하지 않는다. Core·package·renderer·fixture·asset·font·deployment digest를 추적하고 stale evidence는 재검증 전 승인 상태에서 제외한다. 기존 G3+ 외부 경쟁력과 비교 실험은 그대로 유지한다.
+
+## 10. 실제 품질 사례 및 통합 검수
+[Gold Quality Casebook](https://github.com/winterholic/design-system-static-kit-core/blob/main/docs/material-v2/GOLD-QUALITY-CASEBOOK.md) 및 [Integration & Delivery](https://github.com/winterholic/design-system-static-kit-core/blob/main/docs/material-v2/INTEGRATION-AND-DELIVERY.md)의 실제 과업, 실패 대조, evidence 및 release tuple을 사용한다. 기존 G3+ 및 human review를 유지하며 사례집의 설계 문서나 후보 수를 실제 전시 승인으로 계산하지 않는다.
