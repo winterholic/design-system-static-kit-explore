@@ -3,7 +3,7 @@
     "390": {
       "scrollWidth": 390,
       "clientWidth": 390,
-      "height": 12867,
+      "height": 3726,
       "images": 0,
       "overflowX": false,
       "consoleErrors": 0
@@ -11,7 +11,7 @@
     "768": {
       "scrollWidth": 768,
       "clientWidth": 768,
-      "height": 10720,
+      "height": 3054,
       "images": 0,
       "overflowX": false,
       "consoleErrors": 0
@@ -19,20 +19,14 @@
     "1440": {
       "scrollWidth": 1440,
       "clientWidth": 1440,
-      "height": 6898,
+      "height": 1741,
       "images": 0,
       "overflowX": false,
       "consoleErrors": 0
     },
     "axe": {
-      "violations": [
-        {
-          "id": "heading-order",
-          "impact": "moderate",
-          "nodes": 1
-        }
-      ],
-      "passes": 47
+      "violations": [],
+      "passes": 45
     },
     "tabStops": 12,
     "hasSortHeader": false
@@ -49,7 +43,7 @@
     "768": {
       "scrollWidth": 768,
       "clientWidth": 768,
-      "height": 3884,
+      "height": 3003,
       "images": 0,
       "overflowX": false,
       "consoleErrors": 0

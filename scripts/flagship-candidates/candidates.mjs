@@ -8,14 +8,15 @@ const t02 = (over = {}, content = {kpis: true}) => ({query: T02_QUERY, purpose: 
 const t04 = (over = {}, structure = {}) => ({query: T04_QUERY, purpose: 'creative-portfolio', composition: 'seeded', selection: 'harmonious', alt: 0, content: northlineContent(), structure: {pattern: 'portfolio-showcase', shell: 'masthead', featured: 'first', renderRevision: 'responsive-10', ...structure}, ...over});
 
 export const FINALS = [
-  {id: 'meridian-risk-terminal', task: 'T02', title: 'Meridian 포지션 위험 터미널', args: t02({alt: 1}, {kpis: true, rowDetails: true})},
+  {id: 'meridian-risk-terminal', task: 'T02', title: 'Meridian 포지션 위험 터미널', args: t02({alt: 1})},
   {id: 'northline-architecture', task: 'T04', title: 'Northline 건축 스튜디오', args: t04({alt: 0})},
 ];
 
 // 비교한 대안(최종 선택 전 실제로 조립·렌더한 것). id는 결정 기록의 이름이다.
 export const ALTERNATIVES = [
   {of: 'T02', id: 't02-alt0-insight', note: '조화 1순위 방향(insight/ocean-cool), 행 상세 없음', args: t02({alt: 0})},
-  {of: 'T02', id: 't02-alt1-ledger-nodetail', note: '선택 방향(ledger)에서 행 상세만 뺀 구조 변형, r2 옵션 적용(390 문서 2622px, 좁은 폭에서 숨긴 열 값에 닿을 길이 없음)', args: t02({alt: 1})},
+  {of: 'T02', id: 't02-alt1-ledger-nodetail', note: 'r3 최종과 같은 방향에서 접기 없이 행 상세도 없는 변형(390 문서 2622px, 좁은 폭에서 숨긴 열 값에 닿을 길이 없음)', args: (() => { const a = t02({alt: 1}); delete a.content.table.hiddenColumns; return a; })()},
+  {of: 'T02', id: 't02-r2-rowdetails', note: 'r2 최종(행 상세 30개, 접기 없음, h4 구역으로 axe heading-order 1건; 390 12867px)', args: t02({alt: 1}, {kpis: true, rowDetails: true, fold: false})},
   {of: 'T02', id: 't02-alt2-wine', note: '조화 대안 2(wine/clay-earth)', args: t02({alt: 2})},
   {of: 'T02', id: 't02-alt3-cafe', note: '조화 대안 3(cafe/cedar-woodland)', args: t02({alt: 3})},
   {of: 'T02', id: 't02-light-list', note: '라이트 질의, KPI 대신 위험 목록(list) 구성', args: t02({query: '차분하고 정밀한 금융 업무 터미널 라이트'}, {kpis: false, list: true})},
@@ -23,5 +24,5 @@ export const ALTERNATIVES = [
   {of: 'T04', id: 't04-alt2-gallery', note: '조화 대안 2(gallery/alabaster-pure)', args: t04({alt: 2})},
   {of: 'T04', id: 't04-topbar-nofeatured', note: '구조 변형: topbar 셸(정적 데모 띠 없음, masthead 성격 상실). r2 옵션 적용', args: t04({alt: 0}, {shell: 'topbar', featured: 'none'})},
   // r2 대안(Core W30 옵션 비교)
-  {of: 'T02', id: 't02-r2-r10', note: 'r2 옵션 + structure.renderRevision responsive-10(768 짧아지나 390 길어지고 상단 내비가 아이콘만 남음)', args: (() => { const a = t02({alt: 1}, {kpis: true, rowDetails: true}); a.structure.renderRevision = 'responsive-10'; return a; })()},
+  {of: 'T02', id: 't02-r2-r10', note: 'r3 최종 + structure.renderRevision responsive-10(접기 유지: 768 짧아지나 390은 카드 행이라 최종보다 길고 상단 내비가 아이콘만 남음)', args: (() => { const a = t02({alt: 1}); a.structure.renderRevision = 'responsive-10'; return a; })()},
 ];

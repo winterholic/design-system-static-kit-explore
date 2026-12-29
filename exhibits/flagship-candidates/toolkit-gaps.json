@@ -37,7 +37,7 @@
   "owner": "core 표",
   "acceptance": "선택한 한 행만 보이는 master-detail 또는 접이식 상세",
   "status": "open",
-  "resolution": "Core가 보류(ADR 14항). 30행 rowDetails가 390 문서를 12,867px로 만듦. rowDetails를 빼면 2,622px(대안 렌더)이나 숨긴 열 값에 닿을 길이 없어짐"
+  "resolution": "행 상세는 접기(hiddenColumns:'fold')로 대체해 Meridian 390 12,867→3,726px. 정렬과 함께 쓰는 master-detail은 여전히 없음(Core 보류). 행 상세 문장의 평균단가·평가손익(₩)은 표 8열 상한(TG-05) 때문에 화면에서 빠짐"
  },
  {
   "id": "TG-05",
@@ -166,8 +166,8 @@
   "repro": "meridian index.html: <h4 class=\"pf-row-details-title\">행 상세</h4>가 h1 직후. rowDetails를 쓰는 모든 표에서 재현",
   "owner": "core 표 패밀리 rowDetails",
   "acceptance": "제목 단계가 건너뛰지 않는다(축 검사 0건)",
-  "status": "open",
-  "resolution": "이번에도 남음. 후처리하지 않음(custom 0 유지)"
+  "status": "resolved",
+  "resolution": "r3: 행 상세를 쓰지 않아 해소(axe 0). Core rowDetailsLevel 옵션도 있으나 쓰지 않음(rowDetailsLevel:2로 axe 0은 Core 증거로 확인)"
  },
  {
   "id": "TG-18",
@@ -176,8 +176,8 @@
   "repro": "northline index.html 맨 위 <p class=\"kit-dateline\">. Core src/render/shell.mjs:36에 문구가 고정돼 있고 content·chrome 입력으로 끌 수 없음(b.shell===masthead && !ad 조건뿐). topbar 셸로 바꾸면 사라지나 masthead 성격을 잃음",
   "owner": "core 셸 렌더러",
   "acceptance": "dateline 문구를 입력으로 바꾸거나 끄는 옵션(제품 결과물에 데모 표식이 남지 않게)",
-  "status": "open",
-  "resolution": "끄는 입력을 Core에서 찾지 못함. 미완료"
+  "status": "resolved",
+  "resolution": "r3: Core content.dateline으로 Northline은 사용자 콘텐츠 문구, Meridian은 false. '정적 데모' 문자열이 결과물에 없음(산출물 검색 0건)"
  },
  {
   "id": "TG-19",
@@ -187,7 +187,7 @@
   "owner": "core 렌더 revision",
   "acceptance": "revision을 올려도 좁은 폭 표 행 높이가 늘지 않거나 행 높이를 고르는 입력",
   "status": "open",
-  "resolution": "Meridian은 r10 기각(대안 렌더 t02-r2-r10 참고)"
+  "resolution": "Meridian은 접기 + r10(대안 t02-r2-r10)도 390 6,577px로 최종 3,726px보다 길어 r10 기각. Core가 카드 행 높이 입력을 만들지 않음(미완료)"
  },
  {
   "id": "TG-20",
@@ -196,8 +196,8 @@
   "repro": "meridian에서 rowDetails를 빼면 ≤800px에서 이름·현재가·수량·평가금액·시각·통화가 어디에도 보이지 않음(2,622px)",
   "owner": "core 표 패밀리",
   "acceptance": "숨긴 열을 접어 보거나 행 단위로 한 줄 요약하는 입력(문서가 길어지지 않는 방식)",
-  "status": "open",
-  "resolution": "관찰만. 고치지 않음"
+  "status": "resolved",
+  "resolution": "r3: hiddenColumns:'fold'로 390·768에서 행마다 '나머지 열'을 열어 숨은 열 값에 닿음(키보드 Enter 확인, 스크린리더는 확인 못함)"
  },
  {
   "id": "TG-21",
@@ -206,7 +206,7 @@
   "repro": "northline 렌더 768: 대표 작업 전폭, 2열 두 줄, 마지막 \"외부 계단\"이 전폭(r10을 줘도 그대로)",
   "owner": "core 갤러리 masonry",
   "acceptance": "2열 구간에서 홀수 마지막 작업이 전폭이 되지 않는다",
-  "status": "open",
-  "resolution": "Core ADR v2-0013도 미완료로 명시. 이번 렌더에서 그대로 관찰됨"
+  "status": "resolved",
+  "resolution": "r3: Core responsive-10 갤러리 규칙으로 Northline 768이 2+2+2(관찰)"
  }
 ]

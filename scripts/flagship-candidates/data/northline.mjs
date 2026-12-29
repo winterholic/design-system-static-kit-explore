@@ -12,6 +12,7 @@ export function northlineContent({featured = true} = {}) {
     name: 'Northline',
     nav: [{label: '작업', icon: 'image', anchor: 'work'}, {label: '프로젝트 목록·크레딧', icon: 'list', anchor: 'index'}],
     title: '빛과 하중이 이야기하는 건물',
+    dateline: '오슬로 · 서울 · 건축 스튜디오', // 제작 메타(정적 데모) 대신 사용자 콘텐츠에 맞는 띠 문구(ADR v2-0014)
     description: '오슬로와 서울 · 주거, 문화시설, 리노베이션 · 2011년부터',
     hero: {
       eyebrow: '건축 스튜디오',

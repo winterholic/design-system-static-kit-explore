@@ -7,6 +7,7 @@
     "request": {
       "content": {
         "name": "Meridian",
+        "dateline": false,
         "title": "포지션 위험 터미널",
         "description": "보유 30종목, 평가금액 6.8억원(가정 환율). 손실 종목 12개이며 Solaire Grid가 −13.86%로 가장 큽니다. ★는 관심목록입니다.",
         "nav": [
@@ -42,6 +43,7 @@
           "priorityColumns": [
             "pl"
           ],
+          "hiddenColumns": "fold",
           "columns": [
             {
               "id": "symbol",
@@ -378,128 +380,6 @@
               "updated": "2026-12-29 16:30",
               "ccy": "GBP"
             }
-          ],
-          "rowDetails": [
-            {
-              "title": "한빛테크 (HBT)",
-              "body": "평균단가 ₩79,600 대비 현재가 ₩84,200로 +5.78%, 평가손익 +₩1,426,000입니다."
-            },
-            {
-              "title": "동해에너지 (DHE)",
-              "body": "평균단가 ₩36,400 대비 현재가 ₩31,850로 −12.50%, 평가손익 −₩5,460,000입니다."
-            },
-            {
-              "title": "새롬반도체 (SRM)",
-              "body": "평균단가 ₩131,000 대비 현재가 ₩152,300로 +16.26%, 평가손익 +₩2,982,000입니다."
-            },
-            {
-              "title": "북극물류 (BGL)",
-              "body": "평균단가 ₩12,950 대비 현재가 ₩12,480로 −3.63%, 평가손익 −₩1,222,000입니다."
-            },
-            {
-              "title": "미래헬스 (MRH)",
-              "body": "평균단가 ₩41,800 대비 현재가 ₩47,100로 +12.68%, 평가손익 +₩2,226,000입니다."
-            },
-            {
-              "title": "Norland Robotics (NLR)",
-              "body": "평균단가 $162.10 대비 현재가 $184.35로 +13.73%, 평가손익 +₩2,916,975입니다."
-            },
-            {
-              "title": "Quartzline Systems (QTX)",
-              "body": "평균단가 $78.25 대비 현재가 $71.80로 −8.24%, 평가손익 −₩1,869,210입니다."
-            },
-            {
-              "title": "Harven Biologics (HVN)",
-              "body": "평균단가 $41.90 대비 현재가 $36.42로 −13.08%, 평가손익 −₩2,873,712입니다."
-            },
-            {
-              "title": "Alcove Cloud (ALC)",
-              "body": "평균단가 $255.40 대비 현재가 $312.60로 +22.40%, 평가손익 +₩3,473,184입니다."
-            },
-            {
-              "title": "Pierwater Utilities (PWR)",
-              "body": "평균단가 $57.30 대비 현재가 $58.15로 +1.48%, 평가손익 +₩304,980입니다."
-            },
-            {
-              "title": "Skyfold Aerospace (SKY)",
-              "body": "평균단가 $139.70 대비 현재가 $128.90로 −7.73%, 평가손익 −₩1,266,840입니다."
-            },
-            {
-              "title": "Kamosu Precision (KMS)",
-              "body": "평균단가 ¥4,980 대비 현재가 ¥5,420로 +8.84%, 평가손익 +₩2,833,600입니다."
-            },
-            {
-              "title": "東雲化学 (TOU)",
-              "body": "평균단가 ¥3,105 대비 현재가 ¥2,874로 −7.44%, 평가손익 −₩2,337,720입니다."
-            },
-            {
-              "title": "Nishikaze Foods (NSK)",
-              "body": "평균단가 ¥1,802 대비 현재가 ¥1,936로 +7.44%, 평가손익 +₩1,972,480입니다."
-            },
-            {
-              "title": "Yamatsuki Rail (YMT)",
-              "body": "평균단가 ¥8,410 대비 현재가 ¥8,830로 +4.99%, 평가손익 +₩927,360입니다."
-            },
-            {
-              "title": "Ardelle Luxe (ARD)",
-              "body": "평균단가 €548.90 대비 현재가 €612.40로 +11.57%, 평가손익 +₩2,081,530입니다."
-            },
-            {
-              "title": "Vandermeer Optics (VND)",
-              "body": "평균단가 €301.60 대비 현재가 €285.15로 −5.45%, 평가손익 −₩1,176,504입니다."
-            },
-            {
-              "title": "Brekke Marine (BRK)",
-              "body": "평균단가 €41.20 대비 현재가 €43.78로 +6.26%, 평가손익 +₩1,268,586입니다."
-            },
-            {
-              "title": "Solaire Grid (SOL)",
-              "body": "평균단가 €22.80 대비 현재가 €19.64로 −13.86%, 평가손익 −₩4,237,560입니다."
-            },
-            {
-              "title": "Wildmoor Brewing (WLD)",
-              "body": "평균단가 £28.65 대비 현재가 £31.20로 +8.90%, 평가손익 +₩1,863,540입니다."
-            },
-            {
-              "title": "Cranmoor Insurance (CRN)",
-              "body": "평균단가 £14.10 대비 현재가 £14.92로 +5.82%, 평가손익 +₩1,854,840입니다."
-            },
-            {
-              "title": "Torquay Mining (TRQ)",
-              "body": "평균단가 £9.74 대비 현재가 £8.46로 −13.14%, 평가손익 −₩4,677,120입니다."
-            },
-            {
-              "title": "Helixon Pharma (HLX)",
-              "body": "평균단가 £118.30 대비 현재가 £105.80로 −10.57%, 평가손익 −₩1,522,500입니다."
-            },
-            {
-              "title": "龍港貿易 (LNG)",
-              "body": "평균단가 HK$52.30 대비 현재가 HK$58.70로 +12.24%, 평가손익 +₩1,019,520입니다."
-            },
-            {
-              "title": "Jadeport Holdings (JDE)",
-              "body": "평균단가 HK$24.80 대비 현재가 HK$23.15로 −6.65%, 평가손익 −₩700,920입니다."
-            },
-            {
-              "title": "Seawatch Logistics (SWT)",
-              "body": "평균단가 HK$133.90 대비 현재가 HK$142.40로 +6.35%, 평가손익 +₩466,395입니다."
-            },
-            {
-              "title": "Capella Mobility (CPL)",
-              "body": "평균단가 $19.35 대비 현재가 $22.90로 +18.35%, 평가손익 +₩3,184,350입니다."
-            },
-            {
-              "title": "Orbitel Networks (ORB)",
-              "body": "평균단가 $104.20 대비 현재가 $94.55로 −9.26%, 평가손익 −₩2,397,060입니다."
-            },
-            {
-              "title": "그로브푸드 (GRV)",
-              "body": "평균단가 ₩17,100 대비 현재가 ₩18,640로 +9.01%, 평가손익 +₩2,772,000입니다."
-            },
-            {
-              "title": "Stonebridge Capital (STN)",
-              "body": "평균단가 £60.20 대비 현재가 £64.35로 +6.89%, 평가손익 +₩1,371,990입니다."
-            }
           ]
         },
         "footer": {
@@ -537,8 +417,8 @@
     }
   },
   "index": {
-    "catalogDigest": "e0e98e0926296f7d758aff42b1d014e53e89f0b1450a306e403e77603ae04029",
-    "indexDigest": "daa6ff2914a8bf30418d15e488b23e46f1322d7ad901737f13111c703abad649",
+    "catalogDigest": "0ffe3b681af46768322b214b01875e1632ef780ebd0e37cd2a69f5518169f61f",
+    "indexDigest": "4f1d44b113174610014946e380a8fdb67c4cc812294968ad6dc64efe1d6a77b4",
     "dictionaryRevision": "ko-en-5"
   },
   "picks": [
@@ -674,7 +554,7 @@
   ],
   "discoverGaps": [],
   "plan": {
-    "planDigest": "1af7ed9d6e8525775e961bcda0b13ea1b78f15e244678c895fd06294a99d29ba",
+    "planDigest": "dcb6ca547b2d20fbb5c6a082a4a0f7f1443cd444c68ace19a286e828a37912c2",
     "applied": [
       {
         "ref": "style-context:ledger",
@@ -748,6 +628,7 @@
       "composition": "workbench",
       "content": {
         "name": "Meridian",
+        "dateline": false,
         "title": "포지션 위험 터미널",
         "description": "보유 30종목, 평가금액 6.8억원(가정 환율). 손실 종목 12개이며 Solaire Grid가 −13.86%로 가장 큽니다. ★는 관심목록입니다.",
         "nav": [
@@ -783,6 +664,7 @@
           "priorityColumns": [
             "pl"
           ],
+          "hiddenColumns": "fold",
           "columns": [
             {
               "id": "symbol",
@@ -1118,128 +1000,6 @@
               "pl": "+6.89%",
               "updated": "2026-12-29 16:30",
               "ccy": "GBP"
-            }
-          ],
-          "rowDetails": [
-            {
-              "title": "한빛테크 (HBT)",
-              "body": "평균단가 ₩79,600 대비 현재가 ₩84,200로 +5.78%, 평가손익 +₩1,426,000입니다."
-            },
-            {
-              "title": "동해에너지 (DHE)",
-              "body": "평균단가 ₩36,400 대비 현재가 ₩31,850로 −12.50%, 평가손익 −₩5,460,000입니다."
-            },
-            {
-              "title": "새롬반도체 (SRM)",
-              "body": "평균단가 ₩131,000 대비 현재가 ₩152,300로 +16.26%, 평가손익 +₩2,982,000입니다."
-            },
-            {
-              "title": "북극물류 (BGL)",
-              "body": "평균단가 ₩12,950 대비 현재가 ₩12,480로 −3.63%, 평가손익 −₩1,222,000입니다."
-            },
-            {
-              "title": "미래헬스 (MRH)",
-              "body": "평균단가 ₩41,800 대비 현재가 ₩47,100로 +12.68%, 평가손익 +₩2,226,000입니다."
-            },
-            {
-              "title": "Norland Robotics (NLR)",
-              "body": "평균단가 $162.10 대비 현재가 $184.35로 +13.73%, 평가손익 +₩2,916,975입니다."
-            },
-            {
-              "title": "Quartzline Systems (QTX)",
-              "body": "평균단가 $78.25 대비 현재가 $71.80로 −8.24%, 평가손익 −₩1,869,210입니다."
-            },
-            {
-              "title": "Harven Biologics (HVN)",
-              "body": "평균단가 $41.90 대비 현재가 $36.42로 −13.08%, 평가손익 −₩2,873,712입니다."
-            },
-            {
-              "title": "Alcove Cloud (ALC)",
-              "body": "평균단가 $255.40 대비 현재가 $312.60로 +22.40%, 평가손익 +₩3,473,184입니다."
-            },
-            {
-              "title": "Pierwater Utilities (PWR)",
-              "body": "평균단가 $57.30 대비 현재가 $58.15로 +1.48%, 평가손익 +₩304,980입니다."
-            },
-            {
-              "title": "Skyfold Aerospace (SKY)",
-              "body": "평균단가 $139.70 대비 현재가 $128.90로 −7.73%, 평가손익 −₩1,266,840입니다."
-            },
-            {
-              "title": "Kamosu Precision (KMS)",
-              "body": "평균단가 ¥4,980 대비 현재가 ¥5,420로 +8.84%, 평가손익 +₩2,833,600입니다."
-            },
-            {
-              "title": "東雲化学 (TOU)",
-              "body": "평균단가 ¥3,105 대비 현재가 ¥2,874로 −7.44%, 평가손익 −₩2,337,720입니다."
-            },
-            {
-              "title": "Nishikaze Foods (NSK)",
-              "body": "평균단가 ¥1,802 대비 현재가 ¥1,936로 +7.44%, 평가손익 +₩1,972,480입니다."
-            },
-            {
-              "title": "Yamatsuki Rail (YMT)",
-              "body": "평균단가 ¥8,410 대비 현재가 ¥8,830로 +4.99%, 평가손익 +₩927,360입니다."
-            },
-            {
-              "title": "Ardelle Luxe (ARD)",
-              "body": "평균단가 €548.90 대비 현재가 €612.40로 +11.57%, 평가손익 +₩2,081,530입니다."
-            },
-            {
-              "title": "Vandermeer Optics (VND)",
-              "body": "평균단가 €301.60 대비 현재가 €285.15로 −5.45%, 평가손익 −₩1,176,504입니다."
-            },
-            {
-              "title": "Brekke Marine (BRK)",
-              "body": "평균단가 €41.20 대비 현재가 €43.78로 +6.26%, 평가손익 +₩1,268,586입니다."
-            },
-            {
-              "title": "Solaire Grid (SOL)",
-              "body": "평균단가 €22.80 대비 현재가 €19.64로 −13.86%, 평가손익 −₩4,237,560입니다."
-            },
-            {
-              "title": "Wildmoor Brewing (WLD)",
-              "body": "평균단가 £28.65 대비 현재가 £31.20로 +8.90%, 평가손익 +₩1,863,540입니다."
-            },
-            {
-              "title": "Cranmoor Insurance (CRN)",
-              "body": "평균단가 £14.10 대비 현재가 £14.92로 +5.82%, 평가손익 +₩1,854,840입니다."
-            },
-            {
-              "title": "Torquay Mining (TRQ)",
-              "body": "평균단가 £9.74 대비 현재가 £8.46로 −13.14%, 평가손익 −₩4,677,120입니다."
-            },
-            {
-              "title": "Helixon Pharma (HLX)",
-              "body": "평균단가 £118.30 대비 현재가 £105.80로 −10.57%, 평가손익 −₩1,522,500입니다."
-            },
-            {
-              "title": "龍港貿易 (LNG)",
-              "body": "평균단가 HK$52.30 대비 현재가 HK$58.70로 +12.24%, 평가손익 +₩1,019,520입니다."
-            },
-            {
-              "title": "Jadeport Holdings (JDE)",
-              "body": "평균단가 HK$24.80 대비 현재가 HK$23.15로 −6.65%, 평가손익 −₩700,920입니다."
-            },
-            {
-              "title": "Seawatch Logistics (SWT)",
-              "body": "평균단가 HK$133.90 대비 현재가 HK$142.40로 +6.35%, 평가손익 +₩466,395입니다."
-            },
-            {
-              "title": "Capella Mobility (CPL)",
-              "body": "평균단가 $19.35 대비 현재가 $22.90로 +18.35%, 평가손익 +₩3,184,350입니다."
-            },
-            {
-              "title": "Orbitel Networks (ORB)",
-              "body": "평균단가 $104.20 대비 현재가 $94.55로 −9.26%, 평가손익 −₩2,397,060입니다."
-            },
-            {
-              "title": "그로브푸드 (GRV)",
-              "body": "평균단가 ₩17,100 대비 현재가 ₩18,640로 +9.01%, 평가손익 +₩2,772,000입니다."
-            },
-            {
-              "title": "Stonebridge Capital (STN)",
-              "body": "평균단가 £60.20 대비 현재가 £64.35로 +6.89%, 평가손익 +₩1,371,990입니다."
             }
           ]
         },
@@ -1463,7 +1223,7 @@
         "ref": {
           "id": "purpose:table.business",
           "revision": "1.0.0",
-          "digest": "sha256:d3d11cc3c1f41a4f1f1d304f8022a668094f332258bd80fe5415ba91db9538bb"
+          "digest": "sha256:d124be15a2844a8de278ab7a8da02406b3f5e1749bb2c156553a041ffde9cb8e"
         }
       },
       {
@@ -1586,11 +1346,11 @@
   "contractVersion": "1.3.0",
   "catalogVersion": "2.7.0",
   "fileDigests": {
-    "index.html": "3a2651e4546a9c273fdb0703111054e2cb6d354299f0c7dafacb41bb937ccb47",
-    "tokens.css": "93e0c2a313de60272d8a9d128b2875aebf1743ad34c414a12e7bbbf21d853ef8",
+    "index.html": "044a382eb74f106c1329a8b2a12849ec75acb328431287ea19378df5e6588969",
+    "tokens.css": "1b60273337a3031f5b74a59d5211c70aad400c20863239f3de43d10fe51f7eda",
     "tokens.json": "f02553303ea569249729ed9f4b18c1838ce2c351f33de862120b141de32440fd",
-    "blueprint.json": "cf70272adf794208b59edd34d8e6fb66e60c987bdccbc53a3cd465d80ed3561e",
-    "compile-manifest.json": "69e92f5b2e2d8e613a2c81bb4f8b6d51452d6fce569d5ae6aa024315bf493f57"
+    "blueprint.json": "34fdb1d5e039e6b2e81d5c13d72b43c1260963b82a8f4b2bb6d7c28e637c7cc8",
+    "compile-manifest.json": "bce4f090985e4de49002f964975184d8f3f144a1fbeda0075218052ea8608454"
   },
-  "outputDigest": "bbe92e6633ef9d6cd81ac907aeb3a4145619d5e7f6cd85bb7853f6226c0f4766"
+  "outputDigest": "c42729b77c83ddc9c4617ab0f57b3f69a9ed14645a1d21a3e0bdaeb2792b4478"
 }
