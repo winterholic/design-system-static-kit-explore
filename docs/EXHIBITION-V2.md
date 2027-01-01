@@ -85,3 +85,7 @@ EV2-00 실제 운영 URL/배포 digest/main/build inputs 비교, 전체 전시 i
 
 ## Performance V2 연계 (2026-12-29, 설계)
 [Performance Architecture V2](https://github.com/winterholic/design-system-static-kit-core/blob/main/docs/PERFORMANCE-ARCHITECTURE-V2.md) · [Artifact & Distribution](https://github.com/winterholic/design-system-static-kit-core/blob/main/docs/performance-v2/ARTIFACT-DISTRIBUTION.md). PF2-04/09/12: actual approved previews served as pinned artifacts, no routine request-time compile per gallery card; retain true interactive detail, compare quality/behavior and existing deep links, actual deployment parity. 기존 기능과 실제 품질 유지, static-first/local-first, 별도 backend/DB 기본 도입 금지. 제품 구현 및 성능 검증/배포 미완료.
+
+## 12. Material-first Presentation (2027-01-01)
+
+[Material-first Presentation 공통 실행 규약](https://github.com/winterholic/design-system-static-kit-core/blob/main/docs/MATERIAL-SYSTEM-V2.md#10-material-first-presentation--전-영역-전시탐색비교-리팩토링-2027-01-01)과 연계한다. Explore에서는 완성 작품 자체가 선택 대상이므로 전체 페이지(P1로서의 P4 작품)를 충분한 크기로 보여 준다. 목록의 대표 이미지에서 장르별 정보 위계·구도·색·표현의 정체성이 확인되어야 하고 상세에서 실제 폭/확대/모바일/상태/동작/재현성을 확인할 수 있어야 한다. 상세 crop은 보조 근거로 표시하며 전체 작품인 척하지 않는다. Components 등의 단독 실물 목록에는 전체 작품을 대체 프리뷰로 제공하지 않고, 실제 사용 사례 링크로만 연결한다. 기존 예시물과 승인 후보를 전수 분류하고 최신 Core/실제 렌더 증거 및 기존 G3/G3+ 평가와 별개로 전시 적합성을 검증한다.
