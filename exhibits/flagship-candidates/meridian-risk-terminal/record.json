@@ -157,5 +157,33 @@
   }
  },
  "customRegions": [],
- "customNote": "툴킷 밖에서 손댄 영역 0: 산출 파일을 후처리하지 않았고 content·structure·재료 선택은 Core compose 입력이다. 입력 콘텐츠 자체(가상 종목·문구)는 사람이 쓴 데이터다."
+ "customNote": "툴킷 밖에서 손댄 영역 0: 산출 파일을 후처리하지 않았고 content·structure·재료 선택은 Core compose 입력이다. 입력 콘텐츠 자체(가상 종목·문구)는 사람이 쓴 데이터다.",
+ "presentation": {
+  "form": "landscape-dense",
+  "primaryWidth": 1440,
+  "mobileWidth": 390,
+  "zoom": [
+   {
+    "id": "kpi",
+    "label": "머리말·지표 4개",
+    "x": 0,
+    "y": 0,
+    "note": "좌측 rail, 제목, 지표 카드"
+   },
+   {
+    "id": "charts",
+    "label": "통화 노출·손익 분포",
+    "x": 110,
+    "y": 330,
+    "note": "가로 막대와 히스토그램, 손실 상위 목록"
+   },
+   {
+    "id": "table",
+    "label": "검색·칩·표",
+    "x": 110,
+    "y": 760,
+    "note": "30행 표의 머리와 첫 행"
+   }
+  ]
+ }
 }

@@ -1,0 +1,10 @@
+export type FormId = 'landscape-dense' | 'landscape' | 'portrait' | 'mobile';
+export type Form = {id: FormId; label: string; primary: 'desktop' | 'mobile'; span: number; why: string};
+export const FORMS: Readonly<Record<FormId, Form>>;
+export const FORM_IDS: readonly FormId[];
+export const DEVICE_WIDTH: Readonly<{desktop: number; mobile: number}>;
+export function formOfTemplate(template: string, pageType: string): FormId;
+export function formOfExhibit(record: {presentation?: {form?: string}} | null | undefined): {form: FormId; declared: boolean};
+export function gridSpan(form: string): number;
+export const CLASSIFIED: Readonly<{dense: readonly string[]; mobile: readonly string[]; portrait: readonly string[]}>;
+export const gridSpanNarrow: (form: string) => 1 | 2;

@@ -142,5 +142,33 @@
   }
  },
  "customRegions": [],
- "customNote": "툴킷 밖에서 손댄 영역 0: 산출 파일을 후처리하지 않았고 content·structure·재료 선택은 Core compose 입력이다. 입력 콘텐츠 자체(가상 종목·문구)는 사람이 쓴 데이터다."
+ "customNote": "툴킷 밖에서 손댄 영역 0: 산출 파일을 후처리하지 않았고 content·structure·재료 선택은 Core compose 입력이다. 입력 콘텐츠 자체(가상 종목·문구)는 사람이 쓴 데이터다.",
+ "presentation": {
+  "form": "landscape",
+  "primaryWidth": 1440,
+  "mobileWidth": 390,
+  "zoom": [
+   {
+    "id": "hero",
+    "label": "머리말·히어로",
+    "x": 100,
+    "y": 0,
+    "note": "마스트헤드, 제목, 두 버튼, 수치 세 개"
+   },
+   {
+    "id": "gallery",
+    "label": "선별한 작업 6칸",
+    "x": 100,
+    "y": 960,
+    "note": "도형 자리표시 여섯 구도"
+   },
+   {
+    "id": "index",
+    "label": "전체 프로젝트 표·마무리 띠",
+    "x": 100,
+    "y": 1930,
+    "note": "표와 상담 유도 띠"
+   }
+  ]
+ }
 }
