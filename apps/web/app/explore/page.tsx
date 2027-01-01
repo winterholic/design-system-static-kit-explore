@@ -17,8 +17,12 @@ import {material, platformReady, probeDesign} from '@/features/platform/platform
 import {renderSrc} from '@/features/platform/render-url';
 import {readState, requestOf, writeState, type AssembleState} from '@/features/platform/assemble-state';
 import {purposeOf, shortId} from '@/features/platform/labels';
-import {STATUS_LABEL, approvedCount, summaries} from '@/features/exhibits/exhibits.server';
+import {approvedCount, summaries} from '@/features/exhibits/exhibits.server';
 import exhibitStyles from '@/features/exhibits/exhibits.module.css';
+import workStyles from '@/features/exhibits/works.module.css';
+import {WorkCard} from '@/features/exhibits/WorkCard';
+import {FORMS, formOfTemplate, gridSpan, gridSpanNarrow} from '@/features/explore/presentation.mjs';
+import {mobileViewSrc, VIEWPORT} from '@/features/explore/fixture-mobile.server';
 
 export const metadata = {title: 'Exhibition'};
 
@@ -41,11 +45,18 @@ function Recipe({d, modeLabel}: {d: Design; modeLabel: (mode: string) => string}
 
 /** The same canonical DesignRef drives both preview and edit links. No client bundle or compile per card. */
 async function ExhibitionCard({d,modeLabel,comparison=false}:{d:Design;modeLabel:(mode:string)=>string;comparison?:boolean}) {
-  return <li className={`${styles.card} ${styles.exhibitionCard}`} data-design={exhibitionId(d)} data-page-type={d.pageType} data-style={d.styleId}>
+  // 형태(가로 고밀도 등)는 카드 폭을 정한다(list.module.css). 가로형은 흔해서 표시하지 않고 그 밖의 형태만 이름을 붙인다.
+  const form = formOfTemplate(d.template, d.pageType);
+  const phone = form === 'mobile' ? mobileViewSrc(d.id) : null;
+  return <li className={`${styles.card} ${styles.exhibitionCard}`} data-design={exhibitionId(d)} data-page-type={d.pageType} data-style={d.styleId} data-form={form} style={{'--span': gridSpan(form), '--span2': gridSpanNarrow(form)} as React.CSSProperties}>
     <Link href={exhibitionHref(d)} className={styles.link} prefetch={false}>
-      <ExhibitionThumb design={d} title={`${d.label} (${d.themeName}) 미리보기`} />
+      {phone ? <div className={styles.withPhone}>
+        {/* 모바일 중심 작품: 390px 첫 화면을 앞에 두고 데스크톱 첫 화면을 곁에 둔다. 둘 다 실제 렌더에서 사전 생성한 정적 이미지다. */}
+        <div className={styles.phoneShot}><img src={phone} width={VIEWPORT.width} height={VIEWPORT.height} alt={`${d.label} (${d.themeName}) 390px 모바일 첫 화면`} loading="lazy" decoding="async" /></div>
+        <ExhibitionThumb design={d} title={`${d.label} (${d.themeName}) 미리보기`} />
+      </div> : <ExhibitionThumb design={d} title={`${d.label} (${d.themeName}) 미리보기`} />}
       <h3 className={styles.title}>{comparison?d.themeName+(d.variantLabel?` · ${d.variantLabel}`:''):d.label}</h3>
-      <p className={styles.meta}>{d.pageTypeLabel} · {d.styleLabel}</p>
+      <p className={styles.meta}>{d.pageTypeLabel} · {d.styleLabel}{form !== 'landscape' ? <> · <span className={styles.formTag} data-form-tag={form}>{FORMS[form].label}</span></> : null}</p>
       <Recipe d={d} modeLabel={modeLabel}/>
       {d.curationLabel?<p className={styles.badge}>여러 재료를 함께 바꾼 사례</p>:d.extended?<p className={styles.badge}>새로 더한 테마 사례</p>:null}
     </Link>
@@ -146,24 +157,17 @@ export default async function ExplorePage({searchParams}: Props) {
 function FlagshipState() {
   const approved = approvedCount(), items = summaries();
   return (
-    <section className={exhibitStyles.banner} aria-labelledby="explore-flagship" data-testid="flagship-state">
+    <section aria-labelledby="explore-flagship" data-testid="flagship-state">
       <h2 className="section-title" id="explore-flagship">Flagship 전시 {approved ? `${approved}개` : '· 검증 중'}</h2>
-      <ul className={exhibitStyles.counts}>
-        <li>승인 flagship <strong>{approved}</strong>개</li>
-        <li>사람 검수 대기 후보 <strong>{items.length}</strong>개</li>
-      </ul>
-      <p>{approved ? '승인된 전시입니다.' : '아직 승인된 flagship이 없습니다. 아래 후보는 사람의 독립 시각 검수를 기다리는 상태이며 승인으로 세지 않습니다. 이 아래의 조합 목록은 기술 fixture이고 승인 flagship이 아닙니다.'}</p>
-      <ul className={exhibitStyles.cands}>
-        {items.map(c => (
-          <li key={c.id} className={exhibitStyles.cand} data-exhibit={c.id}>
-            <Link href={`/explore/exhibits/${c.id}`} className={exhibitStyles.link} prefetch={false}>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img className={exhibitStyles.thumb} src={`/explore/exhibits/${c.id}/preview/desktop-view`} alt={`${c.title} 1440px 첫 화면 캡처`} loading="lazy" />
-              <h3>{c.title}</h3>
-              <p><span className={exhibitStyles.status}>{c.status} · {STATUS_LABEL[c.status]}</span> {c.genre}</p>
-            </Link>
-          </li>
-        ))}
+      <div className={exhibitStyles.banner}>
+        <ul className={exhibitStyles.counts}>
+          <li>승인 flagship <strong>{approved}</strong>개</li>
+          <li>사람 검수 대기 후보 <strong>{items.length}</strong>개</li>
+        </ul>
+        <p>{approved ? '승인된 전시입니다.' : '아직 승인된 flagship이 없습니다. 아래 후보는 사람의 독립 시각 검수를 기다리는 상태이며 승인으로 세지 않습니다. 이 아래의 조합 목록은 기술 fixture이고 승인 flagship이 아닙니다.'}</p>
+      </div>
+      <ul className={workStyles.works}>
+        {items.map((c, i) => <WorkCard key={c.id} item={c} priority={i === 0} />)}
       </ul>
       <p><Link href="/explore/exhibits" prefetch={false}>후보 전체와 결정 기록 보기</Link></p>
     </section>

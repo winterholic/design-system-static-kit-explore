@@ -1,6 +1,12 @@
 .grid { display: grid; grid-template-columns: 1fr; gap: var(--space-6) var(--space-5); list-style: none; margin: 0; padding: 0; }
-@media (min-width: 600px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 960px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+/* 형태별 폭. 카드가 --span/--span2 를 정한다(값의 정본은 presentation.mjs). 960 이상은 6열이고 기본 카드는 2열(3개씩), 넓은 형태는 3열(2개씩)이라 표시 폭이 1.5배가 된다(미리보기 축소율 0.25 -> 0.39).
+   dense 로 빈칸을 메워 형태가 섞여도 줄 끝이 비지 않게 한다(순서는 DOM 그대로 읽힌다). */
+@media (min-width: 600px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .grid > li { grid-column: span var(--span2, 1); } }
+@media (min-width: 960px) {
+  .grid { grid-template-columns: repeat(6, minmax(0, 1fr)); grid-auto-flow: row dense; }
+  .grid > li { grid-column: span var(--span, 2); }
+}
+.formTag { display: inline-block; padding: 0 var(--space-2); border: 1px solid var(--color-line); border-radius: 999px; font-size: var(--text-xs); color: var(--color-fg); }
 .card { min-width: 0; }
 .link { display: block; color: inherit; text-decoration: none; border-radius: var(--radius); }
 .link:hover .title { text-decoration: underline; text-underline-offset: 0.2em; }
@@ -30,8 +36,20 @@
 .galleryHeading h2 { margin-bottom:var(--space-2); }
 
 /* Same light-weight static preview cards in filtered gallery and comparison cases. */
-.exhibitionCard { background:var(--color-surface); display:flex; flex-direction:column; gap:var(--space-2); border:1px solid var(--color-line); border-radius:var(--radius); padding:var(--space-2); }
+/* 카드 바깥 테두리·배경은 두지 않는다(썸네일 윤곽 + 카드 윤곽이 겹친 이중 박스였다). 작품 이미지가 카드의 경계다. */
+.exhibitionCard { display:flex; flex-direction:column; gap:var(--space-2); }
 .exhibitionCard .recipe,.exhibitionCard .title,.exhibitionCard .meta { overflow-wrap:anywhere; }
 .cardActions { display:flex; flex-wrap:wrap; gap:0 var(--space-3); margin-top:auto; padding-top:var(--space-1); border-top:1px solid var(--color-line); }
 .cardActions a,.caseAction { display:inline-flex; align-items:center; min-height:var(--tap-min); font-size:var(--text-sm); color:var(--color-accent); }
 .cardActions a:first-child { font-weight:var(--weight-strong); }
+
+/* 모바일 중심 카드: 390x844 첫 화면이 앞에, 1280x800 첫 화면이 곁에 같은 높이로 선다. 두 열 비 0.2888 : 1 = (10/16) x (390/844). */
+.withPhone { display: grid; grid-template-columns: minmax(0, 0.2888fr) minmax(0, 1fr); gap: var(--space-2); align-items: start; }
+.phoneShot { aspect-ratio: 390 / 844; overflow: hidden; border: 1px solid var(--color-line); border-radius: var(--radius); background: var(--color-surface); }
+.phoneShot img { display: block; width: 100%; height: 100%; }
+/* <600: 폰 폭에서는 두 장을 나란히 두면 390 화면이 78px 로 줄어 읽을 수 없다. 모바일 중심 작품은 390 첫 화면 하나를 실제 크기에 가깝게 보인다. */
+@media (max-width: 599px) {
+  .withPhone { grid-template-columns: minmax(0, 1fr); }
+  .withPhone > :not(.phoneShot) { display: none; }
+  .phoneShot { max-width: 390px; }
+}

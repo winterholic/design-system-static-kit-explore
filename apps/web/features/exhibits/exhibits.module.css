@@ -1,16 +1,10 @@
 .status { display: inline-flex; align-items: center; min-height: 24px; padding: 0 var(--space-3); border: 1px solid var(--color-line); border-radius: 999px; font-size: var(--text-sm); font-weight: var(--weight-strong); background: var(--color-surface); }
-.banner { margin: 0 0 var(--space-6); padding: var(--space-5); border: 1px solid var(--color-line); border-radius: var(--radius); background: var(--color-surface); }
+/* 상태 안내 한 덩어리만 박스다. 작품 카드를 이 안에 넣지 않는다(박스 안의 박스 안의 이미지가 되던 것을 푼다). */
+.banner { margin: 0 0 var(--space-5); padding: var(--space-4) var(--space-5); border-left: 3px solid var(--color-accent); background: var(--color-surface); }
 .banner h2 { margin: 0 0 var(--space-2); }
 .banner p { margin: 0 0 var(--space-3); max-width: var(--measure); }
 .counts { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); margin: 0 0 var(--space-4); padding: 0; list-style: none; font-size: var(--text-sm); }
 .counts strong { font-size: var(--text-lg); }
-.cands { display: grid; grid-template-columns: 1fr; gap: var(--space-5); list-style: none; margin: var(--space-4) 0 0; padding: 0; }
-@media (min-width: 760px) { .cands { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-.cand { min-width: 0; border: 1px solid var(--color-line); border-radius: var(--radius); background: var(--color-bg); padding: var(--space-2); display: flex; flex-direction: column; gap: var(--space-2); }
-.cand a.link { display: block; color: inherit; text-decoration: none; }
-.cand a.link:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
-.cand h3 { margin: var(--space-2) 0 0; font-size: var(--text-md); }
-.cand p { margin: var(--space-1) 0 0; font-size: var(--text-sm); color: var(--color-muted); }
 .thumb { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border: 1px solid var(--color-line); border-radius: var(--radius); background: var(--color-surface); }
 .head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: var(--space-4); margin-bottom: var(--space-4); }
 .head h1 { margin: 0; }
@@ -32,13 +26,6 @@
 .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: var(--text-xs); overflow-wrap: anywhere; }
 .table { min-width: 720px; }
 .tableWrap { max-width: 100%; }
-.shots { display: grid; grid-template-columns: 1fr; gap: var(--space-5); align-items: start; }
-@media (min-width: 900px) { .shots { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); } }
-.shots figure { margin: 0; }
-.shots img { display: block; width: 100%; height: auto; border: 1px solid var(--color-line); border-radius: var(--radius); }
-.shots figcaption { margin-top: var(--space-2); font-size: var(--text-sm); color: var(--color-muted); }
-.shotScroll { max-height: 640px; overflow: auto; border: 1px solid var(--color-line); border-radius: var(--radius); }
-.shotScroll img { border: 0; border-radius: 0; }
 .alts { display: grid; grid-template-columns: 1fr; gap: var(--space-4); list-style: none; margin: 0; padding: 0; }
 @media (min-width: 700px) { .alts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1100px) { .alts { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
@@ -54,3 +41,4 @@
 .obs li { margin: 0 0 var(--space-3); }
 .obs strong { display: inline-block; min-width: 3.5rem; }
 .crumb { margin: 0 0 var(--space-4); font-size: var(--text-sm); }
+.viewLead { margin: 0 0 var(--space-3); max-width: 62rem; color: var(--color-muted); }

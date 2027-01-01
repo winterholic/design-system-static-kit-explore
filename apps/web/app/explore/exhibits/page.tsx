@@ -1,6 +1,8 @@
 import Link from 'next/link';
 import {PageShell} from '@/shell/PageShell';
-import {STATUS_LABEL, approvedCount, summaries} from '@/features/exhibits/exhibits.server';
+import {approvedCount, summaries} from '@/features/exhibits/exhibits.server';
+import {WorkCard} from '@/features/exhibits/WorkCard';
+import workStyles from '@/features/exhibits/works.module.css';
 import styles from '@/features/exhibits/exhibits.module.css';
 
 export const metadata = {title: 'Flagship 후보 전시'};
@@ -19,19 +21,8 @@ export default function ExhibitsPage() {
         <p>승인된 flagship이 없습니다. 아래 후보는 사람 검수 전이라 승인으로 세지 않으며, 수를 채우려고 낮은 품질의 결과를 더하지 않았습니다. 기존 256+8개 조합 화면은 기술 fixture입니다.</p>
       </section>
       <h2 className="section-title">검수 대기 후보</h2>
-      <ul className={styles.cands}>
-        {items.map(c => (
-          <li key={c.id} className={styles.cand} data-exhibit={c.id}>
-            <Link href={`/explore/exhibits/${c.id}`} className={styles.link} prefetch={false}>
-              {/* 실제 렌더 캡처. 별도로 꾸민 썸네일이 아니다. */}
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img className={styles.thumb} src={`/explore/exhibits/${c.id}/preview/desktop-view`} alt={`${c.title} 1440px 첫 화면 캡처`} loading="lazy" />
-              <h3>{c.title}</h3>
-              <p><span className={styles.status}>{c.status} · {STATUS_LABEL[c.status]}</span> {c.genre} · 과업 {c.task}</p>
-              <p>{c.summary}</p>
-            </Link>
-          </li>
-        ))}
+      <ul className={workStyles.works}>
+        {items.map((c, i) => <WorkCard key={c.id} item={c} priority={i === 0} summary />)}
       </ul>
     </PageShell>
   );

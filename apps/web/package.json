@@ -14,7 +14,7 @@
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
-    "test:unit": "node --experimental-strip-types --test lib/explore-owner.test.mjs lib/explore-featured.test.mjs lib/explore-exhibits.test.mjs"
+    "test:unit": "node --experimental-strip-types --test lib/explore-owner.test.mjs lib/explore-featured.test.mjs lib/explore-exhibits.test.mjs lib/explore-presentation.test.mjs"
   },
   "dependencies": {
     "@winterholic/design-system-static-kit": "file:../../vendor/core.tgz",

@@ -1,0 +1,73 @@
+{
+ "schema": "fixture-mobile/1",
+ "viewport": {
+  "width": 390,
+  "height": 844
+ },
+ "items": {
+  "music-player": {
+   "inputDigest": "84ed636092d3a1c7b5e83ca72875eb3ffba1dcd027a21d909baf4b26c8a0c389",
+   "bytes": 10510
+  },
+  "music-player~theme_clarity": {
+   "inputDigest": "bff9062f905b91c210c95c1c0b607296be5fe17c2fb20ed68c3c43d6873a612a",
+   "bytes": 12026
+  },
+  "music-player~theme_game": {
+   "inputDigest": "0512ff8e1d2fc6ca5227e73a7497cb5ea28b1644b8a66fad1fcc4b004b9325f5",
+   "bytes": 12198
+  },
+  "music-player~theme_retro": {
+   "inputDigest": "9fa42110efb7ae1443b1c7045a346a8685a262c7f7448dd552044fc805f0fdef",
+   "bytes": 10824
+  },
+  "offline": {
+   "inputDigest": "647a1e612ed3f9e70cd8beb98b9624b600bacf2102099d4780dc868416f54fd3",
+   "bytes": 9080
+  },
+  "offline~theme_clarity": {
+   "inputDigest": "5d8fe597b309454167d27dede931af195fec4bae64340649d29bdab2d2b28ed7",
+   "bytes": 9518
+  },
+  "offline~theme_hub": {
+   "inputDigest": "3050516c3fef31853c368abd1e780f5dd2fa90267a733bb78e8c5ef737038f3b",
+   "bytes": 11726
+  },
+  "onboarding-wizard": {
+   "inputDigest": "9a1a8f203f8a17da969b539e85fa3a84ae5f0092e78a59ae1cc274866dce14a5",
+   "bytes": 16264
+  },
+  "onboarding-wizard~theme_bank": {
+   "inputDigest": "ac7524a54ba641aaf2d9688e6396e35a5a3e9fcd2ad430afebc275aa3efe52b2",
+   "bytes": 17020
+  },
+  "onboarding-wizard~theme_trust": {
+   "inputDigest": "191205039af2a2e56b5a1e5e718cf012961ab0c4d2dd2db7f87651ff94af54e0",
+   "bytes": 17184
+  },
+  "order-tracking": {
+   "inputDigest": "0eeaf4ebbc7ebda309177168513a1a70cae519e6781fc0cf23f6bed0b737a03e",
+   "bytes": 12974
+  },
+  "order-tracking~theme_beauty": {
+   "inputDigest": "5895af2088a589f6faa85a43b7d5f7a411ae0f912e68b0604165cb8c7b3a40c1",
+   "bytes": 12270
+  },
+  "order-tracking~theme_commerce~variant_boutique": {
+   "inputDigest": "a971f38b60bdf7055c7b2d9da1058d076fb9cfc397b32e9e9a07fa3aadd45d3b",
+   "bytes": 11780
+  },
+  "team-chat": {
+   "inputDigest": "b946156d9925104ec45a89748d866b33f3336a63f79560d80fb4c2c70b71db0b",
+   "bytes": 23802
+  },
+  "team-chat~theme_enterprise": {
+   "inputDigest": "8becb7e21a6458448457cab9fa7de6e46b22092d39d64f2fb15b62513d649e66",
+   "bytes": 19952
+  },
+  "team-chat~theme_workspace": {
+   "inputDigest": "1f4b54c492818277aa63a55935e6615cc1147729e6d5b8a5613c39dc95e63e04",
+   "bytes": 23538
+  }
+ }
+}
