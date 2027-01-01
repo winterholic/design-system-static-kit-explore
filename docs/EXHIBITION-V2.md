@@ -89,3 +89,6 @@ EV2-00 실제 운영 URL/배포 digest/main/build inputs 비교, 전체 전시 i
 ## 12. Material-first Presentation (2027-01-01)
 
 [Material-first Presentation 공통 실행 규약](https://github.com/winterholic/design-system-static-kit-core/blob/main/docs/MATERIAL-SYSTEM-V2.md#10-material-first-presentation--전-영역-전시탐색비교-리팩토링-2027-01-01)과 연계한다. Explore에서는 완성 작품 자체가 선택 대상이므로 전체 페이지(P1로서의 P4 작품)를 충분한 크기로 보여 준다. 목록의 대표 이미지에서 장르별 정보 위계·구도·색·표현의 정체성이 확인되어야 하고 상세에서 실제 폭/확대/모바일/상태/동작/재현성을 확인할 수 있어야 한다. 상세 crop은 보조 근거로 표시하며 전체 작품인 척하지 않는다. Components 등의 단독 실물 목록에는 전체 작품을 대체 프리뷰로 제공하지 않고, 실제 사용 사례 링크로만 연결한다. 기존 예시물과 승인 후보를 전수 분류하고 최신 Core/실제 렌더 증거 및 기존 G3/G3+ 평가와 별개로 전시 적합성을 검증한다.
+
+## 13. 작품 형태별 전시 (MPP-03, 2027-01-02)
+작품마다 형태(가로 고밀도 / 가로 / 세로 / 모바일 중심)와 주 폭이 다르므로 같은 비율·같은 크기 카드에 가두지 않는다. 형태 규칙의 정본은 `apps/web/features/explore/presentation.mjs`이고 후보 작품은 `record.json`의 `presentation`에 선언한다(카탈로그에는 이 데이터가 없어 전시가 정한 규칙이며 품질 판정이 아니다). 목록은 실제 캡처·사전 생성 이미지만 쓰고 원본 비율을 지킨다. 상세는 대표 장면(첫 화면 뷰포트) / 전체 작품 / 세부 1:1(축소 없음) / 모바일을 구분한다. 측정·결정·감사와 Core 요청은 `docs/mpp-03-explore-2027-01-02.md`.
