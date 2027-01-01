@@ -13,7 +13,7 @@
       51607471930
     ]
   },
-  "coreSha256": "4f9d52c1e1f826a50f3d958dcc5fe57808c0693972624087a141041a07a58f82",
+  "coreSha256": "4c083906f344ed3d22dcb934633078aab1e1a46bc5a0c57fc02566dd3d287a3c",
   "acceptance": [
     "All 256 curated design IDs and responsive detail routes, SVG/HTML/Blueprint parity, gallery compat, axis comparison + palette verdict cache from same Core, link same request to Studio; /explore/combos redirects to QA preserving query"
   ],
@@ -48,10 +48,10 @@
     "site/previews/previews-data.json"
   ],
   "coreRelease": {
-    "version": "2.2.1",
-    "commit": "d34ba321f118f0d830611135ccab018a822f150b",
-    "sha256": "4f9d52c1e1f826a50f3d958dcc5fe57808c0693972624087a141041a07a58f82",
-    "previousCoreSha256": "fd560a6b1dd7f484c3195c7f075b14306656b42bb15c85dabf27c5dae9cff23d",
+    "version": "2.2.4",
+    "commit": "3729c9169e2b627f2a612b7aac4cd219b1214473",
+    "sha256": "4c083906f344ed3d22dcb934633078aab1e1a46bc5a0c57fc02566dd3d287a3c",
+    "previousCoreSha256": "4f9d52c1e1f826a50f3d958dcc5fe57808c0693972624087a141041a07a58f82",
     "appliedBy": "core/tools/pin-core.mjs",
     "date": "2027-01-01"
   }
