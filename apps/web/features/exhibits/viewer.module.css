@@ -1,0 +1,18 @@
+.viewer { margin: var(--space-5) 0 var(--space-6); }
+.tabs { margin-bottom: var(--space-4); }
+.stage { min-width: 0; }
+.fit { margin: 0; }
+/* 대표 장면·전체 작품: 폭에 맞춰 줄이되 원본 폭보다 커지지 않고 비율은 width/height 속성 그대로다. */
+.fit img { display: block; width: 100%; max-width: 1440px; height: auto; border: 1px solid var(--color-line); border-radius: var(--radius); background: var(--color-surface); }
+.fit figcaption, .phones figcaption, .caption { margin-top: var(--space-2); font-size: var(--text-sm); color: var(--color-muted); max-width: 62rem; }
+.caption { margin-top: var(--space-3); }
+.regions { margin-bottom: var(--space-3); }
+/* 세부 1:1 창. 안의 이미지는 style 로 원본 CSS 폭을 고정한다. 창이 좁으면 가로로도 스크롤된다. */
+.zoomBox { overflow: auto; height: min(720px, 78vh); border: 1px solid var(--color-line); border-radius: var(--radius); background: var(--color-surface); overscroll-behavior: contain; }
+.zoomBox img { display: block; }
+.zoomBox:focus-visible, .phoneScroll:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.phones { display: flex; flex-wrap: wrap; gap: var(--space-6); align-items: flex-start; }
+.phones figure { margin: 0; min-width: 0; max-width: 100%; }
+.phones img { display: block; border: 1px solid var(--color-line); border-radius: var(--radius); }
+.phoneScroll { width: min(390px, 100%); max-height: min(844px, 80vh); overflow: auto; border: 1px solid var(--color-line); border-radius: var(--radius); overscroll-behavior: contain; }
+.phoneScroll img { border: 0; border-radius: 0; }

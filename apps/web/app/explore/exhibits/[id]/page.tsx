@@ -4,6 +4,8 @@ import {Fragment, Suspense} from 'react';
 import {PreviewFrame} from '@/features/explore/PreviewFrame';
 import {STATUS_LABEL, candidate, candidateIds} from '@/features/exhibits/exhibits.server';
 import {ButtonLink} from '@/ui';
+import {ExhibitViewer} from '@/features/exhibits/ExhibitViewer';
+import {FORMS, formOfExhibit} from '@/features/explore/presentation.mjs';
 import styles from '@/features/exhibits/exhibits.module.css';
 
 type Props = {params: Promise<{id: string}>};
@@ -22,6 +24,7 @@ export default async function ExhibitPage({params}: Props) {
   if (!c) notFound();
   const {record: r, provenance: p, blueprint: bp, input, browser, core, gaps, alts} = c;
   const base = `/explore/exhibits/${id}`;
+  const pres = r.presentation, {form: formId} = formOfExhibit(r), form = FORMS[formId];
   const renderRevision = p.composed ? (p.composed.renderRevision ?? '기록 없음(요청하지 않음: 구형 렌더 규칙)') : (bp.materials?.renderRevision ?? '기록 없음(확인 못함)');
   const pickIds = new Set(p.picks.map(k => k.ref.id));
   const composedRefs = (p.composed?.refs ?? []).filter(x => !pickIds.has(x.id));
@@ -33,35 +36,25 @@ export default async function ExhibitPage({params}: Props) {
       <div className={styles.head}>
         <div>
           <h1 className="page-title">{r.title}</h1>
-          <p><span className={styles.status} data-testid="exhibit-status">{r.status} · {STATUS_LABEL[r.status]}</span> {r.genre} · 과업 {r.task}</p>
+          <p><span className={styles.status} data-testid="exhibit-status">{r.status} · {STATUS_LABEL[r.status]}</span> {r.genre} · {form.label} · 주 폭 {pres?.primaryWidth ?? 1440}px · 과업 {r.task}</p>
         </div>
         <ButtonLink href={`${base}/render`} variant="secondary" newTab>새 창으로 전체 화면</ButtonLink>
       </div>
       <p className={styles.note}>이 결과는 <strong>사람의 독립 시각 검수를 기다리는 후보</strong>입니다. 승인 flagship이 아니며 제작자(AI)의 관찰은 승인 근거가 아닙니다. 모든 데이터는 가상이고 정렬·검색·결제 같은 동작은 없습니다.</p>
       <p style={{maxWidth: '62rem'}}>{r.summary}</p>
 
-      <Suspense fallback={<div aria-label="미리보기 준비 중" />}>
-        <PreviewFrame src={`${base}/render`} title={`${r.title} 렌더 결과`} />
-      </Suspense>
+      <section aria-labelledby="s-work">
+        <h2 className="section-title" id="s-work">작품 보기</h2>
+        <p className={styles.viewLead}>{form.why} 아래 네 보기는 모두 실제 브라우저 캡처입니다.</p>
+        <ExhibitViewer base={`${base}/preview`} title={r.title} primary={form.primary} width={pres?.primaryWidth ?? 1440} mobileWidth={pres?.mobileWidth ?? 390}
+          viewHeight={900} fullHeight={browser['1440'].height} mobileViewHeight={844} mobileFullHeight={browser['390'].height} zoom={pres?.zoom ?? []} />
+      </section>
 
-      <section className={styles.section} aria-labelledby="s-shots">
-        <h2 className="section-title" id="s-shots">전체 화면 캡처</h2>
-        <div className={styles.shots}>
-          <figure>
-            <div className={styles.shotScroll}>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={`${base}/preview/desktop-full`} alt={`${r.title} 1440px 전체 페이지 캡처`} loading="lazy" />
-            </div>
-            <figcaption>1440px 전체 페이지(실제 브라우저 캡처). 위아래로 스크롤해 볼 수 있습니다.</figcaption>
-          </figure>
-          <figure>
-            <div className={styles.shotScroll}>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={`${base}/preview/mobile-full`} alt={`${r.title} 390px 전체 페이지 캡처`} loading="lazy" />
-            </div>
-            <figcaption>390px 모바일 전체 페이지.</figcaption>
-          </figure>
-        </div>
+      <section className={styles.section} aria-labelledby="s-live">
+        <h2 className="section-title" id="s-live">실제 동작 확인(라이브 렌더)</h2>
+        <Suspense fallback={<div aria-label="미리보기 준비 중" />}>
+          <PreviewFrame src={`${base}/render`} title={`${r.title} 렌더 결과`} defaultDevice={form.primary} />
+        </Suspense>
       </section>
 
       <section className={styles.section} aria-labelledby="s-intent">

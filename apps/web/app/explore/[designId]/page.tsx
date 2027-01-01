@@ -11,6 +11,7 @@ import {curatedDesigns, findDesign} from '@/features/explore/designs.server';
 import {studioHref} from '@/features/explore/id';
 import styles from '@/features/explore/detail.module.css';
 import {ButtonLink} from '@/ui';
+import {FORMS, formOfTemplate} from '@/features/explore/presentation.mjs';
 
 type Props = {params: Promise<{designId: string}>};
 
@@ -36,6 +37,7 @@ export default async function DesignPage({params}: Props) {
   const developerOrigin = configured ? new URL(configured).origin : 'https://design-system-static-kit-developer.vercel.app';
   const siblings = curatedDesigns().filter(d => d.template === design.template && d.id !== design.id);
   const layout = Object.entries(design.layout ?? {});
+  const form = FORMS[formOfTemplate(design.template, design.pageType)];
 
   return (
     <div className="page">
@@ -43,7 +45,7 @@ export default async function DesignPage({params}: Props) {
       <div className={styles.head}>
         <div>
           <h1 className="page-title">{design.label}</h1>
-          <p className={styles.sub}>{design.themeName}{design.variantLabel ? ` · ${design.variantLabel}` : ''} · {design.pageTypeLabel}</p>
+          <p className={styles.sub}>{design.themeName}{design.variantLabel ? ` · ${design.variantLabel}` : ''} · {design.pageTypeLabel} · {form.label}</p>
         </div>
         <div className={styles.actions}>
           <ButtonLink href={render} variant="secondary" newTab>새 창으로 전체 화면</ButtonLink>
@@ -53,8 +55,9 @@ export default async function DesignPage({params}: Props) {
 
       {design.id === 'team-chat' ? <p className="note">이 디자인은 호환성 보존용 기존 출력입니다. 320px 화면에서는 일부 긴 메시지의 읽기 폭이 좁습니다. <Link href="/explore/team-chat/responsive" prefetch={false}>좁은 모바일 화면을 개선한 반응형 개정판 보기</Link></p> : null}
 
+      <p className={styles.viewLead} data-testid="form-note">{form.why} 폭 칩은 데스크톱 1280·모바일 390을, 배율 칩은 폭에 맞춘 전체 보기와 축소 없는 실제 크기(1:1)를 고릅니다.</p>
       <Suspense fallback={<div className={styles.previewFallback} aria-label="미리보기 준비 중" />}>
-        <PreviewFrame src={render} title={`${design.label} (${design.themeName}) 컴파일 결과`} />
+        <PreviewFrame src={render} title={`${design.label} (${design.themeName}) 컴파일 결과`} defaultDevice={form.primary} />
       </Suspense>
 
       <h2 className="section-title">이 화면은 이렇게 조립됐습니다</h2>
