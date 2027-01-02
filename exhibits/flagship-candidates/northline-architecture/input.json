@@ -4,8 +4,7 @@
     "query": "건축 스튜디오 에디토리얼 포트폴리오 라이트 절제된 세리프",
     "purpose": "creative-portfolio",
     "composition": "seeded",
-    "selection": "harmonious",
-    "alt": 0,
+    "selection": "independent",
     "content": {
       "name": "Northline",
       "nav": [
@@ -15,7 +14,7 @@
           "anchor": "work"
         },
         {
-          "label": "프로젝트 목록·크레딧",
+          "label": "프로젝트 목록",
           "icon": "list",
           "anchor": "index"
         }
@@ -58,7 +57,7 @@
           "client": "개인 주거",
           "year": "2026",
           "kind": "주거 설계",
-          "result": "설계 이도윤",
+          "result": "겨울 오후 3시까지 직사광",
           "visual": "pattern",
           "mediaAlt": "호수를 향해 지붕선이 두 번 꺾인 목구조 주택의 남서측 외관",
           "mediaCaption": "호수 쪽 남서 입면"
@@ -68,7 +67,7 @@
           "client": "성북구",
           "year": "2025",
           "kind": "문화시설",
-          "result": "설계 Marta Lund",
+          "result": "열람실 자연광 확보",
           "visual": "pattern",
           "mediaAlt": "노출 콘크리트 열람실 천창으로 들어오는 오후 빛",
           "mediaCaption": "열람실 천창"
@@ -78,7 +77,7 @@
           "client": "목공 협동조합",
           "year": "2025",
           "kind": "리노베이션",
-          "result": "설계 이도윤",
+          "result": "기존 벽돌 벽 보존",
           "visual": "pattern",
           "mediaAlt": "벽돌 창고를 개조한 작업실 내부와 목재 작업대",
           "mediaCaption": "작업대와 벽돌 벽"
@@ -88,7 +87,7 @@
           "client": "Fjord Stay",
           "year": "2024",
           "kind": "숙박",
-          "result": "설계 Marta Lund",
+          "result": "경사지 절토 최소화",
           "visual": "pattern",
           "mediaAlt": "경사지에 놓인 검은 목재 별채의 정면",
           "mediaCaption": "경사지 정면"
@@ -98,7 +97,7 @@
           "client": "개인 주거",
           "year": "2023",
           "kind": "복합 용도",
-          "result": "설계 박서진",
+          "result": "상가·주거 동선 분리",
           "visual": "pattern",
           "mediaAlt": "1층 상가와 위층 주거가 겹친 입면",
           "mediaCaption": "겹친 입면"
@@ -108,7 +107,7 @@
           "client": "한솔중학교",
           "year": "2022",
           "kind": "교육시설",
-          "result": "설계 박서진",
+          "result": "교사와 강당을 잇는 외부 계단",
           "visual": "pattern",
           "mediaAlt": "기존 교사와 증축 강당 사이의 외부 계단",
           "mediaCaption": "외부 계단"
@@ -131,9 +130,18 @@
       "shell": "masthead",
       "featured": "first",
       "renderRevision": "responsive-10"
-    }
+    },
+    "pick": [
+      "style-context:studio",
+      "palette:graphite-mono",
+      "type-system:doc-exp-mixed-serif",
+      "surface:hairline-panel",
+      "background:plain-canvas",
+      "motion:still",
+      "media:fine-editorial"
+    ]
   },
   "core": {
-    "version": "2.1.0"
+    "version": "2.2.4"
   }
 }

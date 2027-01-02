@@ -2369,8 +2369,8 @@
   "integrity": {
     "algorithm": "sha256",
     "files": {
-      "index.html": "6f5a0eeb7f7236f26e74aa527a3794f0ab9937f206f53d729b342712e9704726",
-      "tokens.css": "be177af0c967a6615ec7ccc38cfbfd804ab8a2484d20f6049764f4e797ae277d",
+      "index.html": "aeb849fec8a06ed50b9b606c686b4842f4c1b993d2bdae60b8b5b5288006f9b0",
+      "tokens.css": "20e76d91dd8841a8c463a7be756fcf684d292c82106e238779c6fe3543fd8153",
       "tokens.json": "01e1e1629a189d73dff2e5b97f9f4e023cdc8fb4f383e044b03796e577f1eb0c",
       "blueprint.json": "be29e63bac726de6352ee8315e94502e0803595157b7455a52d17664a013b1f0"
     }

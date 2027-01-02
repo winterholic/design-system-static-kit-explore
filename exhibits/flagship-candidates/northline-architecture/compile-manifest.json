@@ -402,37 +402,37 @@
                 "year": "2026",
                 "client": "개인 주거",
                 "kind": "주거 설계",
-                "result": "설계 이도윤"
+                "result": "겨울 오후 3시까지 직사광"
               },
               {
                 "year": "2025",
                 "client": "성북구",
                 "kind": "문화시설",
-                "result": "설계 Marta Lund"
+                "result": "열람실 자연광 확보"
               },
               {
                 "year": "2025",
                 "client": "목공 협동조합",
                 "kind": "리노베이션",
-                "result": "설계 이도윤"
+                "result": "기존 벽돌 벽 보존"
               },
               {
                 "year": "2024",
                 "client": "Fjord Stay",
                 "kind": "숙박",
-                "result": "설계 Marta Lund"
+                "result": "경사지 절토 최소화"
               },
               {
                 "year": "2023",
                 "client": "개인 주거",
                 "kind": "복합 용도",
-                "result": "설계 박서진"
+                "result": "상가·주거 동선 분리"
               },
               {
                 "year": "2022",
                 "client": "한솔중학교",
                 "kind": "교육시설",
-                "result": "설계 박서진"
+                "result": "교사와 강당을 잇는 외부 계단"
               }
             ]
           }
@@ -779,7 +779,7 @@
           "href": "#work"
         },
         {
-          "label": "프로젝트 목록·크레딧",
+          "label": "프로젝트 목록",
           "icon": "list",
           "href": "#index"
         }
@@ -958,37 +958,37 @@
                 "year": "2026",
                 "client": "개인 주거",
                 "kind": "주거 설계",
-                "result": "설계 이도윤"
+                "result": "겨울 오후 3시까지 직사광"
               },
               {
                 "year": "2025",
                 "client": "성북구",
                 "kind": "문화시설",
-                "result": "설계 Marta Lund"
+                "result": "열람실 자연광 확보"
               },
               {
                 "year": "2025",
                 "client": "목공 협동조합",
                 "kind": "리노베이션",
-                "result": "설계 이도윤"
+                "result": "기존 벽돌 벽 보존"
               },
               {
                 "year": "2024",
                 "client": "Fjord Stay",
                 "kind": "숙박",
-                "result": "설계 Marta Lund"
+                "result": "경사지 절토 최소화"
               },
               {
                 "year": "2023",
                 "client": "개인 주거",
                 "kind": "복합 용도",
-                "result": "설계 박서진"
+                "result": "상가·주거 동선 분리"
               },
               {
                 "year": "2022",
                 "client": "한솔중학교",
                 "kind": "교육시설",
-                "result": "설계 박서진"
+                "result": "교사와 강당을 잇는 외부 계단"
               }
             ]
           }
@@ -1004,10 +1004,10 @@
   "integrity": {
     "algorithm": "sha256",
     "files": {
-      "index.html": "36e5d8075c9ebbfe988139b7f214f9c0faf1dd7b70da5333f129082476ed569f",
-      "tokens.css": "6d8fdd3aade553392664d23abc19cc7d4dc1a58f651db53ce2ef9a680bc5f345",
+      "index.html": "2bba796772c265322acec959af3a837fd6c650372f9abebd75f6f3f3cf219980",
+      "tokens.css": "c810899a279a226b2a80159c7237bfb667548ef69acf5594fb4a118219e82616",
       "tokens.json": "3ba9c32bf2d20d164e13aea0af8f323af840e217352a9f0f594e3f71545f57ed",
-      "blueprint.json": "05e6dc8e3e0eebd80b4e55ef032070a1fce0ef37a6854b50de7df0db1efceb9c"
+      "blueprint.json": "f655cc7e64742044505b25eafa1e79f2664d7e4fbe6092d3e3e3ac199e2a6ac9"
     }
   }
 }

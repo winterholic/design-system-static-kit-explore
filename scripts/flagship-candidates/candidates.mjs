@@ -7,10 +7,12 @@ const T04_QUERY = '건축 스튜디오 에디토리얼 포트폴리오 라이트
 const t02 = (over = {}, content = {kpis: true}, structure = {pattern: 'erp-workspace'}) => ({query: T02_QUERY, purpose: 'work-dashboard', composition: 'workbench', selection: 'harmonious', alt: 0, content: meridianContent(content), structure, ...over});
 const t04 = (over = {}, structure = {}) => ({query: T04_QUERY, purpose: 'creative-portfolio', composition: 'seeded', selection: 'harmonious', alt: 0, content: northlineContent(), structure: {pattern: 'portfolio-showcase', shell: 'masthead', featured: 'first', renderRevision: 'responsive-10', ...structure}, ...over});
 
+const NORTHLINE_PICKS = ['style-context:studio', 'palette:graphite-mono', 'type-system:doc-exp-mixed-serif', 'surface:hairline-panel', 'background:plain-canvas', 'motion:still', 'media:fine-editorial'];
 export const FINALS = [
   // r4: 위험 시각화(통화별 노출·손익률 분포·손실 상위)를 넣은 dashboard-grid + responsive-10(content.actions가 템플릿 기본 행동을 대체). 비교 기록은 docs/flagship-candidates-r4-2026-12-30.md
   {id: 'meridian-risk-terminal', task: 'T02', title: 'Meridian 포지션 위험 터미널', args: t02({alt: 1}, {kpis: true, risk: true}, {pattern: 'dashboard-grid', renderRevision: 'responsive-10'})},
-  {id: 'northline-architecture', task: 'T04', title: 'Northline 건축 스튜디오', args: t04({alt: 0})},
+  // Core 2.2.4 에서는 조화 1순위가 cool-gray-studio(복숭아색 배경)로 바뀌어 r4 결정("복숭아색이라 건축 톤과 어긋남")과 달라졌다. r4 가 고른 재료 ref 를 그대로 고정해 같은 시각 방향을 다시 만든다.
+  {id: 'northline-architecture', task: 'T04', title: 'Northline 건축 스튜디오', args: (() => { const a = t04({alt: 0}); delete a.alt; return {...a, selection: 'independent', pick: NORTHLINE_PICKS}; })()},
 ];
 
 // 비교한 대안(최종 선택 전 실제로 조립·렌더한 것). id는 결정 기록의 이름이다.

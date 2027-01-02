@@ -14,7 +14,7 @@
             "anchor": "work"
           },
           {
-            "label": "프로젝트 목록·크레딧",
+            "label": "프로젝트 목록",
             "icon": "list",
             "anchor": "index"
           }
@@ -57,7 +57,7 @@
             "client": "개인 주거",
             "year": "2026",
             "kind": "주거 설계",
-            "result": "설계 이도윤",
+            "result": "겨울 오후 3시까지 직사광",
             "visual": "pattern",
             "mediaAlt": "호수를 향해 지붕선이 두 번 꺾인 목구조 주택의 남서측 외관",
             "mediaCaption": "호수 쪽 남서 입면"
@@ -67,7 +67,7 @@
             "client": "성북구",
             "year": "2025",
             "kind": "문화시설",
-            "result": "설계 Marta Lund",
+            "result": "열람실 자연광 확보",
             "visual": "pattern",
             "mediaAlt": "노출 콘크리트 열람실 천창으로 들어오는 오후 빛",
             "mediaCaption": "열람실 천창"
@@ -77,7 +77,7 @@
             "client": "목공 협동조합",
             "year": "2025",
             "kind": "리노베이션",
-            "result": "설계 이도윤",
+            "result": "기존 벽돌 벽 보존",
             "visual": "pattern",
             "mediaAlt": "벽돌 창고를 개조한 작업실 내부와 목재 작업대",
             "mediaCaption": "작업대와 벽돌 벽"
@@ -87,7 +87,7 @@
             "client": "Fjord Stay",
             "year": "2024",
             "kind": "숙박",
-            "result": "설계 Marta Lund",
+            "result": "경사지 절토 최소화",
             "visual": "pattern",
             "mediaAlt": "경사지에 놓인 검은 목재 별채의 정면",
             "mediaCaption": "경사지 정면"
@@ -97,7 +97,7 @@
             "client": "개인 주거",
             "year": "2023",
             "kind": "복합 용도",
-            "result": "설계 박서진",
+            "result": "상가·주거 동선 분리",
             "visual": "pattern",
             "mediaAlt": "1층 상가와 위층 주거가 겹친 입면",
             "mediaCaption": "겹친 입면"
@@ -107,7 +107,7 @@
             "client": "한솔중학교",
             "year": "2022",
             "kind": "교육시설",
-            "result": "설계 박서진",
+            "result": "교사와 강당을 잇는 외부 계단",
             "visual": "pattern",
             "mediaAlt": "기존 교사와 증축 강당 사이의 외부 계단",
             "mediaCaption": "외부 계단"
@@ -132,8 +132,8 @@
     }
   },
   "index": {
-    "catalogDigest": "acb9572439c6485c94b944f76fedf5267866a7c70afa6cd13b9f774dcb747f5d",
-    "indexDigest": "d481174bf43c35767719baafb73f7e76f815beaf992151558f2cc4448ac40132",
+    "catalogDigest": "cae1e2dc9e6f1143d7d35853a42d25fc1bb518fb05e5660f92359fec68a738e1",
+    "indexDigest": "f30271e130decc74b466f99ec9834ae2ade97e639a433a7284180a3b96246ce1",
     "dictionaryRevision": "ko-en-5"
   },
   "picks": [
@@ -142,12 +142,12 @@
       "ref": {
         "id": "style-context:studio",
         "revision": "0.1.0",
-        "digest": "sha256:bc8d8eb299af3c0e1e9467787c9476baf072f0941621fa6263c2cad0d136e6e4"
+        "digest": "sha256:5a34e961ec0ea25dd9ffce9b70971271f71e7b8778dfa528ae47a333de35e08a"
       },
-      "how": "harmony:direction",
+      "how": "pick",
       "reasons": [
-        "질의 분위기 minimal 일치",
-        "질의 낱말이 라벨·id·본문에 직접 일치"
+        "exact:id-or-label",
+        "facet:style-context:studio"
       ]
     },
     {
@@ -157,13 +157,10 @@
         "revision": "0.1.0",
         "digest": "sha256:f37daf7e940e374fa33def646ea225b65e27c842786e0cd9dcf1d7573ebe8306"
       },
-      "how": "harmony",
+      "how": "pick",
       "reasons": [
-        "질의 분위기 editorial·minimal 일치",
-        "방향 재료와 분위기 공유",
-        "discover 상위",
-        "관계 점수 70",
-        "스튜디오(에이전시·포트폴리오)의 1순위 팔레트: 거의 무채색인 흑연"
+        "exact:id-or-label",
+        "facet:palette:graphite-mono"
       ]
     },
     {
@@ -173,11 +170,10 @@
         "revision": "0.1.0",
         "digest": "sha256:51c54f858bc1952a0caa3c3fe7fd4de8c2a05775c6af2bc68951ce7cde39a7b5"
       },
-      "how": "harmony",
+      "how": "pick",
       "reasons": [
-        "질의 분위기 editorial 일치",
-        "방향 재료와 분위기 공유",
-        "질의 낱말이 라벨·id·본문에 직접 일치"
+        "exact:id-or-label",
+        "facet:type-system:doc-exp-mixed-serif"
       ]
     },
     {
@@ -187,14 +183,10 @@
         "revision": "0.1.0",
         "digest": "sha256:2bb759bd1137023cd72c2366de162050bfd4ca94c2272ad51d9530d15fd03067"
       },
-      "how": "harmony",
+      "how": "pick",
       "reasons": [
-        "질의 분위기 minimal 일치",
-        "방향 재료와 분위기 공유",
-        "discover 상위",
-        "관계 점수 20",
-        "스튜디오는 radius=subtle를 2순위로 선호한다",
-        "스튜디오는 elevation=outline를 2순위로 선호한다"
+        "exact:id-or-label",
+        "facet:surface:hairline-panel"
       ]
     },
     {
@@ -204,14 +196,10 @@
         "revision": "0.1.0",
         "digest": "sha256:404aa39674fcb5f3011157c761db7b57daeff6cf8af20ba3b9ca4c5b99a3b172"
       },
-      "how": "harmony",
+      "how": "pick",
       "reasons": [
-        "질의 분위기 minimal 일치",
-        "방향 재료와 분위기 공유",
-        "discover 상위",
-        "관계 점수 30",
-        "스튜디오는 backdrop=plain를 1순위로 선호한다",
-        "스튜디오는 ornament=none를 1순위로 선호한다"
+        "exact:id-or-label",
+        "facet:background:plain-canvas"
       ]
     },
     {
@@ -221,13 +209,10 @@
         "revision": "0.1.0",
         "digest": "sha256:7c24559baa5bc18e02b2f7e0c7e505f6486da7814a454c1fb37efacf3a64c9f6"
       },
-      "how": "harmony",
+      "how": "pick",
       "reasons": [
-        "질의 분위기 minimal 일치",
-        "방향 재료와 분위기 공유",
-        "discover 상위",
-        "관계 점수 20",
-        "스튜디오는 motion=none를 2순위로 선호한다"
+        "exact:id-or-label",
+        "facet:motion:still"
       ]
     },
     {
@@ -237,31 +222,16 @@
         "revision": "0.1.0",
         "digest": "sha256:7d20486c27edbcb9f000da4f5050d624fb410a38350b529c5560ee947f2b8a6b"
       },
-      "how": "harmony",
+      "how": "pick",
       "reasons": [
-        "질의 분위기 editorial·minimal 일치",
-        "방향 재료와 분위기 공유",
-        "질의 낱말이 라벨·id·본문에 직접 일치",
-        "관계 점수 10",
-        "스튜디오는 icon=line-fine를 1순위로 선호한다"
-      ]
-    },
-    {
-      "kind": "axis-value",
-      "ref": {
-        "id": "axis-value:mode.light",
-        "revision": "0.1.0",
-        "digest": "sha256:c63ab4973f4393dcf2b2a763dcb12cb9e16665af52d38eb766e8dde05c482ce3"
-      },
-      "how": "harmony:explicit",
-      "reasons": [
-        "질의에 라이트가 명시됨"
+        "exact:id-or-label",
+        "facet:media:fine-editorial"
       ]
     }
   ],
   "discoverGaps": [],
   "plan": {
-    "planDigest": "a7de990cb6b94e058ab2f11e2f7fc78eb39c2b76d55f387a2ac1c1e64cb7f189",
+    "planDigest": "35ec0de88ae4b6b7779eec945df1e8f57082c639febba25567f1e14b720710fc",
     "applied": [
       {
         "ref": "style-context:studio",
@@ -311,13 +281,6 @@
         "via": "assembleDesign",
         "slot": "media",
         "value": "media:fine-editorial"
-      },
-      {
-        "ref": "axis-value:mode.light",
-        "kind": "axis-value",
-        "via": "assembleDesign",
-        "slot": "mode",
-        "value": "light"
       }
     ],
     "unapplied": [],
@@ -330,7 +293,6 @@
       "background": "background:plain-canvas",
       "motion": "motion:still",
       "media": "media:fine-editorial",
-      "mode": "light",
       "purpose": "creative-portfolio",
       "composition": "seeded",
       "content": {
@@ -342,7 +304,7 @@
             "anchor": "work"
           },
           {
-            "label": "프로젝트 목록·크레딧",
+            "label": "프로젝트 목록",
             "icon": "list",
             "anchor": "index"
           }
@@ -385,7 +347,7 @@
             "client": "개인 주거",
             "year": "2026",
             "kind": "주거 설계",
-            "result": "설계 이도윤",
+            "result": "겨울 오후 3시까지 직사광",
             "visual": "pattern",
             "mediaAlt": "호수를 향해 지붕선이 두 번 꺾인 목구조 주택의 남서측 외관",
             "mediaCaption": "호수 쪽 남서 입면"
@@ -395,7 +357,7 @@
             "client": "성북구",
             "year": "2025",
             "kind": "문화시설",
-            "result": "설계 Marta Lund",
+            "result": "열람실 자연광 확보",
             "visual": "pattern",
             "mediaAlt": "노출 콘크리트 열람실 천창으로 들어오는 오후 빛",
             "mediaCaption": "열람실 천창"
@@ -405,7 +367,7 @@
             "client": "목공 협동조합",
             "year": "2025",
             "kind": "리노베이션",
-            "result": "설계 이도윤",
+            "result": "기존 벽돌 벽 보존",
             "visual": "pattern",
             "mediaAlt": "벽돌 창고를 개조한 작업실 내부와 목재 작업대",
             "mediaCaption": "작업대와 벽돌 벽"
@@ -415,7 +377,7 @@
             "client": "Fjord Stay",
             "year": "2024",
             "kind": "숙박",
-            "result": "설계 Marta Lund",
+            "result": "경사지 절토 최소화",
             "visual": "pattern",
             "mediaAlt": "경사지에 놓인 검은 목재 별채의 정면",
             "mediaCaption": "경사지 정면"
@@ -425,7 +387,7 @@
             "client": "개인 주거",
             "year": "2023",
             "kind": "복합 용도",
-            "result": "설계 박서진",
+            "result": "상가·주거 동선 분리",
             "visual": "pattern",
             "mediaAlt": "1층 상가와 위층 주거가 겹친 입면",
             "mediaCaption": "겹친 입면"
@@ -435,7 +397,7 @@
             "client": "한솔중학교",
             "year": "2022",
             "kind": "교육시설",
-            "result": "설계 박서진",
+            "result": "교사와 강당을 잇는 외부 계단",
             "visual": "pattern",
             "mediaAlt": "기존 교사와 증축 강당 사이의 외부 계단",
             "mediaCaption": "외부 계단"
@@ -528,13 +490,6 @@
       "expected": "media:fine-editorial",
       "actual": "media:fine-editorial",
       "ok": true
-    },
-    {
-      "ref": "axis-value:mode.light",
-      "slot": "mode",
-      "expected": "light",
-      "actual": "light",
-      "ok": true
     }
   ],
   "validation": {
@@ -624,7 +579,7 @@
         "ref": {
           "id": "style-context:studio",
           "revision": "0.1.0",
-          "digest": "sha256:bc8d8eb299af3c0e1e9467787c9476baf072f0941621fa6263c2cad0d136e6e4"
+          "digest": "sha256:5a34e961ec0ea25dd9ffce9b70971271f71e7b8778dfa528ae47a333de35e08a"
         }
       },
       {
@@ -653,97 +608,22 @@
       }
     ]
   },
-  "harmony": {
-    "alt": 0,
-    "intent": {
-      "query": "건축 스튜디오 에디토리얼 포트폴리오 라이트 절제된 세리프",
-      "purpose": "creative-portfolio",
-      "pattern": "portfolio-showcase",
-      "pageContext": "portfolio",
-      "moods": [
-        "editorial",
-        "minimal"
-      ],
-      "mode": "light"
-    },
-    "direction": {
-      "ref": {
-        "id": "style-context:studio",
-        "revision": "0.1.0",
-        "digest": "sha256:bc8d8eb299af3c0e1e9467787c9476baf072f0941621fa6263c2cad0d136e6e4"
-      },
-      "id": "style-context:studio",
-      "label": "스튜디오",
-      "moods": [
-        "premium",
-        "minimal"
-      ],
-      "score": 114,
-      "parts": {
-        "mood": 40,
-        "cohesion": 0,
-        "profile": 0,
-        "avoid": 0,
-        "discover": 36,
-        "lexical": 30,
-        "mode": 8
-      },
-      "reasons": [
-        "질의 분위기 minimal 일치",
-        "질의 낱말이 라벨·id·본문에 직접 일치"
-      ],
-      "basis": "moods premium·minimal"
-    },
-    "compatibility": {
-      "ok": true,
-      "checkedIds": [
-        "style-context:studio",
-        "palette:graphite-mono",
-        "type-system:doc-exp-mixed-serif",
-        "surface:hairline-panel",
-        "background:plain-canvas",
-        "motion:still",
-        "media:fine-editorial"
-      ],
-      "violations": []
-    },
-    "alternatives": [
-      {
-        "direction": "style-context:magazine",
-        "moods": [
-          "premium",
-          "editorial"
-        ],
-        "difference": "스튜디오와 다른 분위기 방향(premium·editorial)이고 질의 일치 점수는 108 대 114다."
-      },
-      {
-        "direction": "style-context:gallery",
-        "moods": [
-          "calm",
-          "minimal"
-        ],
-        "difference": "스튜디오와 다른 분위기 방향(calm·minimal)이고 질의 일치 점수는 81 대 114다."
-      },
-      {
-        "direction": "style-context:hanji",
-        "moods": [
-          "calm",
-          "editorial",
-          "trust"
-        ],
-        "difference": "스튜디오와 다른 분위기 방향(calm·editorial·trust)이고 질의 일치 점수는 75 대 114다."
-      }
-    ],
-    "notes": []
-  },
+  "contentWarnings": [
+    {
+      "code": "W_CONTENT_UNUSED",
+      "path": "$.content.nav",
+      "message": "content.nav는 받았지만 creative-portfolio(pattern portfolio-showcase)에서 화면에 반영되지 않습니다(이 키를 빼도 결과가 같습니다)",
+      "hint": "이 내용을 화면에 보이려면 nav를 렌더하는 purpose·pattern을 쓰세요(예: structure.pattern 변경). 그대로 두면 조용히 버려집니다"
+    }
+  ],
   "contractVersion": "1.3.0",
   "catalogVersion": "2.7.0",
   "fileDigests": {
-    "index.html": "36e5d8075c9ebbfe988139b7f214f9c0faf1dd7b70da5333f129082476ed569f",
-    "tokens.css": "6d8fdd3aade553392664d23abc19cc7d4dc1a58f651db53ce2ef9a680bc5f345",
+    "index.html": "2bba796772c265322acec959af3a837fd6c650372f9abebd75f6f3f3cf219980",
+    "tokens.css": "c810899a279a226b2a80159c7237bfb667548ef69acf5594fb4a118219e82616",
     "tokens.json": "3ba9c32bf2d20d164e13aea0af8f323af840e217352a9f0f594e3f71545f57ed",
-    "blueprint.json": "05e6dc8e3e0eebd80b4e55ef032070a1fce0ef37a6854b50de7df0db1efceb9c",
-    "compile-manifest.json": "bbcdd4d77cc71f6fbf53f8cfb274fa01c5fd4e01449e044d4768806dc4bef399"
+    "blueprint.json": "f655cc7e64742044505b25eafa1e79f2664d7e4fbe6092d3e3e3ac199e2a6ac9",
+    "compile-manifest.json": "c8fc68756c755a5da9c1d7d4bd19ad9ba6ea1b3c4c3978bb98fe8f02d02d2d54"
   },
-  "outputDigest": "70687c5d33327be2ac9b28acc82255a37e7d200bf7d9c9581dad0fc3ab6f62de"
+  "outputDigest": "813b06a9e4bc6b2a09b47b2572790c2dae6f0680d60575aa7e1dfd054d6ef249"
 }

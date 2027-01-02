@@ -1,19 +1,19 @@
 {
   "core": {
-    "version": "2.1.0",
-    "sourceCommit": "a198bfa"
+    "version": "2.2.4",
+    "sourceCommit": null
   },
   "candidates": [
     {
       "id": "meridian-risk-terminal",
-      "outputDigest": "e9f8c1f9e8e2b49b9a935c70969116a04720c760207b3cee526adbc0bfcb8c56",
+      "outputDigest": "661dfac978f4e5b82acbeaa898025ae680cfad665430be906f9c5139d27c700d",
       "verdict": "pass",
       "quality": "pass 100",
       "picks": [
         {
           "id": "style-context:insight",
           "revision": "0.1.0",
-          "digest": "sha256:78363b2fe7860a3c4d176a026f8ea36b813e9ef16ac30075a7c06c6939f71dcd"
+          "digest": "sha256:fdaa2409d62280796313c8889ff808fab720c98151bddad942d1bff24130497d"
         },
         {
           "id": "palette:blueprint-tech",
@@ -54,14 +54,14 @@
     },
     {
       "id": "northline-architecture",
-      "outputDigest": "70687c5d33327be2ac9b28acc82255a37e7d200bf7d9c9581dad0fc3ab6f62de",
+      "outputDigest": "813b06a9e4bc6b2a09b47b2572790c2dae6f0680d60575aa7e1dfd054d6ef249",
       "verdict": "pass",
       "quality": "pass 100",
       "picks": [
         {
           "id": "style-context:studio",
           "revision": "0.1.0",
-          "digest": "sha256:bc8d8eb299af3c0e1e9467787c9476baf072f0941621fa6263c2cad0d136e6e4"
+          "digest": "sha256:5a34e961ec0ea25dd9ffce9b70971271f71e7b8778dfa528ae47a333de35e08a"
         },
         {
           "id": "palette:graphite-mono",
@@ -92,11 +92,6 @@
           "id": "media:fine-editorial",
           "revision": "0.1.0",
           "digest": "sha256:7d20486c27edbcb9f000da4f5050d624fb410a38350b529c5560ee947f2b8a6b"
-        },
-        {
-          "id": "axis-value:mode.light",
-          "revision": "0.1.0",
-          "digest": "sha256:c63ab4973f4393dcf2b2a763dcb12cb9e16665af52d38eb766e8dde05c482ce3"
         }
       ]
     }
