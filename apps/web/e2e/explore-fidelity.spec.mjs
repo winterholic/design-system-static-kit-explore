@@ -2,6 +2,8 @@ import {expect, test} from '@playwright/test';
 import {compileBlueprint} from '@winterholic/design-system-static-kit/service';
 import {resetDocument, setAppearance} from '@winterholic/design-system-static-kit/edit';
 
+// Studio는 형제 앱(소유자)이라 Explore의 Studio 링크는 소유자 origin의 절대 주소다. 형제 주소를 지정해 빌드한 환경의 값(기본은 loopback 표의 4838)을 기대한다.
+const STUDIO_ORIGIN = process.env.STATIC_KIT_STUDIO_ORIGIN ?? 'http://127.0.0.1:4838';
 const ref = {template: 'saas-landing', theme: 'aurora', themeVariant: 'clean-saas'};
 const made = resetDocument(null, ref);
 if (!made.ok) throw new Error(made.errors[0]?.message ?? 'Blueprint 생성 실패');
@@ -42,7 +44,8 @@ test('복합 대표 디자인의 컴파일 HTML·Blueprint·화면·Studio 링�
   const html = await request.get(`/explore/${id}/render`);
   const blueprint = await request.get(`/explore/${id}/blueprint.json`);
   const detail = await request.get(`/explore/${id}`);
-  const list = await request.get('/explore');
+  // 목록은 24개씩 쪽으로 나뉘고 추천 정렬이 이 사례를 첫 쪽 밖에 두므로(현재 10쪽) 쪽 번호에 기대지 않고 팔레트 이름으로 찾는다.
+  const list = await request.get('/explore?q=pearl');
   expect(html.status()).toBe(200);
   expect(Buffer.compare(await html.body(), Buffer.from(expected.value.html, 'utf8'))).toBe(0);
   expect(blueprint.status()).toBe(200);
@@ -62,13 +65,14 @@ test('복합 대표 디자인의 컴파일 HTML·Blueprint·화면·Studio 링�
   expect(listHtml).toContain('다크 모드');
   // Direct edit links now carry the exact internal layout value. It must not
   // leak into visible card text, but must remain in the actual handoff URL.
-  await browser.goto('/explore');
+  await browser.goto('/explore?q=pearl');
   const card=browser.locator(`[data-design="${id}"]`).first();
   await expect(card).toBeVisible();
   await expect(card).not.toContainText('hero:product');
   await expect(card).not.toContainText('복합 대표 디자인');
   const edit=await card.getByTestId('design-studio-link').getAttribute('href');
-  expect(new URL(edit,'http://localhost').searchParams.get('layout')).toBe('hero:product');
+  expect(new URL(edit).origin).toBe(STUDIO_ORIGIN);
+  expect(new URL(edit).searchParams.get('layout')).toBe('hero:product');
 });
 
 
@@ -113,13 +117,14 @@ test('current conversation exhibition points to the measured revision and exact 
   await card.locator('a[href="/explore/team-chat/responsive"]').click();
   await expect(page.getByRole('link',{name:'Studio에서 개정판 열기'})).toHaveAttribute('href',href);
   const bp=await (await request.get('/explore/team-chat/responsive/blueprint.json')).json();
-  await page.getByRole('link',{name:'Studio에서 개정판 열기'}).click();
-  await expect(page.locator('[data-phase="ready"]')).toBeVisible({timeout:30000});
-  const pending=page.waitForEvent('download');
-  await page.getByRole('button',{name:'JSON 내보내기'}).click();
-  const downloaded=await pending;
-  const {readFile}=await import('node:fs/promises');
-  expect(JSON.parse(await readFile(await downloaded.path(),'utf8'))).toEqual(bp);
+  // Studio 화면은 소유자 앱이라 여기서 열지 않는다. 소유자로 가는 주소와, 그 주소가 싣는 문서가 측정한 개정판 Blueprint와 같은지를 본다(Studio 쪽 불러오기는 Studio 저장소의 몫).
+  expect(new URL(href).origin).toBe(STUDIO_ORIGIN);
+  const token=new URLSearchParams(new URL(href).hash.slice(1)).get('d');
+  expect(token).toMatch(/^[zj]\./);
+  const {inflateRawSync}=await import('node:zlib');
+  const bytes=Buffer.from(token.slice(2),'base64url');
+  const payload=JSON.parse((token.startsWith('z.')?inflateRawSync(bytes):bytes).toString('utf8'));
+  expect(payload.doc).toEqual(bp);
 });
 
 

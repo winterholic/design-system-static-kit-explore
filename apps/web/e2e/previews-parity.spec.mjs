@@ -4,10 +4,10 @@ import {expect, test} from '@playwright/test';
 import {readFileSync} from 'node:fs';
 import {join} from 'node:path';
 import {toPreviewSvg} from '../lib/api/preview-svg.mjs';
-import {previewKeyOf} from '../lib/api/preview-keys.mjs';
-import {allPlatformMaterials, caseRequest, purposeRequest, typeRequest} from '../../../scripts/lib/preview-requests.mjs';
-import {getPlatformMaterial} from '../../../src/service/index.mjs';
-import {PLATFORM_CASES} from '../features/platform/cases.ts';
+// 모노리스 시절 이 파일은 부품(/components/*/render)과 사례·목적 패밀리·타이포(/platform/render) 대조도 했다.
+// 분리 뒤 Explore에는 /components 라우트와 'component' 견본이 없고(previews-data.json의 kind에 없음), 그 대조가 쓰던 요청 생성기
+// scripts/lib/preview-requests.mjs 는 이 저장소에 존재한 적이 없다(Components 저장소의 사본 주석: 사례·타이포 요청은 옮기지 않음).
+// 그래서 Explore가 소유한 두 가지(대표 디자인 견본 대조, 캐시 계약)만 남긴다. 사례·타이포 견본 대조는 생성기를 되살릴 때까지 비어 있다.
 
 const site = join(import.meta.dirname, '../../../site');
 const previews = JSON.parse(readFileSync(join(site, 'previews/previews-data.json'), 'utf8'));
@@ -23,43 +23,6 @@ test('Explore 대표 디자인: /explore/<id>/render 가 낸 문서 = 정적 미
     expect(res.status(), item.id).toBe(200);
     expect(toPreviewSvg(await res.text(), {width: item.width, height: item.height, title: item.title}) === staticSvg(key), `${item.id}: 서버 문서와 정적 미리보기가 다르다`).toBe(true);
   }
-});
-
-test('부품: /components/<type>/render 가 낸 문서 = 정적 미리보기의 원본', async ({request}) => {
-  const items = entries('component');
-  expect(items.length).toBeGreaterThan(40);
-  for (const [key, item] of items) {
-    const res = await request.get(`/components/${item.id}/render`);
-    expect(res.status(), item.id).toBe(200);
-    expect(toPreviewSvg(await res.text(), {width: item.width, height: item.height, title: item.title}) === staticSvg(key), `${item.id}: 서버 문서와 정적 미리보기가 다르다`).toBe(true);
-  }
-});
-
-test('사례·목적 패밀리·타이포: /platform/render 가 낸 문서 = 정적 미리보기의 원본', async ({request}) => {
-  const check = async (key, url) => {
-    const item = previews.items[key];
-    expect(item, url).toBeTruthy();
-    const res = await request.get(url);
-    expect(res.status(), url).toBe(200);
-    expect(toPreviewSvg(await res.text(), {width: item.width, height: item.height, title: item.title}) === staticSvg(key), `${item.kind}:${item.id}`).toBe(true);
-  };
-  const keyOf = id => entries('platform').concat(entries('purpose-family'), entries('type-system')).find(([, v]) => v.ids.includes(id))?.[0];
-  for (const k of PLATFORM_CASES) await check(keyOf(`platform:${k.id}`), `/platform/render?r=${token(caseRequest(k))}`);
-  // 사전 생성은 목적 패밀리마다 시각 패밀리별 미리보기를 만든다(키 = 요청의 items[0].visual 포함). 같은 요청을 서버에 보내 전부 대조한다.
-  let checkedPurposePreviews = 0;
-  for (const row of allPlatformMaterials('purpose-family')) {
-    for (const visual of allPlatformMaterials('family')) {
-      const request = purposeRequest(getPlatformMaterial({id: row.id}).value);
-      request.items[0].visual = visual.id;
-      const key = previewKeyOf({kind: 'components', request, width: 480});
-      if (!previews.items[key]) continue;
-      await check(key, `/platform/render?k=components&r=${token(request)}`);
-      checkedPurposePreviews++;
-    }
-  }
-  expect(checkedPurposePreviews, '정적 목적 패밀리 미리보기를 하나도 빠뜨리지 않고 대조한다').toBe(entries('purpose-family').length);
-  for (const [key, item] of entries('type-system')) await check(key, `/platform/render?r=${token(typeRequest(item.id))}`);
-  expect(allPlatformMaterials('type-system').length).toBeGreaterThan(entries('type-system').length - 1);
 });
 
 test('고정 전시용과 사용자 입력 렌더의 Cache-Control 이 다르다', async ({request}) => {

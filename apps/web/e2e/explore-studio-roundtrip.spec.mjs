@@ -1,9 +1,15 @@
-import {readFile} from 'node:fs/promises';
 import {expect, test} from '@playwright/test';
+import {compileBlueprint} from '@winterholic/design-system-static-kit/service';
+import {resetDocument, setAppearance} from '@winterholic/design-system-static-kit/edit';
 
 const designId = 'saas-landing~palette_pearl~mode_dark~hero_product';
+// Studio는 형제 앱(소유자)이라 Explore의 링크는 소유자 origin의 절대 주소다. 형제 주소를 지정해 빌드한 환경의 값(기본은 loopback 표의 4838)을 기대한다.
+const STUDIO_ORIGIN = process.env.STATIC_KIT_STUDIO_ORIGIN ?? 'http://127.0.0.1:4838';
 
-test('복합 Explore 디자인을 실제 Studio 링크로 열고 다운로드·문서 미리보기가 산출물과 같다', async ({page, request}, testInfo) => {
+// 옛 계약은 같은 출처의 /studio 를 열어 내보내기 파일과 비교했다. Studio가 소유자 앱으로 분리되어 Explore에서는 그 화면을 열 수 없다.
+// 같은 보증을 Explore 쪽 경계에서 지킨다: 링크 인자가 Core를 거쳐 Explore가 내놓는 Blueprint·HTML과 같은 문서를 다시 만든다.
+// Studio에서 열어 내려받은 파일과의 비교는 Studio 저장소의 왕복 검사가 맡는다.
+test('복합 Explore 디자인의 Studio 링크 인자가 Explore가 내놓는 Blueprint·HTML과 같은 문서를 만든다', async ({page, request}) => {
   const blueprintResponse = await request.get(`/explore/${designId}/blueprint.json`);
   const htmlResponse = await request.get(`/explore/${designId}/render`);
   expect(blueprintResponse.status()).toBe(200);
@@ -15,33 +21,17 @@ test('복합 Explore 디자인을 실제 Studio 링크로 열고 다운로드·�
   expect(blueprint.tree.children.find(node => node.type === 'hero')?.variant).toBe('product');
 
   await page.goto(`/explore/${designId}`);
-  // 시작 상태는 링크의 주소 인자로 전달되고, Studio 는 이를 한 번 쓴 뒤 주소에서 지운다(features/studio/url.ts).
-  // 클릭 뒤 주소는 Core 로딩 속도에 따라 순간만 보이므로 경합이 생긴다. 인자는 클릭 전 href 로 확인하고, 클릭 뒤에는 적용된 상태와 소비된 주소를 확인한다.
   const open = page.getByRole('link', {name: 'Studio에서 열기'});
-  await expect(open).toHaveAttribute('href', '/studio?template=saas-landing&palette=pearl&mode=dark&layout=hero:product');
-  await open.click();
-  await expect(page.locator('[data-phase="ready"]')).toBeVisible();
-  await expect(page).toHaveURL(/\/studio$/);
-  await page.getByRole('tab', {name: '디자인'}).click();
-  await expect(page.getByRole('radio', {name: '다크'})).toHaveAttribute('aria-checked', 'true');
+  await expect(open).toHaveAttribute('href', `${STUDIO_ORIGIN}/studio?template=saas-landing&palette=pearl&mode=dark&layout=hero:product`);
 
-  const frame = page.getByTestId('preview-frame');
-  await expect(frame).toHaveAttribute('srcdoc', /data-theme="dark"/);
-  expect(await frame.evaluate(element => element.srcdoc)).toBe(html);
-
-  const jsonDownloadPromise = page.waitForEvent('download');
-  await page.getByRole('button', {name: 'JSON 내보내기'}).click();
-  const jsonDownload = await jsonDownloadPromise;
-  expect(jsonDownload.suggestedFilename()).toBe('saas-landing-blueprint.json');
-  const jsonPath = await jsonDownload.path();
-  expect(jsonPath).toBeTruthy();
-  expect(await readFile(jsonPath, 'utf8')).toBe(JSON.stringify(blueprint, null, 2) + '\n');
-
-  const htmlDownloadPromise = page.waitForEvent('download');
-  await page.getByRole('button', {name: 'HTML 내보내기'}).click();
-  const htmlDownload = await htmlDownloadPromise;
-  expect(htmlDownload.suggestedFilename()).toBe('saas-landing.html');
-  const htmlPath = await htmlDownload.path();
-  expect(htmlPath).toBeTruthy();
-  expect(await readFile(htmlPath, 'utf8')).toBe(html);
+  const args = new URL(await open.getAttribute('href')).searchParams;
+  const [slot, value] = args.get('layout').split(':');
+  const made = resetDocument(null, {template: args.get('template'), palette: args.get('palette'), layout: {[slot]: value}, discard: true});
+  expect(made.ok).toBe(true);
+  const moded = setAppearance(made.doc, {mode: args.get('mode')});
+  expect(moded.ok).toBe(true);
+  expect(moded.doc).toEqual(blueprint);
+  const compiled = compileBlueprint(moded.doc, {include: ['html']});
+  expect(compiled.ok).toBe(true);
+  expect(compiled.value.html).toBe(html);
 });
