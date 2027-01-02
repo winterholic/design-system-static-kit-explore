@@ -256,6 +256,19 @@
         "id": "purpose:card.kpi",
         "visual": "family:corporate-formal",
         "content": {
+          "label": "손실 종목",
+          "value": "12/30",
+          "deltaSentiment": "bad",
+          "caption": "−8% 이하 7개"
+        }
+      },
+      {
+        "id": "purpose:card.kpi",
+        "visual": "family:corporate-formal",
+        "variant": {
+          "emphasis": "compact"
+        },
+        "content": {
           "label": "평가금액",
           "value": "6.8억",
           "unit": "원",
@@ -265,6 +278,9 @@
       {
         "id": "purpose:card.kpi",
         "visual": "family:corporate-formal",
+        "variant": {
+          "emphasis": "compact"
+        },
         "content": {
           "label": "평가손익",
           "value": "+0.77%",
@@ -277,20 +293,13 @@
       {
         "id": "purpose:card.kpi",
         "visual": "family:corporate-formal",
+        "variant": {
+          "emphasis": "compact"
+        },
         "content": {
           "label": "KRW 노출",
           "value": "25.1%",
           "caption": "통화 6개 중 가장 큰 비중"
-        }
-      },
-      {
-        "id": "purpose:card.kpi",
-        "visual": "family:corporate-formal",
-        "content": {
-          "label": "손실 종목",
-          "value": "12/30",
-          "deltaSentiment": "bad",
-          "caption": "−8% 이하 7개"
         }
       },
       {

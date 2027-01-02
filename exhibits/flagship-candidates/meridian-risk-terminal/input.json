@@ -388,10 +388,17 @@
       },
       "kpis": [
         {
+          "label": "손실 종목",
+          "value": "12/30",
+          "caption": "−8% 이하 7개",
+          "deltaSentiment": "bad"
+        },
+        {
           "label": "평가금액",
           "value": "6.8억",
           "unit": "원",
-          "caption": "가정 환율 · 30종목"
+          "caption": "가정 환율 · 30종목",
+          "emphasis": "compact"
         },
         {
           "label": "평가손익",
@@ -399,18 +406,14 @@
           "delta": "+0.1억",
           "deltaDirection": "up",
           "deltaSentiment": "good",
-          "caption": "평균단가 대비"
+          "caption": "평균단가 대비",
+          "emphasis": "compact"
         },
         {
           "label": "KRW 노출",
           "value": "25.1%",
-          "caption": "통화 6개 중 가장 큰 비중"
-        },
-        {
-          "label": "손실 종목",
-          "value": "12/30",
-          "caption": "−8% 이하 7개",
-          "deltaSentiment": "bad"
+          "caption": "통화 6개 중 가장 큰 비중",
+          "emphasis": "compact"
         }
       ],
       "charts": [

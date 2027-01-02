@@ -88,11 +88,13 @@ export function meridianContent({kpis = true, rowDetails = false, list = false, 
     },
     footer: {note: `© 2026 Meridian · 가상 종목과 가정 환율로 만든 시연 화면입니다 · 기준일 ${AS_OF}`},
   };
+  // 위험 터미널의 과업은 손실 종목을 찾는 것이라 손실 종목 지표를 맨 앞에 두고 나머지 셋은 compact 로 낮춘다(Core KPI 위계, 시드 조립 규칙 v2-0004).
+  // primary 는 추세선을 함께 그리는데 이 화면에는 시계열 원자료가 없어(스냅샷 하나) 쓰지 않는다. 없는 추세를 지어내지 않는다.
   if (kpis) content.kpis = [
-    {label: '평가금액', value: eok(s.value), unit: '원', caption: `가정 환율 · ${s.ps.length}종목`},
-    {label: '평가손익', value: pct(s.plPct), delta: (s.plKrw < 0 ? minus : '+') + eok(Math.abs(s.plKrw)), deltaDirection: s.plKrw < 0 ? 'down' : 'up', deltaSentiment: s.plKrw < 0 ? 'bad' : 'good', caption: '평균단가 대비'},
-    {label: `${top[0]} 노출`, value: (top[1] / total * 100).toFixed(1) + '%', caption: `통화 ${s.ccyRows.length}개 중 가장 큰 비중`},
     {label: '손실 종목', value: `${s.losers.length}/${s.ps.length}`, caption: `−8% 이하 ${s.deep.length}개`, deltaSentiment: 'bad'},
+    {label: '평가금액', value: eok(s.value), unit: '원', caption: `가정 환율 · ${s.ps.length}종목`, emphasis: 'compact'},
+    {label: '평가손익', value: pct(s.plPct), delta: (s.plKrw < 0 ? minus : '+') + eok(Math.abs(s.plKrw)), deltaDirection: s.plKrw < 0 ? 'down' : 'up', deltaSentiment: s.plKrw < 0 ? 'bad' : 'good', caption: '평균단가 대비', emphasis: 'compact'},
+    {label: `${top[0]} 노출`, value: (top[1] / total * 100).toFixed(1) + '%', caption: `통화 ${s.ccyRows.length}개 중 가장 큰 비중`, emphasis: 'compact'},
   ];
   if (list) content.list = {title: '손실이 큰 종목', items: sorted.slice(0, 5).map(p => ({title: `${p.name} (${p.symbol}) ${pct(p.plPct)}`, description: `보유 ${num(p.qty, 0)}주 · 평균단가 ${money(p.ccy, p.avg)} · 현재가 ${money(p.ccy, p.price)}`, meta: `${AS_OF} ${p.time} · ${p.ccy}`}))};
   // r4(ADR v2-0017): 위험 시각화. 값은 위 원자료에서 계산한다(손으로 쓴 값 없음). dashboard-grid 전용(erp-workspace는 charts를 받지 않는다).

@@ -6,7 +6,7 @@
   "candidates": [
     {
       "id": "meridian-risk-terminal",
-      "outputDigest": "661dfac978f4e5b82acbeaa898025ae680cfad665430be906f9c5139d27c700d",
+      "outputDigest": "043f6f4d0998658e0844fb79370ac3e24da3378c69f52d8bae376dc049e35234",
       "verdict": "pass",
       "quality": "pass 100",
       "picks": [
