@@ -39,7 +39,8 @@ for(const width of [390,1280]){
     await expect(cards.first()).toBeVisible();
     expect(await cards.count()).toBeLessThanOrEqual(24);
     expect(await gallery.locator('iframe').count()).toBe(0);
-    expect(await gallery.locator('[data-preview="static"] img').count()).toBe(await cards.count());
+    // 세로형 카드는 1280 견본 대신 390 폭 정적 견본(mobile-view.webp)을 쓴다(MPP Wave C). 모든 카드가 정적 이미지 하나씩을 가진다는 계약은 그대로다.
+    expect(await gallery.locator('[data-preview="static"] img, [data-form="portrait"] img[src$="mobile-view.webp"]').count()).toBe(await cards.count());
     const card=cards.first();
     const id=await card.getAttribute('data-design');
     const type=await card.getAttribute('data-page-type');
