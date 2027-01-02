@@ -21,7 +21,7 @@ import {approvedCount, summaries} from '@/features/exhibits/exhibits.server';
 import exhibitStyles from '@/features/exhibits/exhibits.module.css';
 import workStyles from '@/features/exhibits/works.module.css';
 import {WorkCard} from '@/features/exhibits/WorkCard';
-import {FORMS, formOfTemplate, gridSpan, gridSpanNarrow} from '@/features/explore/presentation.mjs';
+import {FORMS, formOfTemplate, gridSpan, gridSpanNarrow, packRows} from '@/features/explore/presentation.mjs';
 import {mobileViewSrc, VIEWPORT} from '@/features/explore/fixture-mobile.server';
 
 export const metadata = {title: 'Exhibition'};
@@ -48,12 +48,16 @@ async function ExhibitionCard({d,modeLabel,comparison=false}:{d:Design;modeLabel
   // 형태(가로 고밀도 등)는 카드 폭을 정한다(list.module.css). 가로형은 흔해서 표시하지 않고 그 밖의 형태만 이름을 붙인다.
   const form = formOfTemplate(d.template, d.pageType);
   const phone = form === 'mobile' ? mobileViewSrc(d.id) : null;
+  const column = form === 'portrait' ? mobileViewSrc(d.id) : null;
   return <li className={`${styles.card} ${styles.exhibitionCard}`} data-design={exhibitionId(d)} data-page-type={d.pageType} data-style={d.styleId} data-form={form} style={{'--span': gridSpan(form), '--span2': gridSpanNarrow(form)} as React.CSSProperties}>
     <Link href={exhibitionHref(d)} className={styles.link} prefetch={false}>
       {phone ? <div className={styles.withPhone}>
         {/* 모바일 중심 작품: 390px 첫 화면을 앞에 두고 데스크톱 첫 화면을 곁에 둔다. 둘 다 실제 렌더에서 사전 생성한 정적 이미지다. */}
         <div className={styles.phoneShot}><img src={phone} width={VIEWPORT.width} height={VIEWPORT.height} alt={`${d.label} (${d.themeName}) 390px 모바일 첫 화면`} loading="lazy" decoding="async" /></div>
         <ExhibitionThumb design={d} title={`${d.label} (${d.themeName}) 미리보기`} />
+      </div> : column ? <div className={styles.columnShot}>
+        {/* 세로형 작품: 좁은 한 열이 정체성이라 1280 화면 한가운데의 작은 상자 대신 390 폭 첫 화면을 보인다(같은 렌더 문서에서 찍은 정적 이미지, 아래는 이어지는 흐름이라 잘라 보인다). */}
+        <img src={column} width={VIEWPORT.width} height={VIEWPORT.height} alt={`${d.label} (${d.themeName}) 390px 폭 첫 화면`} loading="lazy" decoding="async" />
       </div> : <ExhibitionThumb design={d} title={`${d.label} (${d.themeName}) 미리보기`} />}
       <h3 className={styles.title}>{comparison?d.themeName+(d.variantLabel?` · ${d.variantLabel}`:''):d.label}</h3>
       <p className={styles.meta}>{d.pageTypeLabel} · {d.styleLabel}{form !== 'landscape' ? <> · <span className={styles.formTag} data-form-tag={form}>{FORMS[form].label}</span></> : null}</p>
@@ -130,7 +134,7 @@ export default async function ExplorePage({searchParams}: Props) {
       </Suspense>
       {view.items.length ? (
         <ul className={styles.grid} aria-labelledby="explore-all">
-          {view.items.map(d=><ExhibitionCard key={d.id} d={d} modeLabel={modeLabel}/>)}
+          {packRows(view.items,d=>formOfTemplate(d.template,d.pageType)).map(d=><ExhibitionCard key={d.id} d={d} modeLabel={modeLabel}/>)}
         </ul>
       ) : (
         <div className={styles.empty}>

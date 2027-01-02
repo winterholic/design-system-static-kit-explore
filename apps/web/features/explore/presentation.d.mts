@@ -8,3 +8,5 @@ export function formOfExhibit(record: {presentation?: {form?: string}} | null | 
 export function gridSpan(form: string): number;
 export const CLASSIFIED: Readonly<{dense: readonly string[]; mobile: readonly string[]; portrait: readonly string[]}>;
 export const gridSpanNarrow: (form: string) => 1 | 2;
+export const rowClassOf: (form: string) => 'wide' | 'land' | 'tall';
+export function packRows<T>(items: readonly T[], formOf: (item: T) => string, columns?: number): T[];

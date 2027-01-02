@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {catalogSnapshot} from '@winterholic/design-system-static-kit/service';
 import {curatedDesignRefs, extendedDesignRefs} from './api/preview-recipes.mjs';
-import {CLASSIFIED, FORMS, FORM_IDS, formOfExhibit, formOfTemplate, gridSpan} from '../features/explore/presentation.mjs';
+import {CLASSIFIED, FORMS, FORM_IDS, formOfExhibit, formOfTemplate, gridSpan, packRows, rowClassOf} from '../features/explore/presentation.mjs';
 
 const root = path.resolve(import.meta.dirname, '../../../exhibits/flagship-candidates');
 const read = (...p) => JSON.parse(fs.readFileSync(path.join(root, ...p), 'utf8'));
@@ -77,17 +77,18 @@ test('목록·상세용 webp 는 캡처와 같은 크기이고 jpg 보다 작다
   }
 });
 
-// 모바일 중심 fixture 견본: 목록이 정적 webp 를 쓰므로, 원본 렌더가 바뀌면 견본이 낡은 것을 여기서 잡는다.
-test('모바일 중심 fixture 견본은 모두 있고 390x844이며 지금의 렌더 문서에서 찍은 것이다', async () => {
+// 390 견본(모바일 중심 + 세로형): 목록이 정적 webp 를 쓰므로, 원본 렌더가 바뀌면 견본이 낡은 것을 여기서 잡는다.
+test('모바일 중심·세로형 fixture 견본은 모두 있고 390x844이며 지금의 렌더 문서에서 찍은 것이다', async () => {
   const {buildDesignDocument} = await import('./api/preview-recipes.mjs');
   const {parseDesignId, resetArgs} = await import('../features/explore/id.ts');
   const {compileBlueprint} = await import('@winterholic/design-system-static-kit/service');
-  const {mobileDesignIds, inputDigest, VIEWPORT} = await import('../../../scripts/fixture-mobile/lib.mjs');
+  const {narrowDesignIds, mobileDesignIds, portraitDesignIds, inputDigest, VIEWPORT} = await import('../../../scripts/fixture-mobile/lib.mjs');
   const dir = path.resolve(import.meta.dirname, '../../../exhibits/fixture-mobile');
   const manifest = JSON.parse(fs.readFileSync(path.join(dir, 'manifest.json'), 'utf8'));
-  const ids = mobileDesignIds();
-  assert.ok(ids.length >= 10, String(ids.length));
-  assert.deepEqual(Object.keys(manifest.items), ids, 'manifest 와 모바일 중심 목록이 다르다(produce.mjs 를 다시 돌린다)');
+  const ids = narrowDesignIds();
+  assert.ok(mobileDesignIds().length >= 10 && portraitDesignIds().length >= 30, `${mobileDesignIds().length}/${portraitDesignIds().length}`);
+  assert.equal(ids.length, mobileDesignIds().length + portraitDesignIds().length);
+  assert.deepEqual(Object.keys(manifest.items), ids, 'manifest 와 390 견본 목록(모바일 중심+세로형)이 다르다(produce.mjs 를 다시 돌린다)');
   assert.deepEqual(manifest.viewport, VIEWPORT);
   for (const id of ids) {
     const buf = fs.readFileSync(path.join(dir, `${id}.webp`));
@@ -100,4 +101,30 @@ test('모바일 중심 fixture 견본은 모두 있고 390x844이며 지금의 �
     assert.equal(out.ok, true, id);
     assert.equal(inputDigest(out.value.html), manifest.items[id].inputDigest, `${id}: 렌더 문서가 바뀌었다. 견본을 다시 찍는다(scripts/fixture-mobile/produce.mjs)`);
   }
+});
+
+// 6열 줄 채우기: 쪽 안에서만 다시 늘어놓고, 카드를 더하거나 빼지 않으며, 줄이 1열 비거나 키 다른 카드가 섞이지 않는다.
+test('packRows: 같은 카드를 그대로 두고 줄을 빈칸 없이 채운다', () => {
+  const forms = ['landscape', 'landscape-dense', 'portrait', 'mobile'];
+  let seed = 7; const rnd = () => (seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648;
+  for (let n = 0; n < 200; n++) {
+    const items = Array.from({length: 24}, (_, i) => ({id: i, form: forms[Math.floor(rnd() * 4)]}));
+    const packed = packRows(items, it => it.form);
+    assert.deepEqual(packed.map(i => i.id).sort((a, b) => a - b), items.map(i => i.id), '카드가 늘거나 줄었다');
+    // 줄 단위로 읽어 본다(6열). 끝의 미완성 줄을 뺀 모든 줄이 정확히 6열이다.
+    const rows = []; let row = [], used = 0;
+    for (const it of packed) { const sp = gridSpan(it.form); if (used + sp > 6) { rows.push({row, used}); row = []; used = 0; } row.push(it); used += sp; if (used === 6) { rows.push({row, used}); row = []; used = 0; } }
+    if (row.length) rows.push({row, used});
+    const partial = rows.filter(r => r.used < 6);
+    assert.ok(partial.length <= 2, `미완성 줄 ${partial.length}개`);
+    for (const r of rows.filter(r => r.used === 6)) {
+      const kinds = new Set(r.row.map(it => rowClassOf(it.form)));
+      // 넓은 카드는 넓은 카드끼리만. 가로형과 세로형이 섞이는 것은 한쪽이 모자랄 때뿐이라 전체가 섞인 줄은 드물다.
+      if (kinds.has('wide')) assert.equal(kinds.size, 1);
+    }
+  }
+  assert.deepEqual(packRows([], () => 'landscape'), []);
+  // 넓은 카드 하나는 짝이 없으면 맨 뒤로 간다(3+2 뒤의 빈 1열을 만들지 않는다).
+  const lone = packRows([{form: 'landscape-dense', id: 'a'}, {form: 'landscape', id: 'b'}, {form: 'landscape', id: 'c'}, {form: 'landscape', id: 'd'}], it => it.form);
+  assert.deepEqual(lone.map(i => i.id), ['b', 'c', 'd', 'a']);
 });

@@ -1,17 +1,17 @@
 #!/usr/bin/env node
-// 모바일 중심 fixture 의 390x844 첫 화면 견본을 실제 브라우저로 찍어 webp 로 굳힌다(개발 기계용, 결과를 커밋한다).
+// 모바일 중심·세로형 fixture 의 390x844 첫 화면 견본을 실제 브라우저로 찍어 webp 로 굳힌다(개발 기계용, 결과를 커밋한다).
 // 사용: (운영 빌드를 띄운 뒤) node --experimental-strip-types scripts/fixture-mobile/produce.mjs http://127.0.0.1:4501 [--force]
 // 입력 digest(렌더 문서 sha256 + 뷰포트)가 manifest 와 같으면 다시 찍지 않는다. 빌드는 이 파일들을 복사만 한다.
 import fs from 'node:fs'; import path from 'node:path'; import {fileURLToPath} from 'node:url';
 import {chromium} from '@playwright/test'; import sharp from 'sharp';
-import {VIEWPORT, inputDigest, mobileDesignIds, renderPathOf} from './lib.mjs';
+import {VIEWPORT, inputDigest, narrowDesignIds, renderPathOf} from './lib.mjs';
 const base = process.argv[2]; if (!base?.startsWith('http://127.0.0.1:')) { console.error('첫 인자는 http://127.0.0.1:<포트> 여야 합니다.'); process.exit(2); }
 const force = process.argv.includes('--force');
 const dir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../exhibits/fixture-mobile');
 const manifestPath = path.join(dir, 'manifest.json');
 const manifest = fs.existsSync(manifestPath) ? JSON.parse(fs.readFileSync(manifestPath, 'utf8')) : {schema: 'fixture-mobile/1', viewport: VIEWPORT, items: {}};
 manifest.viewport = VIEWPORT;
-const ids = mobileDesignIds();
+const ids = narrowDesignIds();
 const browser = await chromium.launch({headless: true});
 const ctx = await browser.newContext({viewport: VIEWPORT, deviceScaleFactor: 1});
 let made = 0, kept = 0;

@@ -41,3 +41,32 @@ export function formOfExhibit(record) {
 export function gridSpan(form) { return (FORMS[form] ?? FORMS.landscape).span; }
 /** 2열 그리드(600~959px)에서의 열 수. 넓은 형태만 한 줄을 모두 쓴다. */
 export const gridSpanNarrow = form => gridSpan(form) > 2 ? 2 : 1;
+
+/**
+ * 한 쪽(24개) 안의 카드를 6열 줄이 빈칸 없이 차도록 다시 늘어놓는다. 형태마다 폭(3열/2열)과 키가 달라서 추천 순서 그대로 두면
+ * 3열+2열 뒤에 1열이 비거나, 키가 다른 카드가 한 줄에 섞여 짧은 카드 밑이 휑해진다.
+ * 규칙: 줄의 첫 카드는 남은 것 중 가장 앞의 것. 나머지는 같은 줄 종류(넓은 것 / 가로형 / 세로형)의 뒤쪽 카드에서 먼저 채우고,
+ * 없으면 폭이 맞는 다른 종류로 채운다. 짝이 없는 넓은 카드는 맨 뒤로 보낸다. 쪽 사이 순서는 건드리지 않는다.
+ * DOM 순서가 곧 화면 순서라 읽는 순서와 보이는 순서가 같다.
+ */
+export const rowClassOf = form => gridSpan(form) >= 3 ? 'wide' : form === 'portrait' ? 'tall' : 'land';
+export function packRows(items, formOf, columns = 6) {
+  const span = it => gridSpan(formOf(it));
+  const cls = it => rowClassOf(formOf(it));
+  const rest = [...items], out = [], deferred = [];
+  while (rest.length) {
+    const head = rest.shift();
+    let room = columns - span(head);
+    const row = [head];
+    while (room > 0) {
+      let at = rest.findIndex(it => cls(it) === cls(head) && span(it) <= room);
+      // 넓은 카드는 넓은 카드끼리만 짝을 짓는다(한 줄 = 3+3). 짝이 없으면 뒤로 미룬다.
+      if (at < 0 && cls(head) !== 'wide') at = rest.findIndex(it => cls(it) !== 'wide' && span(it) <= room);
+      if (at < 0) break;
+      row.push(...rest.splice(at, 1)); room -= span(row.at(-1));
+    }
+    if (room > 0 && cls(head) === 'wide' && row.length === 1) { deferred.push(head); continue; }
+    out.push(...row);
+  }
+  return [...out, ...deferred];
+}
